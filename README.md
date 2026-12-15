@@ -7,7 +7,7 @@ IaMP-ru adds offline [thcrap](https://github.com/thpatch/thcrap) support to **Im
 ## Play in Russian
 
 1. Start with your own working installation of the Japanese **v1.11** game in a writable folder. Keep its original `th075.exe`, `th075.dat` and `th075b.dat`. Allow about 400 MB of extra space.
-2. Download **IaMP-ru.zip** from [Releases](https://github.com/donelofficial/IaMP-ru/releases/latest) and extract it into that folder. You should see `th075r.exe` next to `th075.exe`.
+2. Download **IaMP-ru.zip** from [Releases](https://github.com/donelofficial/IaMP-ru/releases/latest). To check the download, compare the hash from `Get-FileHash .\IaMP-ru.zip` in PowerShell with `SHA256SUMS.txt`. Extract the ZIP into the game folder. You should see `th075r.exe` next to `th075.exe`.
 3. Run **th075r.exe**. The first launch checks the game files and reconstructs the localized resources in `IaMP-ru-runtime`. Later launches reuse that cache. The patch works offline without Python or a compiler.
 
 The launcher leaves the original game executable and archives intact. Launch `th075.exe` for Japanese. Both launchers use the same saves and replays within one installation. Copy your game to a separate folder first if you want independent progress.

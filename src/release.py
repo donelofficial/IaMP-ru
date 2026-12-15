@@ -8,6 +8,8 @@ from check import verify_config
 OUT=p.ROOT/"dist"
 BASE="repos/local/lang_ru/th075/"
 ARCHIVES=("th075.dat","th075b.dat")
+DOCS=("README.md","README.ru.md","notices/jansson.txt","notices/thcrap.txt",
+      "notices/win32_utf8.txt","notices/zlib-ng.txt")
 FILES=("bin/thcrap_loader.exe","bin/thcrap.dll","bin/jansson.dll","bin/zlib-ng.dll",
        "bin/win32_utf8.dll","bin/update.json","bin/thcrap_tasofro_075.dll",
        "config/ru.js","config/ru075.ini",
@@ -72,10 +74,14 @@ def build():
                     p.ROOT/"src/Launcher.cs"],cwd=OUT,check=True)
     with zipfile.ZipFile(OUT/"IaMP-ru.zip","w",zipfile.ZIP_DEFLATED) as z:
         z.write(OUT/"th075r.exe","th075r.exe")
-        for doc in ("README.md","README.ru.md"):
+        for doc in DOCS:
             z.write(p.ROOT/doc,"IaMP-docs/"+doc)
-        for doc in (p.ROOT/"notices").glob("*.txt"):
-            z.write(doc,"IaMP-docs/notices/"+doc.name)
+    with zipfile.ZipFile(OUT/"IaMP-ru.zip") as z:
+        expected=["th075r.exe"]+["IaMP-docs/"+name for name in DOCS]
+        if z.namelist()!=expected or z.testzip() is not None:
+            raise ValueError("Invalid player package")
+    digest=hashlib.sha256((OUT/"IaMP-ru.zip").read_bytes()).hexdigest()
+    (OUT/"SHA256SUMS.txt").write_text(digest+"  IaMP-ru.zip\n",encoding="ascii",newline="\n")
     print(data.stat().st_size,"bytes of compressed patch data")
 
 

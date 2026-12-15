@@ -129,5 +129,5 @@ if __name__=="__main__":
         require([replay(m,"battle-") for m in (False,True)]==report["unassisted_replays"],
                 "Battle overlay replay drift")
         print("Battle overlay matches all routes and both recordings")
-    (p.ROOT/"routes.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
+    (p.ROOT/"routes.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8",newline="\n")
     print("OK",len(runs),"endings, 158 battles",report["unassisted_replays"])

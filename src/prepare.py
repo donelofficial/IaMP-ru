@@ -331,7 +331,8 @@ def hints():
             raise ValueError(text)
         hacks["option_"+hex(addr)] = {"addr":hex(addr), "expected":old.hex(),
                                        "code":new.ljust(len(old),b"\0").hex()}
-    (LANG.parent/"th075.js").write_text(json.dumps({"binhacks":hacks},indent=2),encoding="utf-8")
+    (LANG.parent/"th075.js").write_text(json.dumps({"binhacks":hacks},indent=2),
+                                        encoding="utf-8",newline="\n")
 
 
 def directories():
