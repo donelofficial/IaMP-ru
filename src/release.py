@@ -78,11 +78,17 @@ def shell_icon(name):
 
 def compile_launchers():
     csc=Path(os.environ["WINDIR"])/"Microsoft.NET/Framework/v4.0.30319/csc.exe"
+    subprocess.run([csc,"/nologo","/out:IconBuilder.exe",p.ROOT/"src/IconBuilder.cs"],cwd=OUT,check=True)
     for exe,source,icon,resource in (
             ("th075r.exe","Launcher.cs","th075.exe","payload.bin,patch"),
             ("Launcher.exe","Settings.cs","config.exe",str(p.ROOT/"config/ru075.ini")+",defaults")):
         ico=OUT/(exe+".ico")
-        ico.write_bytes(shell_icon(icon))
+        if exe=="th075r.exe":
+            base=OUT/"base.ico"
+            base.write_bytes(shell_icon(icon))
+            subprocess.run([OUT/"IconBuilder.exe",base,ico],cwd=OUT,check=True)
+        else:
+            ico.write_bytes(shell_icon(icon))
         subprocess.run([csc,"/nologo","/optimize+","/target:winexe","/platform:x86",
                         "/codepage:65001","/out:"+exe,"/win32icon:"+ico.name,"/resource:"+resource,
                         p.ROOT/"src"/source],cwd=OUT,check=True)

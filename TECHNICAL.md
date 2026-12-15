@@ -36,7 +36,7 @@ python -B src/release.py
 
 `dist/IaMP-ru.zip` contains `th075r.exe`, `Launcher.exe`, both player guides and notices. [release.py](src/release.py) embeds 16 runtime and configuration files plus differences for 138 resources. Graphics store only changed frames. Other replacements use differences against the corresponding archive entry. The builder XORs new bytes with the original span, repeating the span if needed, and compresses the stream with DEFLATE. Audio, saves and QA binaries are outside the input list.
 
-[Settings.cs](src/Settings.cs) selects the game executable and edits the 90-byte config.exe profile. The builder reads the first shell icon from th075.exe and config.exe for the respective programs. Run the following from the repository with an empty dist/ui-test folder to check the UI and profile round trip. The test uses temporary files and saves preview.png.
+[Settings.cs](src/Settings.cs) selects the game executable and edits the 90-byte config.exe profile. The builder reads the first shell icon from th075.exe and config.exe for the respective programs. [IconBuilder.cs](src/IconBuilder.cs) adds a shaded R to the Russian icon. Building requires no English mod. The UI preference is stored in `Launcher.lang` independently of the game. Run the following from the repository with an empty dist/ui-test folder to check the UI and profile round trip. The test uses temporary files and saves preview.png.
 
 ```powershell
 New-Item -ItemType Directory -Force dist/ui-test
