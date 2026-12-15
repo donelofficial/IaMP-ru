@@ -2,7 +2,7 @@
 
 [Русский](ROUTES.ru.md)
 
-Tested on 14 December 2026 using an isolated copy with the Russian patch and an empty music archive.
+Tested on 14–15 December 2026 using an isolated copy with the Russian patch and an empty music archive.
 
 ## Story mode
 
@@ -51,6 +51,10 @@ Visual checks covered options, switching difficulties, names on both sides, stag
 After the battle resource rebuild, the [second assisted run](tests/battle-routes.log) matched the previous routes, opponents, continues, dialogue and endings across 158 battles. Both earlier replays still matched without assistance at [101 single-stage samples](tests/battle-playback.log) and [364 two-stage samples](tests/battle-reloaded.log).
 
 Marisa’s first spell was checked in game with Reimu on Easy and Normal and with Alice on Hard. Remilia’s spell was checked with Yukari on Lunatic. Training checks covered Reimu, Sakuya, Meiling and the active card timer above the repositioned training menu. All 337 banner frames were checked in the compiled resources. Visual inspection was selective because batch runs skip intermediate rendering.
+
+## Ending punctuation and duel border · 15 December
+
+Both route logs were refreshed after adding the missing colons. Each run checked 200 ending blocks across 26 endings. The source check covers 175 named quotations, including the one that already had a colon. The battle frame check covers the scrolling tile in `battle.dat` at index 3. The title test checks for transparency below the logo.
 
 ## Repeat the tests
 

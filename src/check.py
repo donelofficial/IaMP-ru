@@ -57,6 +57,7 @@ def verify_config():
 
 def verify_text(fs, stats):
     numbers = []
+    speakers_in_endings = 0
     pages = load(ROOT/"wiki.json")
     names = load(ROOT/"src/cards.json")
     for idx, ch in enumerate(CHARS):
@@ -65,6 +66,12 @@ def verify_text(fs, stats):
         require(ch in pages[idx+10]["url"].lower(), f"VS sequence {ch}")
         if idx < len(CHARS)-1:
             require(ch in pages[idx]["url"].lower(), f"Story sequence {ch}")
+            for block in load(LANG/f"character/{ch}/scenario.txt.jdiff").values():
+                for line in block["lines"]:
+                    name,quote,_ = line.partition("«")
+                    if quote and name.strip().rstrip(":") in [*NAMES,"Пачи","Реми"]:
+                        require(name.endswith(": "),f"Missing speaker colon in {ch} — {line}")
+                        speakers_in_endings += 1
         require(scene(original,idx,pages,stats)==overlay, f"Out of date {key}")
         mask = 0
         speakers = iter(r[0] for t in pages[idx]["tables"][1:] for r in t if r[0])
@@ -113,6 +120,7 @@ def verify_text(fs, stats):
             require(cards(read(fs[key]),names,stats)==data, key)
             require(len(xor(data,CARDS).splitlines())==100,key)
     require(sorted(numbers)==list(range(1,27)),numbers)
+    require(speakers_in_endings==175,speakers_in_endings)
     raw = read(fs["musicroom.dat"])
     translated = (LANG/"musicroom.dat").read_bytes()
     require(music(raw,pages[-1],stats)==translated,"Music room")
@@ -187,6 +195,11 @@ def verify_images(fs, stats):
             translated = compile_frame(key,i,source,frame_bytes)
             require(memoryview(new)[x:y]==translated,f"Texture {key} {i}")
             if translated is not source:
+                if key=="data/system/title.dat" and i==2:
+                    alpha = b"".join(bytes([pixel>>24])*n for n,pixel in PAIR.iter_unpack(translated[FRAME.size:]))
+                    require(not any(alpha[w*150:]),"Unexpected control hint below the logo")
+                if key=="data/system/battle.dat" and i==3:
+                    require(new[x:y]!=old[a:b],"Untranslated duel border")
                 check_layout(key,i,translated,w,h)
                 stats["labels"] += 1
             elif isinstance(source,memoryview):
@@ -242,7 +255,7 @@ if __name__ == "__main__":
     verify_images(index,counters)
     verify_patterns(index,counters)
     expected = dict(story=1535, victory=152, endings=200, diagnostic=31, cards=1000,
-                    comments=34, images=401, image_archives=105, labels=518, menu=1,
+                    comments=34, images=401, image_archives=105, labels=519, menu=1,
                     patterns=11, banners=337)
     require(counters==expected,dict(counters))
     print("OK",dict(counters))

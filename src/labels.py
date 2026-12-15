@@ -11,7 +11,7 @@ WHITE = (255,255,255)
 PALE = (207,210,255)
 RED = (255,87,56)
 SYSTEM = {"title":{2,3}, "option":{1,2}, "result":{1,2}, "resultlist":{1,2}, "replay":{1,2},
-          "battle":{0,4,5,6,7,9,10}, "select":{4,7}, "staffroll":{7}}
+          "battle":{0,3,4,5,6,7,9,10}, "select":{4,7}, "staffroll":{7}}
 NAMES = "Рейму Мариса Сакуя Алиса Пачули Ёму Ремилия Ююко Юкари Суйка Мэйлин".split()
 HUD = {
     f"data/character/{i:02}.dat": (slot,name)
@@ -161,8 +161,8 @@ def compile_frame(key,index,frame,pack):
             label((320,92,614,122),text,23,NARROW,stroke=1)
     elif system=="title":
         if index==2:
-            label((0,150,512,192),"↑ ↓  Выбор      Z / C  Подтвердить      X  Назад",21,BOLD,
-                  (205,201,218),stroke=1)
+            # The input PNG also has lettering below the logo.
+            pixels[150*w*4:] = bytes((h-150)*w*4)
         else:
             label((0,0,72,32),"©",17,"georgiab.ttf",(181,218,206))
     elif system=="staffroll":
@@ -228,6 +228,9 @@ def compile_frame(key,index,frame,pack):
         for j in range(3):
             label((528,128+35*j,576,158+35*j),f"× {j+1}",21,BOLD,stroke=1)
         label((830,126,874,140),"Взято",12,BOLD)
+    elif index==3:
+        # The same tile scrolls along all four edges. Keep both rule lines.
+        label((0,16,w,47),"граница дуэли",27,"segoeui.ttf",fixed=True)
     elif index in (4,6):
         label((0,0,w,h),"ВЫБОР СПЕЛЛ-КАРТЫ",48,SERIF)
     elif index==5:
