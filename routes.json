@@ -1,0 +1,484 @@
+{
+  "assisted_story": true,
+  "unassisted_replays": [
+    {
+      "last_sample_by_stage": {
+        "1": 3000
+      },
+      "samples": 101,
+      "last_hp": [
+        5714,
+        5000
+      ],
+      "last_score": 24100,
+      "size": 18124,
+      "sha256": "5697729ff3108cfd9259ee4671ade0f26e7eabfe1b7d9259f86631d3d94a8b85"
+    },
+    {
+      "last_sample_by_stage": {
+        "1": 9960,
+        "2": 900
+      },
+      "samples": 364,
+      "last_hp": [
+        9239,
+        1602
+      ],
+      "last_score": 221256,
+      "size": 60317,
+      "sha256": "6e9c3ee0fda39f74b7d7f93c6058c312229f549e3ff8c1ced9da71e466fd8d37"
+    }
+  ],
+  "routes": [
+    {
+      "actor": "reimu",
+      "ending": 19,
+      "stages": 5,
+      "opponents": [
+        "marisa",
+        "alice",
+        "youmu",
+        "sakuya",
+        "remilia"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 134,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "reimu",
+      "ending": 11,
+      "stages": 6,
+      "opponents": [
+        "marisa",
+        "alice",
+        "youmu",
+        "sakuya",
+        "remilia",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 171,
+      "ending_blocks": 3
+    },
+    {
+      "actor": "reimu",
+      "ending": 3,
+      "stages": 7,
+      "opponents": [
+        "marisa",
+        "alice",
+        "youmu",
+        "sakuya",
+        "remilia",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 219,
+      "ending_blocks": 10
+    },
+    {
+      "actor": "marisa",
+      "ending": 20,
+      "stages": 5,
+      "opponents": [
+        "alice",
+        "sakuya",
+        "patchouli",
+        "remilia",
+        "reimu"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 90,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "marisa",
+      "ending": 12,
+      "stages": 6,
+      "opponents": [
+        "alice",
+        "sakuya",
+        "patchouli",
+        "remilia",
+        "reimu",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 114,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "marisa",
+      "ending": 4,
+      "stages": 7,
+      "opponents": [
+        "alice",
+        "sakuya",
+        "patchouli",
+        "remilia",
+        "reimu",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 150,
+      "ending_blocks": 9
+    },
+    {
+      "actor": "sakuya",
+      "ending": 21,
+      "stages": 5,
+      "opponents": [
+        "reimu",
+        "alice",
+        "marisa",
+        "youmu",
+        "yuyuko"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 98,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "sakuya",
+      "ending": 13,
+      "stages": 6,
+      "opponents": [
+        "reimu",
+        "alice",
+        "marisa",
+        "youmu",
+        "yuyuko",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 129,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "sakuya",
+      "ending": 5,
+      "stages": 7,
+      "opponents": [
+        "reimu",
+        "alice",
+        "marisa",
+        "youmu",
+        "yuyuko",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 160,
+      "ending_blocks": 9
+    },
+    {
+      "actor": "alice",
+      "ending": 23,
+      "stages": 5,
+      "opponents": [
+        "marisa",
+        "reimu",
+        "sakuya",
+        "patchouli",
+        "youmu"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 95,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "alice",
+      "ending": 15,
+      "stages": 6,
+      "opponents": [
+        "marisa",
+        "reimu",
+        "sakuya",
+        "patchouli",
+        "youmu",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 121,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "alice",
+      "ending": 7,
+      "stages": 7,
+      "opponents": [
+        "marisa",
+        "reimu",
+        "sakuya",
+        "patchouli",
+        "youmu",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 155,
+      "ending_blocks": 13
+    },
+    {
+      "actor": "patchouli",
+      "ending": 24,
+      "stages": 5,
+      "opponents": [
+        "marisa",
+        "sakuya",
+        "alice",
+        "youmu",
+        "yuyuko"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 96,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "patchouli",
+      "ending": 16,
+      "stages": 6,
+      "opponents": [
+        "marisa",
+        "sakuya",
+        "alice",
+        "youmu",
+        "yuyuko",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 124,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "patchouli",
+      "ending": 8,
+      "stages": 7,
+      "opponents": [
+        "marisa",
+        "sakuya",
+        "alice",
+        "youmu",
+        "yuyuko",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 153,
+      "ending_blocks": 13
+    },
+    {
+      "actor": "youmu",
+      "ending": 22,
+      "stages": 5,
+      "opponents": [
+        "reimu",
+        "marisa",
+        "patchouli",
+        "sakuya",
+        "remilia"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 91,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "youmu",
+      "ending": 14,
+      "stages": 6,
+      "opponents": [
+        "reimu",
+        "marisa",
+        "patchouli",
+        "sakuya",
+        "remilia",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 119,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "youmu",
+      "ending": 6,
+      "stages": 7,
+      "opponents": [
+        "reimu",
+        "marisa",
+        "patchouli",
+        "sakuya",
+        "remilia",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 156,
+      "ending_blocks": 12
+    },
+    {
+      "actor": "remilia",
+      "ending": 25,
+      "stages": 5,
+      "opponents": [
+        "sakuya",
+        "marisa",
+        "reimu",
+        "youmu",
+        "yuyuko"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 77,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "remilia",
+      "ending": 17,
+      "stages": 6,
+      "opponents": [
+        "sakuya",
+        "marisa",
+        "reimu",
+        "youmu",
+        "yuyuko",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 100,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "remilia",
+      "ending": 9,
+      "stages": 7,
+      "opponents": [
+        "sakuya",
+        "marisa",
+        "reimu",
+        "youmu",
+        "yuyuko",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 124,
+      "ending_blocks": 19
+    },
+    {
+      "actor": "yuyuko",
+      "ending": 26,
+      "stages": 5,
+      "opponents": [
+        "youmu",
+        "marisa",
+        "reimu",
+        "sakuya",
+        "remilia"
+      ],
+      "continued": [
+        1
+      ],
+      "dialogue": 82,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "yuyuko",
+      "ending": 18,
+      "stages": 6,
+      "opponents": [
+        "youmu",
+        "marisa",
+        "reimu",
+        "sakuya",
+        "remilia",
+        "yukari"
+      ],
+      "continued": [
+        6
+      ],
+      "dialogue": 104,
+      "ending_blocks": 4
+    },
+    {
+      "actor": "yuyuko",
+      "ending": 10,
+      "stages": 7,
+      "opponents": [
+        "youmu",
+        "marisa",
+        "reimu",
+        "sakuya",
+        "remilia",
+        "yukari",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 133,
+      "ending_blocks": 17
+    },
+    {
+      "actor": "yukari",
+      "ending": 2,
+      "stages": 7,
+      "opponents": [
+        "remilia",
+        "alice",
+        "youmu",
+        "marisa",
+        "reimu",
+        "yuyuko",
+        "suika"
+      ],
+      "continued": [],
+      "dialogue": 142,
+      "ending_blocks": 17
+    },
+    {
+      "actor": "suika",
+      "ending": 1,
+      "stages": 7,
+      "opponents": [
+        "sakuya",
+        "alice",
+        "youmu",
+        "patchouli",
+        "marisa",
+        "remilia",
+        "reimu"
+      ],
+      "continued": [],
+      "dialogue": 143,
+      "ending_blocks": 18
+    }
+  ]
+}

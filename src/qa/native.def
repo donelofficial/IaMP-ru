@@ -1,0 +1,8 @@
+LIBRARY qa075
+EXPORTS
+ thcrap_plugin_init=thcrap_plugin_init@0
+ BP_qa075
+ BP_qa_title
+ BP_qa_options
+ BP_qa_scores
+ BP_qa_select

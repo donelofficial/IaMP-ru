@@ -1,0 +1,101 @@
+diff --git a/Makefile b/Makefile
+index a8244c3d..60055b11 100644
+--- a/Makefile
++++ b/Makefile
+@@ -221,6 +221,7 @@ THCRAP_TASOFRO_SRCS = \
+ 	thcrap_tasofro/src/thcrap_tasofro.cpp \
+ 
+ THCRAP_TASOFRO_OBJS = $(THCRAP_TASOFRO_SRCS:.cpp=.o)
++THCRAP_TASOFRO_OBJS += thcrap_tasofro/src/th075.o
+ $(THCRAP_TASOFRO_OBJS): CXXFLAGS += -Ilibs/135tk/Act-Nut-lib
+ # gcc suggests to use parenthesis because the no-parenthesis
+ # version is ambiguous... and it is indeed ambiguous. So much
+diff --git a/thcrap_tasofro/src/thcrap_tasofro.cpp b/thcrap_tasofro/src/thcrap_tasofro.cpp
+index d29e881f..fb3d142e 100644
+--- a/thcrap_tasofro/src/thcrap_tasofro.cpp
++++ b/thcrap_tasofro/src/thcrap_tasofro.cpp
+@@ -18,6 +18,9 @@ static tasofro_game_t game_id_from_string(const char *game)
+ 	if (game == NULL) {
+ 		return TH_NONE;
+ 	}
++	else if (!strcmp(game, "th075")) {
++		return TH075;
++	}
+ 	else if (!strcmp(game, "megamari")) {
+ 		return TH_MEGAMARI;
+ 	}
+@@ -50,14 +53,15 @@ static tasofro_game_t game_id_from_string(const char *game)
+ 
+ int TH_STDCALL thcrap_plugin_init()
+ {
++	game_id = game_id_from_string(runconfig_game_get());
++	if (game_id == TH075) {
++		return th075_init();
++	}
+ 	int base_tasofro_needed = stack_check_if_unneeded("base_tasofro");
+ 	if (base_tasofro_needed == 1) {
+ 		return 1;
+ 	}
+ 
+-	const char *game = runconfig_game_get();
+-	game_id = game_id_from_string(game);
+-
+ 	if(base_tasofro_needed == -1) {
+ 		if(game_id == TH145) {
+ 			log_mboxf(NULL, MB_OK | MB_ICONINFORMATION,
+diff --git a/thcrap_tasofro/src/thcrap_tasofro.h b/thcrap_tasofro/src/thcrap_tasofro.h
+index 31cddf8c..af8f6b66 100644
+--- a/thcrap_tasofro/src/thcrap_tasofro.h
++++ b/thcrap_tasofro/src/thcrap_tasofro.h
+@@ -13,6 +13,7 @@
+ 
+ typedef enum {
+ 	TH_NONE,
++	TH075,
+ 
+ 	// • nsml engine
+ 	TH_MEGAMARI,
+@@ -58,6 +59,7 @@ extern "C" {
+ #endif
+ 
+ int TH_STDCALL thcrap_plugin_init();
++int th075_init(void);
+ int nsml_init();
+ int th135_init();
+ int th175_init();
+diff --git a/thcrap_tasofro/thcrap_tasofro.def b/thcrap_tasofro/thcrap_tasofro.def
+index 7646b153..341e1e6d 100644
+--- a/thcrap_tasofro/thcrap_tasofro.def
++++ b/thcrap_tasofro/thcrap_tasofro.def
+@@ -1,5 +1,17 @@
+ EXPORTS
+ 	thcrap_plugin_init	@1
++	BP_th075_resource
++	BP_th075_image
++	BP_th075_caption
++	BP_th075_dialog
++	BP_th075_empty_score
++	BP_th075_empty_record
++	BP_th075_title_keys
++	BP_th075_window_key
++	BP_th075_poll_keys
++	th075_glyph
++	th075_font
++	th075_mod_exit
+ 	nsml_mod_init
+ 	nsml_mod_detour
+ 	nsml_mod_exit
+diff --git a/thcrap_tasofro/thcrap_tasofro.vcxproj b/thcrap_tasofro/thcrap_tasofro.vcxproj
+index 75ebaa4a..80827f94 100644
+--- a/thcrap_tasofro/thcrap_tasofro.vcxproj
++++ b/thcrap_tasofro/thcrap_tasofro.vcxproj
+@@ -61,6 +61,9 @@
+     <ClCompile Include="src\spellcards_generator.cpp" />
+     <ClCompile Include="src\tasofro_file.cpp" />
+     <ClCompile Include="src\tfcs.cpp" />
++    <ClCompile Include="src\th075.c">
++      <PrecompiledHeader>NotUsing</PrecompiledHeader>
++    </ClCompile>
+     <ClCompile Include="src\th135.cpp" />
+     <ClCompile Include="src\th155_bmp_font.cpp" />
+     <ClCompile Include="src\th175.cpp" />

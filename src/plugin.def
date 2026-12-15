@@ -1,0 +1,15 @@
+LIBRARY thcrap_tasofro_075
+EXPORTS
+ thcrap_plugin_init=thcrap_plugin_init@0
+ BP_th075_resource
+ BP_th075_image
+ BP_th075_caption
+ BP_th075_dialog
+ BP_th075_empty_score
+ BP_th075_empty_record
+ BP_th075_title_keys
+ BP_th075_window_key
+ BP_th075_poll_keys
+ th075_glyph=th075_glyph@28
+ th075_font=th075_font@56
+ th075_mod_exit

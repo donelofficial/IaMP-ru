@@ -1,0 +1,8 @@
+LIBRARY routes
+EXPORTS
+ thcrap_plugin_init=thcrap_plugin_init@0
+ BP_route_step
+ BP_route_keys
+ BP_route_fade
+ BP_route_line
+ BP_route_after

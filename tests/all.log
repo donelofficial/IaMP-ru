@@ -1,0 +1,7983 @@
+start 0 1
+scene 657be0 0 0 0 0 0 0
+texts 0
+scene 65824c 0 0 0 0 0 181
+texts 0
+scene 657bb4 0 0 0 0 0 15
+texts 0
+scene 658334 1 0 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 67ec6591
+line c9572cbb
+line 26c42d39
+line b7551b0e
+line abda8dad
+line 7429a431
+line cecd2fa9
+line fd42ce09
+line 79eb15ac
+line dc933bfe
+line 74e9cc3d
+line adaa4c9e
+line 9f1c95e2
+line 3aa66964
+line da669d2e
+line 5a3dacf9
+line 05388b69
+line e71d1d34
+line 01a4533d
+battle 579 0 10000 4000 1 2 3 1
+battle 759 1 10000 4000 1 2 3 1
+battle 843 10 10000 4000 1 2 3 1
+battle 1133 9 10000 4000 1 2 3 1
+battle 1273 1 10000 4000 1 2 3 1
+battle 1417 10 0 4000 1 1 3 1
+battle 1707 9 0 4000 1 1 3 1
+battle 1800 9 10000 4000 1 1 3 1
+battle 1847 1 10000 4000 1 1 3 1
+battle 2013 10 10000 4000 1 1 3 1
+battle 2303 9 10000 4000 1 1 3 1
+battle 2443 1 10000 4000 1 1 3 1
+battle 2545 10 0 4000 1 0 3 1
+battle 2835 9 0 4000 1 0 3 1
+battle 2975 1 10000 4000 1 0 3 1
+battle 3050 10 10000 4000 1 0 3 1
+battle 3340 9 10000 4000 1 0 3 1
+battle 3480 1 10000 4000 1 0 3 1
+battle 3577 11 0 4000 1 0 3 1
+battle 3600 11 0 4000 1 0 3 1
+battle 3747 12 0 4000 1 0 3 1
+battle 3846 268 0 4000 1 0 3 1
+battle 3852 13 0 4000 1 2 2 1
+battle 4156 9 10000 10000 1 2 2 1
+battle 4296 1 10000 4000 1 2 2 1
+battle 4452 9 10000 5000 1 2 2 1
+battle 4582 1 10000 5000 1 2 2 1
+battle 4964 9 10000 0 1 2 2 1
+battle 5195 1 10000 5000 1 2 2 1
+battle 5390 11 10000 0 1 2 2 1
+battle 5400 11 10000 0 1 2 2 1
+battle 5560 7 10000 0 1 2 2 3
+line 3e5af9ba
+line f6d6d0b9
+line 015c94e3
+line ce8a7ccd
+line 57b6361a
+scene 658038 1 0 1 2 2 5622
+texts 24
+scene 657bb4 1 0 1 2 2 15
+texts 0
+scene 658334 2 0 3 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line f200e1ac
+line 340a2103
+line 81e153f2
+line d897f9a6
+line 6c0e333d
+line cf98240d
+line aee801c9
+line fd82241d
+line b92e59e1
+line d4a76aec
+line b699787f
+line 8827eba8
+line 013af0e4
+line 7ddbd1a4
+line 82dc827a
+line ca4b15c2
+line 92518eca
+line a9e6981a
+line 225b3a4c
+line 0ff048e9
+battle 587 0 10000 4000 2 2 2 1
+battle 767 1 10000 4000 2 2 2 1
+battle 863 9 10000 5000 2 2 2 1
+battle 998 1 10000 5000 2 2 2 1
+battle 1189 9 10000 0 2 2 2 1
+battle 1425 1 10000 5000 2 2 2 1
+battle 1654 11 10000 0 2 2 2 1
+battle 1800 11 10000 0 2 2 2 1
+battle 1824 7 10000 0 2 2 2 3
+line 79efe31c
+line 7d929673
+line d7db1a86
+line 797e28be
+line f790e728
+line 0983e62f
+line 00504679
+scene 658038 2 0 3 2 2 1898
+texts 27
+scene 657bb4 2 0 3 2 2 15
+texts 0
+scene 658334 3 0 5 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line 5c75875c
+line e6dd705a
+line 0de8a66e
+line 4c9e76d0
+line 2d886620
+line 767aa12f
+line eaccadaa
+line 9e54c409
+line 25f24a25
+line 6a07feda
+line 9abced47
+line c3c2685b
+line 4566c58b
+line 8c6743ac
+line b87bf1e5
+line b1d202b3
+line dc56f284
+line ef275143
+line 2a1bb8e4
+line 9eeac6e7
+line 31b4666a
+line a46225e2
+line 9579db62
+battle 607 0 10000 4000 3 2 2 1
+battle 787 1 10000 4000 3 2 2 1
+battle 1022 9 10000 5000 3 2 2 1
+battle 1151 1 10000 5000 3 2 2 1
+battle 1752 9 10000 0 3 2 2 1
+battle 1800 9 10000 5000 3 2 2 1
+battle 1939 1 10000 5000 3 2 2 1
+battle 2484 9 10000 5000 3 2 2 1
+battle 2611 1 10000 5000 3 2 2 1
+battle 2692 9 10000 0 3 2 2 1
+battle 2935 1 10000 5000 3 2 2 1
+battle 3072 11 10000 0 3 2 2 1
+battle 3242 7 10000 0 3 2 2 3
+line a11cf801
+line b0eae084
+line 8da57fcd
+line 54b369be
+line 4e49184f
+line f96c3b47
+scene 658038 3 0 5 2 3 3312
+texts 29
+scene 657bb4 3 0 5 2 3 15
+texts 0
+scene 658334 4 0 2 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 9cb9cee2
+line e43c1c26
+line ddca7a79
+line 192e15f5
+line 1de3ae98
+line a56b2758
+line a0192886
+line 78c3efb8
+line 2bdaab56
+line 25cff261
+line 5060633c
+line b345b848
+line f8b99f8b
+line 5eb72d0a
+line 5657217f
+line e8d6556b
+line 1e0d599b
+line c5ea52d0
+line 3d19f52c
+line c293c3e5
+line f5c17b82
+line bedf2773
+line 35b09241
+line f8fd09f7
+line 78b237bb
+battle 754 0 10000 4000 4 3 2 1
+battle 934 1 10000 4000 4 3 2 1
+battle 1013 9 10000 5000 4 3 2 1
+battle 1159 1 10000 5000 4 3 2 1
+battle 1669 9 10000 0 4 3 2 1
+battle 1800 9 10000 6000 4 3 2 1
+battle 1846 1 10000 6000 4 3 2 1
+battle 2022 9 10000 5000 4 3 2 1
+battle 2161 1 10000 5000 4 3 2 1
+battle 2313 9 10000 0 4 3 2 1
+battle 2569 1 10000 5000 4 3 2 1
+battle 2771 11 10000 0 4 3 2 1
+battle 2941 7 10000 1 4 3 2 3
+line 59c7ea7e
+line be48fbf1
+line 551c5e7c
+line 7bbb660e
+line 1a86bdc1
+line 1c04a117
+line 61606c7f
+line 97c147d7
+scene 658038 4 0 2 2 3 3025
+texts 33
+scene 657bb4 4 0 2 2 3 15
+texts 0
+scene 658334 5 0 6 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line 576905e3
+line 90a32f5a
+line 8ffb7e5a
+line 24011586
+line f5a9ea76
+line cbb51067
+line 1d570964
+line 8cfd0564
+line e309c41f
+line f797eaf3
+line 09e0d1cf
+line 9017bc3d
+line e1c70f92
+line 90bf0d87
+line 1c3259ec
+line 0efe363c
+line 04a8153a
+line eb0cba85
+line 05e65238
+line 97f626d0
+line f0b5737a
+battle 593 0 10000 4000 5 3 2 1
+battle 773 1 10000 4000 5 3 2 1
+battle 913 9 10000 5000 5 3 2 1
+battle 1061 1 10000 5000 5 3 2 1
+battle 1342 9 10000 0 5 3 2 1
+battle 1600 1 10000 5000 5 3 2 1
+battle 1782 9 10000 0 5 3 2 1
+battle 1800 9 10000 1600 5 3 2 1
+battle 1973 1 10000 6000 5 3 2 1
+battle 2068 9 8875 5000 5 3 2 1
+battle 2216 1 8875 5000 5 3 2 1
+battle 2360 9 10000 0 5 3 2 1
+battle 2629 1 10000 5000 5 3 2 1
+battle 3465 11 10000 0 5 3 2 1
+battle 3600 11 10000 1 5 3 2 1
+battle 3635 7 10000 1 5 3 2 3
+scene 658038 5 0 6 2 3 3755
+texts 21
+scene 657b7c 8 0 6 2 3 8
+texts 0
+line 5e5dd8e8
+line 5e5dd8e8
+line 5e5dd8e8
+line b9c834c9
+line b9c834c9
+line e2843797
+line e2843797
+line dfdec801
+ending 0 1 8 19 8
+line dfdec801
+ending 0 1 8 19 9
+line dfdec801
+ending 0 1 8 19 10
+line dfdec801
+ending 0 1 8 19 11
+scene 657f64 8 0 6 2 3 128
+texts 11
+scene 658308 8 0 0 2 3 57
+texts 0
+start 0 2
+scene 65824c 8 0 0 2 3 1
+texts 0
+scene 657bb4 0 0 0 2 3 15
+texts 0
+scene 658334 1 0 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 67ec6591
+line c9572cbb
+line 26c42d39
+line b7551b0e
+line abda8dad
+line 7429a431
+line cecd2fa9
+line fd42ce09
+line 79eb15ac
+line dc933bfe
+line 74e9cc3d
+line adaa4c9e
+line 9f1c95e2
+line 3aa66964
+line da669d2e
+line 5a3dacf9
+line 05388b69
+line e71d1d34
+line 01a4533d
+battle 579 0 10000 4000 1 2 3 1
+battle 759 1 10000 4000 1 2 3 1
+battle 1433 9 10000 5000 1 2 3 1
+battle 1560 1 10000 5000 1 2 3 1
+battle 1800 1 10000 52 1 2 3 1
+battle 1811 9 10000 0 1 2 3 1
+battle 2042 1 10000 5000 1 2 3 1
+battle 2184 11 10000 0 1 2 3 1
+battle 2354 7 10000 0 1 2 3 3
+line 3e5af9ba
+line f6d6d0b9
+line 015c94e3
+line ce8a7ccd
+line 57b6361a
+scene 658038 1 0 1 3 2 2416
+texts 24
+scene 657bb4 1 0 1 3 2 15
+texts 0
+scene 658334 2 0 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line f200e1ac
+line 340a2103
+line 81e153f2
+line d897f9a6
+line 6c0e333d
+line cf98240d
+line aee801c9
+line fd82241d
+line b92e59e1
+line d4a76aec
+line b699787f
+line 8827eba8
+line 013af0e4
+line 7ddbd1a4
+line 82dc827a
+line ca4b15c2
+line 92518eca
+line a9e6981a
+line 225b3a4c
+line 0ff048e9
+battle 587 0 10000 4000 2 2 3 1
+battle 767 1 10000 4000 2 2 3 1
+battle 854 9 10000 5000 2 2 3 1
+battle 981 1 10000 5000 2 2 3 1
+battle 1273 9 10000 0 2 2 3 1
+battle 1518 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 1934 11 10000 0 2 2 3 1
+battle 2104 7 10000 1 2 2 3 3
+line 79efe31c
+line 7d929673
+line d7db1a86
+line 797e28be
+line f790e728
+line 0983e62f
+line 00504679
+scene 658038 2 0 3 3 2 2178
+texts 27
+scene 657bb4 2 0 3 3 2 15
+texts 0
+scene 658334 3 0 5 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 5c75875c
+line e6dd705a
+line 0de8a66e
+line 4c9e76d0
+line 2d886620
+line 767aa12f
+line eaccadaa
+line 9e54c409
+line 25f24a25
+line 6a07feda
+line 9abced47
+line c3c2685b
+line 4566c58b
+line 8c6743ac
+line b87bf1e5
+line b1d202b3
+line dc56f284
+line ef275143
+line 2a1bb8e4
+line 9eeac6e7
+line 31b4666a
+line a46225e2
+line 9579db62
+battle 607 0 10000 4000 3 2 3 1
+battle 787 1 10000 4000 3 2 3 1
+battle 873 9 10000 5000 3 2 3 1
+battle 1002 1 10000 5000 3 2 3 1
+battle 1096 9 10000 0 3 2 3 1
+battle 1303 1 10000 5000 3 2 3 1
+battle 1800 1 10000 125 3 2 3 1
+battle 2360 9 10000 5000 3 2 3 1
+battle 2487 1 10000 5000 3 2 3 1
+battle 3564 9 10000 0 3 2 3 1
+battle 3600 9 10000 5000 3 2 3 1
+battle 3803 1 10000 5000 3 2 3 1
+battle 4030 11 10000 0 3 2 3 1
+battle 4200 7 10000 0 3 2 3 3
+line a11cf801
+line b0eae084
+line 8da57fcd
+line 54b369be
+line 4e49184f
+line f96c3b47
+scene 658038 3 0 5 3 3 4271
+texts 29
+scene 657bb4 3 0 5 3 3 15
+texts 0
+scene 658334 4 0 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 9cb9cee2
+line e43c1c26
+line ddca7a79
+line 192e15f5
+line 1de3ae98
+line a56b2758
+line a0192886
+line 78c3efb8
+line 2bdaab56
+line 25cff261
+line 5060633c
+line b345b848
+line f8b99f8b
+line 5eb72d0a
+line 5657217f
+line e8d6556b
+line 1e0d599b
+line c5ea52d0
+line 3d19f52c
+line c293c3e5
+line f5c17b82
+line bedf2773
+line 35b09241
+line f8fd09f7
+line 78b237bb
+battle 754 0 10000 4000 4 3 3 1
+battle 934 1 10000 4000 4 3 3 1
+battle 1018 9 10000 5000 4 3 3 1
+battle 1170 1 10000 5000 4 3 3 1
+battle 1324 9 10000 0 4 3 3 1
+battle 1525 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 1907 9 10000 5000 4 3 3 1
+battle 2061 1 10000 5000 4 3 3 1
+battle 2187 9 10000 0 4 3 3 1
+battle 2443 1 10000 5000 4 3 3 1
+battle 2705 11 10000 0 4 3 3 1
+battle 2875 7 10000 1 4 3 3 3
+line 59c7ea7e
+line be48fbf1
+line 551c5e7c
+line 7bbb660e
+line 1a86bdc1
+line 1c04a117
+line 61606c7f
+line 97c147d7
+scene 658038 4 0 2 3 3 2955
+texts 33
+scene 657bb4 4 0 2 3 3 15
+texts 0
+scene 658334 5 0 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 576905e3
+line 90a32f5a
+line 8ffb7e5a
+line 24011586
+line f5a9ea76
+line cbb51067
+line 1d570964
+line 8cfd0564
+line e309c41f
+line f797eaf3
+line 09e0d1cf
+line 9017bc3d
+line e1c70f92
+line 90bf0d87
+line 1c3259ec
+line 0efe363c
+line 04a8153a
+line eb0cba85
+line 05e65238
+line 97f626d0
+line f0b5737a
+battle 593 0 10000 4000 5 3 3 1
+battle 773 1 10000 4000 5 3 3 1
+battle 893 9 10000 5000 5 3 3 1
+battle 1041 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 3600 1 10000 125 5 3 3 1
+battle 4904 9 10000 0 5 3 3 1
+battle 5178 1 10000 5000 5 3 3 1
+battle 5313 9 10000 0 5 3 3 1
+battle 5400 9 10000 6000 5 3 3 1
+battle 5504 1 10000 6000 5 3 3 1
+battle 5694 9 10000 5000 5 3 3 1
+battle 5869 1 10000 5000 5 3 3 1
+battle 6008 9 10000 0 5 3 3 1
+battle 6266 1 10000 5000 5 3 3 1
+battle 7200 1 10000 125 5 3 3 1
+battle 7506 11 10000 0 5 3 3 1
+battle 7676 7 10000 0 5 3 3 3
+line d58f56df
+line a0639912
+line f42373ea
+line 5aafffd7
+line d00aede0
+line 61f98e04
+line 993fd745
+scene 658038 5 0 6 3 3 7750
+texts 28
+scene 657bb4 5 0 6 3 3 15
+texts 0
+scene 658334 6 0 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 69c2c86e
+line e6ecafa8
+line 7a30f7a5
+line 2c9ab715
+line 10fa237d
+line 57b85362
+line 35ed2091
+line 7ebf583a
+line 88322fd5
+line 7ebbd60c
+line 25ea6cec
+line c82a007d
+line 9cbada64
+line 90ff2c40
+line 97cc3eb4
+line 38c5f360
+line b5d974c5
+line 5d04cfca
+line 441df4e2
+line eb98945a
+line a165ea0f
+line 3fed594c
+line 7d7ca62a
+line e8422201
+line e74d9d53
+line 0b78dbe5
+line 59c8951a
+line a25b554f
+line f37644c1
+line c1db4ca4
+battle 754 0 10000 4000 6 3 3 1
+battle 934 1 10000 4000 6 3 3 1
+battle 1137 10 10000 4000 6 3 3 1
+battle 1427 9 9439 4000 6 3 3 1
+battle 1567 1 10000 4000 6 3 3 1
+battle 1671 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 1961 9 0 4000 6 2 3 1
+battle 2101 1 10000 4000 6 2 3 1
+battle 2254 10 10000 4000 6 2 3 1
+battle 2544 9 10000 4000 6 2 3 1
+battle 2684 1 10000 4000 6 2 3 1
+battle 2818 10 0 4000 6 1 3 1
+battle 3108 9 0 4000 6 1 3 1
+battle 3248 1 10000 4000 6 1 3 1
+battle 3327 10 10000 4000 6 1 3 1
+battle 3600 10 9438 4000 6 1 3 1
+battle 3617 9 9438 4000 6 1 3 1
+battle 3757 1 10000 4000 6 1 3 1
+battle 3853 10 0 4000 6 0 3 1
+battle 4143 9 0 4000 6 0 3 1
+battle 4283 1 10000 4000 6 0 3 1
+battle 4354 10 10000 4000 6 0 3 1
+battle 4644 9 9439 4000 6 0 3 1
+battle 4784 1 10000 4000 6 0 3 1
+battle 4885 11 0 4000 6 0 3 1
+battle 5055 12 0 4000 6 0 3 1
+battle 5154 268 0 4000 6 0 3 1
+battle 5161 13 0 4000 6 2 2 1
+battle 5400 13 10000 10000 6 2 2 1
+battle 5466 9 10000 10000 6 2 2 1
+battle 5606 1 10000 4000 6 2 2 1
+battle 6068 9 10000 5000 6 2 2 1
+battle 6246 1 10000 5000 6 2 2 1
+battle 6412 9 10000 0 6 2 2 1
+battle 6704 1 10000 5000 6 2 2 1
+battle 6858 9 9500 0 6 2 2 1
+battle 7039 1 9500 6000 6 2 2 1
+battle 7140 9 10000 5000 6 2 2 1
+battle 7200 9 10000 5000 6 2 2 1
+battle 7309 1 10000 5000 6 2 2 1
+battle 7793 9 10000 0 6 2 2 1
+battle 8096 1 10000 5000 6 2 2 1
+battle 9000 1 10000 6 6 2 2 1
+debug 0 0 1 0 1 10000 6
+battle 10631 9 10000 0 6 2 2 1
+battle 10800 9 10000 5000 6 2 2 1
+battle 10919 1 10000 5000 6 2 2 1
+battle 11354 11 10000 0 6 2 2 1
+battle 11524 7 10000 0 6 2 2 3
+scene 658038 6 0 8 2 2 11644
+texts 30
+scene 657b7c 9 0 8 2 2 8
+texts 0
+line e81725e8
+line e81725e8
+line e81725e8
+line 589316c9
+line 589316c9
+line 589316c9
+line 589316c9
+line e49ea91c
+ending 0 2 9 11 8
+line e49ea91c
+ending 0 2 9 11 9
+line e49ea91c
+ending 0 2 9 11 10
+scene 657f64 9 0 8 2 2 121
+texts 10
+scene 658308 9 0 0 2 2 57
+texts 0
+start 0 0
+scene 65824c 9 0 0 2 2 1
+texts 0
+scene 657bb4 0 0 0 2 2 15
+texts 0
+scene 658334 1 0 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 67ec6591
+line c9572cbb
+line 26c42d39
+line b7551b0e
+line abda8dad
+line 7429a431
+line cecd2fa9
+line fd42ce09
+line 79eb15ac
+line dc933bfe
+line 74e9cc3d
+line adaa4c9e
+line 9f1c95e2
+line 3aa66964
+line da669d2e
+line 5a3dacf9
+line 05388b69
+line e71d1d34
+line 01a4533d
+battle 579 0 10000 4000 1 2 3 1
+battle 759 1 10000 4000 1 2 3 1
+battle 968 9 10000 5000 1 2 3 1
+battle 1098 1 10000 5000 1 2 3 1
+battle 1392 9 10000 0 1 2 3 1
+battle 1623 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 1808 11 10000 0 1 2 3 1
+battle 1978 7 10000 0 1 2 3 3
+line 3e5af9ba
+line f6d6d0b9
+line 015c94e3
+line ce8a7ccd
+line 57b6361a
+scene 658038 1 0 1 3 2 2038
+texts 24
+scene 657bb4 1 0 1 3 2 15
+texts 0
+scene 658334 2 0 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line f200e1ac
+line 340a2103
+line 81e153f2
+line d897f9a6
+line 6c0e333d
+line cf98240d
+line aee801c9
+line fd82241d
+line b92e59e1
+line d4a76aec
+line b699787f
+line 8827eba8
+line 013af0e4
+line 7ddbd1a4
+line 82dc827a
+line ca4b15c2
+line 92518eca
+line a9e6981a
+line 225b3a4c
+line 0ff048e9
+battle 587 0 10000 4000 2 2 3 1
+battle 767 1 10000 4000 2 2 3 1
+battle 1041 9 10000 5000 2 2 3 1
+battle 1185 1 10000 5000 2 2 3 1
+battle 1511 9 10000 0 2 2 3 1
+battle 1771 1 10000 5000 2 2 3 1
+battle 1800 1 10000 5000 2 2 3 1
+battle 2027 11 10000 0 2 2 3 1
+battle 2197 7 10000 1 2 2 3 3
+line 79efe31c
+line 7d929673
+line d7db1a86
+line 797e28be
+line f790e728
+line 0983e62f
+line 00504679
+scene 658038 2 0 3 3 2 2276
+texts 27
+scene 657bb4 2 0 3 3 2 15
+texts 0
+scene 658334 3 0 5 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 5c75875c
+line e6dd705a
+line 0de8a66e
+line 4c9e76d0
+line 2d886620
+line 767aa12f
+line eaccadaa
+line 9e54c409
+line 25f24a25
+line 6a07feda
+line 9abced47
+line c3c2685b
+line 4566c58b
+line 8c6743ac
+line b87bf1e5
+line b1d202b3
+line dc56f284
+line ef275143
+line 2a1bb8e4
+line 9eeac6e7
+line 31b4666a
+line a46225e2
+line 9579db62
+battle 607 0 10000 4000 3 2 3 1
+battle 787 1 10000 4000 3 2 3 1
+battle 983 9 9500 5000 3 2 3 1
+battle 1112 1 9500 5000 3 2 3 1
+battle 1538 9 10000 0 3 2 3 1
+battle 1731 1 10000 5000 3 2 3 1
+battle 1800 1 9200 5000 3 2 3 1
+battle 2358 9 10000 5000 3 2 3 1
+battle 2487 1 10000 5000 3 2 3 1
+battle 2603 9 10000 0 3 2 3 1
+battle 2842 1 10000 5000 3 2 3 1
+battle 2922 11 10000 0 3 2 3 1
+battle 3092 7 10000 0 3 2 3 3
+line a11cf801
+line b0eae084
+line 8da57fcd
+line 54b369be
+line 4e49184f
+line f96c3b47
+scene 658038 3 0 5 3 3 3158
+texts 29
+scene 657bb4 3 0 5 3 3 15
+texts 0
+scene 658334 4 0 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 9cb9cee2
+line e43c1c26
+line ddca7a79
+line 192e15f5
+line 1de3ae98
+line a56b2758
+line a0192886
+line 78c3efb8
+line 2bdaab56
+line 25cff261
+line 5060633c
+line b345b848
+line f8b99f8b
+line 5eb72d0a
+line 5657217f
+line e8d6556b
+line 1e0d599b
+line c5ea52d0
+line 3d19f52c
+line c293c3e5
+line f5c17b82
+line bedf2773
+line 35b09241
+line f8fd09f7
+line 78b237bb
+battle 754 0 10000 4000 4 3 3 1
+battle 934 1 10000 4000 4 3 3 1
+battle 1018 9 10000 5000 4 3 3 1
+battle 1164 1 10000 5000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 2152 9 10000 0 4 3 3 1
+battle 2318 1 10000 6000 4 3 3 1
+battle 2394 9 10000 5000 4 3 3 1
+battle 2537 1 10000 5000 4 3 3 1
+battle 2658 9 10000 0 4 3 3 1
+battle 2914 1 10000 5000 4 3 3 1
+battle 3138 11 10000 0 4 3 3 1
+battle 3308 7 10000 0 4 3 3 3
+line 59c7ea7e
+line be48fbf1
+line 551c5e7c
+line 7bbb660e
+line 1a86bdc1
+line 1c04a117
+line 61606c7f
+line 97c147d7
+scene 658038 4 0 2 3 3 3389
+texts 33
+scene 657bb4 4 0 2 3 3 15
+texts 0
+scene 658334 5 0 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 576905e3
+line 90a32f5a
+line 8ffb7e5a
+line 24011586
+line f5a9ea76
+line cbb51067
+line 1d570964
+line 8cfd0564
+line e309c41f
+line f797eaf3
+line 09e0d1cf
+line 9017bc3d
+line e1c70f92
+line 90bf0d87
+line 1c3259ec
+line 0efe363c
+line 04a8153a
+line eb0cba85
+line 05e65238
+line 97f626d0
+line f0b5737a
+battle 593 0 10000 4000 5 3 3 1
+battle 773 1 10000 4000 5 3 3 1
+battle 938 9 10000 5000 5 3 3 1
+battle 1086 1 10000 5000 5 3 3 1
+battle 1213 9 10000 0 5 3 3 1
+battle 1462 1 10000 5000 5 3 3 1
+battle 1641 9 10000 0 5 3 3 1
+battle 1800 9 10000 6000 5 3 3 1
+battle 1823 1 10000 6000 5 3 3 1
+battle 2027 9 10000 5000 5 3 3 1
+battle 2175 1 10000 5000 5 3 3 1
+battle 2602 9 10000 0 5 3 3 1
+battle 2868 1 10000 5000 5 3 3 1
+battle 2977 11 10000 0 5 3 3 1
+battle 3147 7 10000 0 5 3 3 3
+line d58f56df
+line a0639912
+line f42373ea
+line 5aafffd7
+line d00aede0
+line 61f98e04
+line 993fd745
+scene 658038 5 0 6 3 3 3221
+texts 28
+scene 657bb4 5 0 6 3 3 15
+texts 0
+scene 658334 6 0 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 69c2c86e
+line e6ecafa8
+line 7a30f7a5
+line 2c9ab715
+line 10fa237d
+line 57b85362
+line 35ed2091
+line 7ebf583a
+line 88322fd5
+line 7ebbd60c
+line 25ea6cec
+line c82a007d
+line 9cbada64
+line 90ff2c40
+line 97cc3eb4
+line 38c5f360
+line b5d974c5
+line 5d04cfca
+line 441df4e2
+line eb98945a
+line a165ea0f
+line 3fed594c
+line 7d7ca62a
+line e8422201
+line e74d9d53
+line 0b78dbe5
+line 59c8951a
+line a25b554f
+line f37644c1
+line c1db4ca4
+battle 754 0 10000 4000 6 3 3 1
+battle 934 1 10000 4000 6 3 3 1
+battle 1238 9 10000 5000 6 3 3 1
+battle 1416 1 10000 5000 6 3 3 1
+battle 1800 1 10000 15 6 3 3 1
+battle 2331 9 10000 0 6 3 3 1
+battle 2623 1 10000 5000 6 3 3 1
+battle 3015 9 10000 0 6 3 3 1
+battle 3193 1 10000 6000 6 3 3 1
+battle 3472 9 10000 5000 6 3 3 1
+battle 3600 9 10000 5000 6 3 3 1
+battle 3644 1 10000 5000 6 3 3 1
+battle 4855 9 10000 0 6 3 3 1
+battle 5161 1 10000 5000 6 3 3 1
+battle 5400 1 10000 125 6 3 3 1
+battle 7200 1 10000 125 6 3 3 1
+battle 9000 1 10000 125 6 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 10800 1 10000 125 6 3 3 1
+battle 11536 9 10000 0 6 3 3 1
+battle 11831 1 10000 5000 6 3 3 1
+battle 11989 11 10000 0 6 3 3 1
+battle 12159 7 10000 0 6 3 3 3
+line 063be144
+line c9a2da43
+line 4b46e37b
+line 37b21d87
+line 57bf4329
+line 0b84dcc0
+line 9e50321f
+scene 658038 6 0 8 3 3 12237
+texts 37
+scene 657bb4 6 0 8 3 3 15
+texts 0
+scene 658334 7 0 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 1a3b9a48
+line 91e7fa5e
+line f393cb71
+line 43a6b8c7
+line 11b3123b
+line f6da0bf4
+line b5b8c02f
+line 673ce1a3
+line 24cf7d78
+line 5110b634
+line 694c700a
+line 11977c31
+line 25675d74
+line e599026b
+line 9c5c6d3b
+line 1cacee0d
+line 290eeed2
+line f6c87fef
+line 4c39afb8
+line 9e061b07
+line 3d2aa208
+line c0a21af7
+line d29687e1
+line 0223da0a
+line eba8e92d
+line de8618cc
+line f3eea997
+line 2f40b79b
+line cab348fe
+line 7a4be33e
+line 50a4dd03
+line dceaf933
+line 70f05cc8
+line 2cc69706
+line 968e9c1c
+line 435e280f
+line 0fed621a
+line e94023a6
+line eec6e44f
+line 10fa237d
+line dd8302a3
+battle 1117 0 10000 4000 7 3 3 1
+battle 1297 1 10000 4000 7 3 3 1
+battle 1403 9 10000 5000 7 3 3 1
+battle 1563 1 10000 5000 7 3 3 1
+battle 1776 9 10000 0 7 3 3 1
+battle 1800 9 10000 2500 7 3 3 1
+battle 2047 1 10000 2500 7 3 3 1
+battle 2582 9 10000 0 7 3 3 1
+battle 2754 1 10000 6000 7 3 3 1
+battle 2867 9 10000 5000 7 3 3 1
+battle 3005 1 10000 5000 7 3 3 1
+battle 3437 9 10000 0 7 3 3 1
+battle 3600 9 10000 5000 7 3 3 1
+battle 3715 1 10000 5000 7 3 3 1
+battle 4470 9 9600 0 7 3 3 1
+battle 4733 1 9600 5000 7 3 3 1
+battle 4945 9 10000 0 7 3 3 1
+battle 5335 1 10000 10000 7 3 3 1
+battle 5400 1 10000 10000 7 3 3 1
+battle 6173 11 10000 0 7 3 3 1
+battle 6343 7 10000 0 7 3 3 3
+scene 658038 7 0 9 3 3 6598
+texts 41
+scene 657b7c 10 0 9 3 3 8
+texts 0
+line e1ec8830
+line e1ec8830
+line e1ec8830
+line e1ec8830
+line 811c9dc5
+line bc72c72b
+line bc72c72b
+line 2c294ab6
+line 2c294ab6
+line 2c294ab6
+line 811c9dc5
+line 4b88e5ea
+line 4b88e5ea
+line 271703f6
+line 271703f6
+line 271703f6
+line 271703f6
+line 7f428035
+line 7f428035
+line 7f428035
+line b0b963ef
+line b0b963ef
+line b0b963ef
+line b0b963ef
+line 3a151149
+line 3a151149
+line 3a151149
+line afebb942
+line afebb942
+line afebb942
+line 55bc10c6
+ending 0 0 10 3 31
+line 55bc10c6
+ending 0 0 10 3 32
+line 55bc10c6
+ending 0 0 10 3 33
+line 55bc10c6
+ending 0 0 10 3 34
+scene 6582bc 10 0 9 3 3 564
+texts 34
+scene 657f64 10 0 9 3 3 1
+texts 0
+scene 657fac 10 0 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 1 1
+scene 65824c 10 1 0 3 3 1
+texts 0
+scene 657bb4 0 1 0 3 3 15
+texts 0
+scene 658334 1 1 3 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 4fb55012
+line 1fbeb3cd
+line 82a7daad
+line 683a259d
+line d0077110
+line c6d032bc
+line 14bbad9d
+line 6d09d453
+line e344a52e
+line eb295cf2
+line 00433546
+line 27e7838c
+battle 531 0 10000 4000 1 2 3 1
+battle 711 1 10000 4000 1 2 3 1
+battle 888 10 10000 4000 1 2 3 1
+battle 1178 9 10000 4000 1 2 3 1
+battle 1318 1 10000 4000 1 2 3 1
+battle 1454 10 0 4000 1 1 3 1
+battle 1744 9 0 4000 1 1 3 1
+battle 1800 9 8400 4000 1 1 3 1
+battle 1884 1 10000 4000 1 1 3 1
+battle 2153 10 10000 4000 1 1 3 1
+battle 2443 9 9560 4000 1 1 3 1
+battle 2583 1 10000 4000 1 1 3 1
+battle 2921 10 0 4000 1 0 3 1
+battle 3211 9 0 4000 1 0 3 1
+battle 3351 1 10000 4000 1 0 3 1
+battle 3600 1 125 4000 1 0 3 1
+battle 3810 10 10000 4000 1 0 3 1
+battle 4100 9 9404 4000 1 0 3 1
+battle 4240 1 10000 4000 1 0 3 1
+battle 4378 11 0 4000 1 0 3 1
+battle 4548 12 0 4000 1 0 3 1
+battle 4647 268 0 4000 1 0 3 1
+battle 4650 13 0 4000 1 2 2 1
+battle 4951 9 10000 10000 1 2 2 1
+battle 5091 1 10000 4000 1 2 2 1
+battle 5382 9 10000 5000 1 2 2 1
+battle 5400 9 10000 5000 1 2 2 1
+battle 5523 1 10000 5000 1 2 2 1
+battle 5618 9 10000 0 1 2 2 1
+battle 5863 1 10000 5000 1 2 2 1
+battle 5975 11 10000 0 1 2 2 1
+battle 6145 7 10000 0 1 2 2 3
+line 460a5e3c
+line 7ec60ad5
+line db942e55
+line baf90c6a
+scene 658038 1 1 3 2 2 6203
+texts 16
+scene 657bb4 1 1 3 2 2 15
+texts 0
+scene 658334 2 1 2 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line d6d5b82e
+line 78c7a2f8
+line ba5b6af8
+line 8315ca6d
+line b87f0d7e
+line 3c52ebdc
+line 11c60720
+line 3808ad12
+line 03b3aff9
+line 6ac1ede4
+line 44fea428
+line bab9e9bf
+battle 530 0 10000 4000 2 2 2 1
+battle 710 1 10000 4000 2 2 2 1
+battle 859 9 10000 5000 2 2 2 1
+battle 986 1 10000 5000 2 2 2 1
+battle 1369 9 10000 0 2 2 2 1
+battle 1608 1 10000 5000 2 2 2 1
+battle 1737 11 10000 0 2 2 2 1
+battle 1800 11 10000 0 2 2 2 1
+battle 1907 7 10000 0 2 2 2 3
+line f71e63a9
+line 1ea1297d
+line a033d220
+line 8e6c1903
+line a4268f76
+line 19b57186
+scene 658038 2 1 2 2 2 1975
+texts 18
+scene 657bb4 2 1 2 2 2 15
+texts 0
+scene 658334 3 1 4 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line 4f35496a
+line 46e11f95
+line b25fae96
+line b5552ccb
+line cfc0882c
+line 0cb289ae
+line 35aee136
+line 08675721
+line 20d1bf38
+line ef0088d1
+line b8acdac3
+line 27d6db4c
+line 2a3e30ba
+line ee9ab904
+line fa504cda
+line fb5baadb
+battle 566 0 10000 4000 3 2 2 1
+battle 746 1 10000 4000 3 2 2 1
+battle 1080 9 10000 5000 3 2 2 1
+battle 1207 1 10000 5000 3 2 2 1
+battle 1290 9 10000 0 3 2 2 1
+battle 1471 1 10000 6000 3 2 2 1
+battle 1572 9 9150 5000 3 2 2 1
+battle 1704 1 9150 5000 3 2 2 1
+battle 1790 9 10000 0 3 2 2 1
+battle 1800 9 10000 200 3 2 2 1
+battle 2024 1 10000 5000 3 2 2 1
+battle 2484 11 10000 0 3 2 2 1
+battle 2654 7 10000 1 3 2 2 3
+line a1a9abb9
+line 9a10d601
+line 34d4e814
+line 32882f65
+scene 658038 3 1 4 2 3 2710
+texts 20
+scene 657bb4 3 1 4 2 3 15
+texts 0
+scene 658334 4 1 6 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 139b6b36
+line 205b00b6
+line b59913a7
+line 2275860e
+line 7b85a53a
+line 2a51054a
+line b91fbb5c
+line 5289891a
+line 570df094
+line d68ef237
+line 98e80ae3
+line ddaa5da8
+line 21ac0cbd
+line c38c1974
+battle 544 0 10000 4000 4 3 2 1
+battle 724 1 10000 4000 4 3 2 1
+battle 1430 9 10000 5000 4 3 2 1
+battle 1578 1 10000 5000 4 3 2 1
+battle 1800 1 10000 125 4 3 2 1
+battle 2031 9 10000 0 4 3 2 1
+battle 2200 1 10000 6000 4 3 2 1
+battle 2291 9 10000 5000 4 3 2 1
+battle 2418 1 10000 5000 4 3 2 1
+battle 2574 9 10000 0 4 3 2 1
+battle 2810 1 10000 7500 4 3 2 1
+battle 2904 11 10000 0 4 3 2 1
+battle 3074 7 10000 1 4 3 2 3
+line 6cf633f0
+line 6a392cd4
+line 4b790f1d
+line 3f8f59f1
+line f448ec93
+scene 658038 4 1 6 2 3 3137
+texts 19
+scene 657bb4 4 1 6 2 3 15
+texts 0
+scene 658334 5 1 0 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line 11eb6982
+line 57b612cd
+line 7958424f
+line e833fb13
+line 78c91197
+line f32edd48
+line 3bac76f2
+line 5c3b977d
+line 8990a6b4
+line e8cfda3a
+line 9d494f90
+line 11f9ac40
+line 4ab63766
+line 403bc56a
+line a47be063
+line 88ba9f05
+line 32a0ee9e
+battle 572 0 10000 4000 5 3 2 1
+battle 752 1 10000 4000 5 3 2 1
+battle 847 9 10000 5000 5 3 2 1
+battle 974 1 10000 5000 5 3 2 1
+battle 1066 9 10000 0 5 3 2 1
+battle 1300 1 10000 5000 5 3 2 1
+battle 1506 9 10000 0 5 3 2 1
+battle 1664 1 10000 6000 5 3 2 1
+battle 1800 1 10000 125 5 3 2 1
+battle 1880 9 10000 5000 5 3 2 1
+battle 2028 1 10000 5000 5 3 2 1
+battle 2121 9 10000 0 5 3 2 1
+battle 2355 1 10000 5000 5 3 2 1
+battle 3600 1 10000 125 5 3 2 1
+battle 4057 11 10000 0 5 3 2 1
+battle 4227 7 10000 0 5 3 2 3
+scene 658038 5 1 0 2 3 4347
+texts 17
+scene 657b7c 8 1 0 2 3 8
+texts 0
+line 5e5dd8e8
+line 5e5dd8e8
+line 5e5dd8e8
+line 4209bfd8
+line e2843797
+line e2843797
+line a9f8b565
+ending 1 1 8 20 7
+line a9f8b565
+ending 1 1 8 20 8
+line a9f8b565
+ending 1 1 8 20 9
+scene 657f64 8 1 0 2 3 114
+texts 9
+scene 658308 8 0 0 2 3 57
+texts 0
+start 1 2
+scene 65824c 8 1 0 2 3 1
+texts 0
+scene 657bb4 0 1 0 2 3 15
+texts 0
+scene 658334 1 1 3 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 4fb55012
+line 1fbeb3cd
+line 82a7daad
+line 683a259d
+line d0077110
+line c6d032bc
+line 14bbad9d
+line 6d09d453
+line e344a52e
+line eb295cf2
+line 00433546
+line 27e7838c
+battle 531 0 10000 4000 1 2 3 1
+battle 711 1 10000 4000 1 2 3 1
+battle 916 9 10000 5000 1 2 3 1
+battle 1043 1 10000 5000 1 2 3 1
+battle 1176 9 10000 0 1 2 3 1
+battle 1398 1 10000 5000 1 2 3 1
+battle 1494 11 10000 0 1 2 3 1
+battle 1664 7 10000 1 1 2 3 3
+line 460a5e3c
+line 7ec60ad5
+line db942e55
+line baf90c6a
+scene 658038 1 1 3 3 2 1716
+texts 16
+scene 657bb4 1 1 3 3 2 15
+texts 0
+scene 658334 2 1 2 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line d6d5b82e
+line 78c7a2f8
+line ba5b6af8
+line 8315ca6d
+line b87f0d7e
+line 3c52ebdc
+line 11c60720
+line 3808ad12
+line 03b3aff9
+line 6ac1ede4
+line 44fea428
+line bab9e9bf
+battle 530 0 10000 4000 2 2 3 1
+battle 710 1 10000 4000 2 2 3 1
+battle 947 9 10000 5000 2 2 3 1
+battle 1079 1 10000 5000 2 2 3 1
+battle 1414 9 10000 0 2 2 3 1
+battle 1648 1 10000 5000 2 2 3 1
+battle 1778 11 10000 0 2 2 3 1
+battle 1800 11 10000 0 2 2 3 1
+battle 1948 7 10000 0 2 2 3 3
+line f71e63a9
+line 1ea1297d
+line a033d220
+line 8e6c1903
+line a4268f76
+line 19b57186
+scene 658038 2 1 2 3 2 2017
+texts 18
+scene 657bb4 2 1 2 3 2 15
+texts 0
+scene 658334 3 1 4 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 4f35496a
+line 46e11f95
+line b25fae96
+line b5552ccb
+line cfc0882c
+line 0cb289ae
+line 35aee136
+line 08675721
+line 20d1bf38
+line ef0088d1
+line b8acdac3
+line 27d6db4c
+line 2a3e30ba
+line ee9ab904
+line fa504cda
+line fb5baadb
+battle 566 0 10000 4000 3 2 3 1
+battle 746 1 10000 4000 3 2 3 1
+battle 976 9 10000 5000 3 2 3 1
+battle 1103 1 10000 5000 3 2 3 1
+battle 1179 9 10000 0 3 2 3 1
+battle 1339 1 10000 6000 3 2 3 1
+battle 1728 9 10000 5000 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 1855 1 10000 5000 3 2 3 1
+battle 2854 9 10000 0 3 2 3 1
+battle 3076 1 10000 5000 3 2 3 1
+battle 3171 11 10000 0 3 2 3 1
+battle 3341 7 10000 0 3 2 3 3
+line a1a9abb9
+line 9a10d601
+line 34d4e814
+line 32882f65
+scene 658038 3 1 4 3 3 3396
+texts 20
+scene 657bb4 3 1 4 3 3 15
+texts 0
+scene 658334 4 1 6 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 139b6b36
+line 205b00b6
+line b59913a7
+line 2275860e
+line 7b85a53a
+line 2a51054a
+line b91fbb5c
+line 5289891a
+line 570df094
+line d68ef237
+line 98e80ae3
+line ddaa5da8
+line 21ac0cbd
+line c38c1974
+battle 544 0 10000 4000 4 3 3 1
+battle 724 1 10000 4000 4 3 3 1
+battle 1007 9 10000 5000 4 3 3 1
+battle 1143 1 10000 5000 4 3 3 1
+battle 1460 9 10000 0 4 3 3 1
+battle 1629 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 1957 9 10000 5000 4 3 3 1
+battle 2111 1 10000 5000 4 3 3 1
+battle 2510 9 10000 0 4 3 3 1
+battle 2768 1 10000 7500 4 3 3 1
+battle 3441 11 10000 0 4 3 3 1
+battle 3600 11 10000 1 4 3 3 1
+battle 3611 7 10000 1 4 3 3 3
+line 6cf633f0
+line 6a392cd4
+line 4b790f1d
+line 3f8f59f1
+line f448ec93
+scene 658038 4 1 6 3 3 3676
+texts 19
+scene 657bb4 4 1 6 3 3 15
+texts 0
+scene 658334 5 1 0 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 11eb6982
+line 57b612cd
+line 7958424f
+line e833fb13
+line 78c91197
+line f32edd48
+line 3bac76f2
+line 5c3b977d
+line 8990a6b4
+line e8cfda3a
+line 9d494f90
+line 11f9ac40
+line 4ab63766
+line 403bc56a
+line a47be063
+line 88ba9f05
+line 32a0ee9e
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 824 9 10000 5000 5 3 3 1
+battle 951 1 10000 5000 5 3 3 1
+battle 1279 9 10000 0 5 3 3 1
+battle 1513 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 2009 9 10000 0 5 3 3 1
+battle 2248 1 10000 6000 5 3 3 1
+battle 2757 9 10000 5000 5 3 3 1
+battle 2884 1 10000 5000 5 3 3 1
+battle 3040 9 10000 0 5 3 3 1
+battle 3281 1 10000 5000 5 3 3 1
+battle 3367 11 10000 0 5 3 3 1
+battle 3537 7 10000 0 5 3 3 3
+line 09b2c6fd
+line f12e8213
+line 37410db1
+line 7f48bb8a
+line 987cafba
+battle 3600 7 10000 0 5 3 3 3
+line 691cc8c2
+scene 658038 5 1 0 3 3 3606
+texts 23
+scene 657bb4 5 1 0 3 3 15
+texts 0
+scene 658334 6 1 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 18008efb
+line 3721a7b4
+line d2f317c6
+line d09f04e1
+line 30503b5e
+line 00d435d8
+line 69bbe58a
+line eb557c59
+line 312cbd75
+line d16a95bb
+line d1d6d792
+line 933ebbf2
+line e646ea35
+line f0639acb
+line 6c0624b7
+line 2b5943fc
+line c7a47790
+line 67f15674
+battle 671 0 10000 4000 6 3 3 1
+battle 851 1 10000 4000 6 3 3 1
+battle 1173 10 10000 4000 6 3 3 1
+battle 1463 9 10000 4000 6 3 3 1
+battle 1603 1 10000 4000 6 3 3 1
+battle 1800 1 125 4000 6 3 3 1
+battle 1865 10 0 4000 6 2 3 1
+battle 2155 9 0 4000 6 2 3 1
+battle 2295 1 10000 4000 6 2 3 1
+battle 2401 10 10000 4000 6 2 3 1
+battle 2691 9 10000 4000 6 2 3 1
+battle 2831 1 10000 4000 6 2 3 1
+battle 2981 10 0 4000 6 1 3 1
+battle 3271 9 0 4000 6 1 3 1
+battle 3411 1 10000 4000 6 1 3 1
+battle 3583 10 10000 4000 6 1 3 1
+battle 3600 10 10000 4000 6 1 3 1
+battle 3873 9 10000 4000 6 1 3 1
+battle 4013 1 10000 4000 6 1 3 1
+battle 4119 10 0 4000 6 0 3 1
+battle 4409 9 0 4000 6 0 3 1
+battle 4549 1 10000 4000 6 0 3 1
+battle 4727 10 10000 4000 6 0 3 1
+battle 5017 9 9438 4000 6 0 3 1
+battle 5157 1 10000 4000 6 0 3 1
+battle 5238 11 0 4000 6 0 3 1
+battle 5400 11 0 4000 6 0 3 1
+battle 5408 12 0 4000 6 0 3 1
+battle 5507 268 0 4000 6 0 3 1
+battle 5511 13 0 4000 6 2 2 1
+battle 5813 9 10000 10000 6 2 2 1
+battle 5953 1 10000 4000 6 2 2 1
+battle 6659 9 10000 5000 6 2 2 1
+battle 6828 1 10000 5000 6 2 2 1
+battle 6921 9 10000 0 6 2 2 1
+battle 7186 1 10000 5000 6 2 2 1
+battle 7200 1 10000 5000 6 2 2 1
+battle 7469 9 10000 0 6 2 2 1
+battle 7627 1 10000 6000 6 2 2 1
+battle 8017 9 10000 5000 6 2 2 1
+battle 8172 1 10000 5000 6 2 2 1
+battle 9000 1 10000 88 6 2 2 1
+debug 0 0 1 0 1 10000 88
+battle 10800 1 10000 51 6 2 2 1
+battle 12600 1 10000 51 6 2 2 1
+battle 12662 9 10000 0 6 2 2 1
+battle 12956 1 10000 5000 6 2 2 1
+battle 13148 9 10000 0 6 2 2 1
+battle 13413 1 10000 5000 6 2 2 1
+battle 13571 11 10000 0 6 2 2 1
+battle 13741 7 10000 1 6 2 2 3
+scene 658038 6 1 8 2 2 13861
+texts 18
+scene 657b7c 9 1 8 2 2 15
+texts 0
+line c29ce0f5
+line c29ce0f5
+line 9541a8a3
+line 9541a8a3
+line 9541a8a3
+line 589316c9
+line 589316c9
+line 589316c9
+line 589316c9
+line e771c0eb
+ending 1 2 9 12 10
+line e771c0eb
+ending 1 2 9 12 11
+line e771c0eb
+ending 1 2 9 12 12
+scene 657f64 9 1 8 2 2 135
+texts 12
+scene 658308 9 0 0 2 2 57
+texts 0
+start 1 0
+scene 65824c 9 1 0 2 2 1
+texts 0
+scene 657bb4 0 1 0 2 2 15
+texts 0
+scene 658334 1 1 3 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 4fb55012
+line 1fbeb3cd
+line 82a7daad
+line 683a259d
+line d0077110
+line c6d032bc
+line 14bbad9d
+line 6d09d453
+line e344a52e
+line eb295cf2
+line 00433546
+line 27e7838c
+battle 531 0 10000 4000 1 2 3 1
+battle 711 1 10000 4000 1 2 3 1
+battle 1080 9 10000 5000 1 2 3 1
+battle 1258 1 10000 5000 1 2 3 1
+battle 1381 9 10000 0 1 2 3 1
+battle 1619 1 10000 5000 1 2 3 1
+battle 1711 11 10000 0 1 2 3 1
+battle 1800 11 10000 1 1 2 3 1
+battle 1881 7 10000 1 1 2 3 3
+line 460a5e3c
+line 7ec60ad5
+line db942e55
+line baf90c6a
+scene 658038 1 1 3 3 2 1933
+texts 16
+scene 657bb4 1 1 3 3 2 15
+texts 0
+scene 658334 2 1 2 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line d6d5b82e
+line 78c7a2f8
+line ba5b6af8
+line 8315ca6d
+line b87f0d7e
+line 3c52ebdc
+line 11c60720
+line 3808ad12
+line 03b3aff9
+line 6ac1ede4
+line 44fea428
+line bab9e9bf
+battle 530 0 10000 4000 2 2 3 1
+battle 710 1 10000 4000 2 2 3 1
+battle 932 9 10000 5000 2 2 3 1
+battle 1139 1 10000 5000 2 2 3 1
+battle 1254 9 10000 0 2 2 3 1
+battle 1510 1 10000 5000 2 2 3 1
+battle 1666 11 10000 0 2 2 3 1
+battle 1800 11 10000 1 2 2 3 1
+battle 1836 7 10000 1 2 2 3 3
+line f71e63a9
+line 1ea1297d
+line a033d220
+line 8e6c1903
+line a4268f76
+line 19b57186
+scene 658038 2 1 2 3 2 1905
+texts 18
+scene 657bb4 2 1 2 3 2 15
+texts 0
+scene 658334 3 1 4 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 4f35496a
+line 46e11f95
+line b25fae96
+line b5552ccb
+line cfc0882c
+line 0cb289ae
+line 35aee136
+line 08675721
+line 20d1bf38
+line ef0088d1
+line b8acdac3
+line 27d6db4c
+line 2a3e30ba
+line ee9ab904
+line fa504cda
+line fb5baadb
+battle 566 0 10000 4000 3 2 3 1
+battle 746 1 10000 4000 3 2 3 1
+battle 1800 1 10000 50 3 2 3 1
+battle 3600 1 10000 50 3 2 3 1
+battle 3913 9 10000 5000 3 2 3 1
+battle 4040 1 10000 5000 3 2 3 1
+battle 4134 9 10000 0 3 2 3 1
+battle 4294 1 10000 6000 3 2 3 1
+battle 4421 9 10000 5000 3 2 3 1
+battle 4548 1 10000 5000 3 2 3 1
+battle 4644 9 10000 0 3 2 3 1
+battle 4857 1 10000 5000 3 2 3 1
+battle 5326 11 10000 0 3 2 3 1
+battle 5400 11 10000 1 3 2 3 1
+battle 5496 7 10000 1 3 2 3 3
+line a1a9abb9
+line 9a10d601
+line 34d4e814
+line 32882f65
+scene 658038 3 1 4 3 3 5552
+texts 20
+scene 657bb4 3 1 4 3 3 15
+texts 0
+scene 658334 4 1 6 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 139b6b36
+line 205b00b6
+line b59913a7
+line 2275860e
+line 7b85a53a
+line 2a51054a
+line b91fbb5c
+line 5289891a
+line 570df094
+line d68ef237
+line 98e80ae3
+line ddaa5da8
+line 21ac0cbd
+line c38c1974
+battle 544 0 10000 4000 4 3 3 1
+battle 724 1 10000 4000 4 3 3 1
+battle 1146 9 10000 5000 4 3 3 1
+battle 1281 1 10000 5000 4 3 3 1
+battle 1365 9 10000 0 4 3 3 1
+battle 1556 1 10000 6000 4 3 3 1
+battle 1632 9 10000 5000 4 3 3 1
+battle 1786 1 10000 5000 4 3 3 1
+battle 1800 1 10000 5000 4 3 3 1
+battle 1950 9 10000 0 4 3 3 1
+battle 2208 1 10000 7500 4 3 3 1
+battle 2362 11 10000 0 4 3 3 1
+battle 2532 7 10000 0 4 3 3 3
+line 6cf633f0
+line 6a392cd4
+line 4b790f1d
+line 3f8f59f1
+line f448ec93
+scene 658038 4 1 6 3 3 2591
+texts 19
+scene 657bb4 4 1 6 3 3 15
+texts 0
+scene 658334 5 1 0 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 11eb6982
+line 57b612cd
+line 7958424f
+line e833fb13
+line 78c91197
+line f32edd48
+line 3bac76f2
+line 5c3b977d
+line 8990a6b4
+line e8cfda3a
+line 9d494f90
+line 11f9ac40
+line 4ab63766
+line 403bc56a
+line a47be063
+line 88ba9f05
+line 32a0ee9e
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 878 9 10000 5000 5 3 3 1
+battle 1005 1 10000 5000 5 3 3 1
+battle 1096 9 10000 0 5 3 3 1
+battle 1330 1 10000 5000 5 3 3 1
+battle 1752 9 10000 0 5 3 3 1
+battle 1800 9 10000 6000 5 3 3 1
+battle 1938 1 10000 6000 5 3 3 1
+battle 2016 9 10000 5000 5 3 3 1
+battle 2231 1 10000 5000 5 3 3 1
+battle 2782 9 10000 0 5 3 3 1
+battle 3025 1 10000 5000 5 3 3 1
+battle 3161 11 10000 0 5 3 3 1
+battle 3331 7 10000 1 5 3 3 3
+line 09b2c6fd
+line f12e8213
+line 37410db1
+line 7f48bb8a
+line 987cafba
+line 691cc8c2
+scene 658038 5 1 0 3 3 3403
+texts 23
+scene 657bb4 5 1 0 3 3 15
+texts 0
+scene 658334 6 1 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 18008efb
+line 3721a7b4
+line d2f317c6
+line d09f04e1
+line 30503b5e
+line 00d435d8
+line 69bbe58a
+line eb557c59
+line 312cbd75
+line d16a95bb
+line d1d6d792
+line 933ebbf2
+line e646ea35
+line f0639acb
+line 6c0624b7
+line 2b5943fc
+line c7a47790
+line 67f15674
+battle 671 0 10000 4000 6 3 3 1
+battle 851 1 10000 4000 6 3 3 1
+battle 1066 9 10000 5000 6 3 3 1
+battle 1313 1 10000 5000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 1966 9 10000 0 6 3 3 1
+battle 2231 1 10000 5000 6 3 3 1
+battle 2324 9 10000 0 6 3 3 1
+battle 2482 1 10000 6000 6 3 3 1
+battle 2576 9 10000 5000 6 3 3 1
+battle 2731 1 10000 5000 6 3 3 1
+battle 3278 9 10000 0 6 3 3 1
+battle 3569 1 10000 5000 6 3 3 1
+battle 3600 1 10000 5000 6 3 3 1
+battle 3807 9 10000 0 6 3 3 1
+battle 4108 1 10000 5000 6 3 3 1
+battle 4195 11 10000 0 6 3 3 1
+battle 4365 7 10000 0 6 3 3 3
+line a1dcbf4b
+line 97454e67
+line 2e315ee3
+line aa76a972
+line 6d26ecfd
+line 39592cd4
+line 7d615f20
+line 0edbe59f
+line f0fd5b59
+scene 658038 6 1 8 3 3 4453
+texts 27
+scene 657bb4 6 1 8 3 3 15
+texts 0
+scene 658334 7 1 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line f7c4e3c5
+line bce65ddc
+line e14f5a5a
+line 62414d8a
+line 197b76d0
+line 5c8aed42
+line 8851d284
+line 39f3f217
+line 43e62855
+line bc2b2452
+line 5b112ba6
+line cf14e06c
+line 145c12cd
+line 0c7d5461
+line 3e079c9b
+line 90309ec3
+line bb92ed1c
+line bf86d494
+line e2ab5631
+line c0f62948
+line b2f857b4
+line 9259d874
+line 7db24c94
+line 172d985c
+line 07e63e89
+line 294697c8
+line 6b31b83e
+battle 1019 0 10000 4000 7 3 3 1
+battle 1199 1 10000 4000 7 3 3 1
+battle 1300 9 10000 5000 7 3 3 1
+battle 1453 1 10000 5000 7 3 3 1
+battle 1800 1 10000 125 7 3 3 1
+battle 2473 9 10000 0 7 3 3 1
+battle 2728 1 10000 2500 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 5398 9 10000 0 7 3 3 1
+battle 5400 9 10000 0 7 3 3 1
+battle 5573 1 10000 6000 7 3 3 1
+battle 5747 9 10000 5000 7 3 3 1
+battle 5905 1 10000 5000 7 3 3 1
+battle 6077 9 10000 0 7 3 3 1
+battle 6340 1 10000 5000 7 3 3 1
+battle 6422 9 9550 0 7 3 3 1
+battle 6685 1 9550 5000 7 3 3 1
+battle 6979 9 10000 0 7 3 3 1
+battle 7200 9 10000 10000 7 3 3 1
+battle 7346 1 10000 10000 7 3 3 1
+battle 9000 1 10000 50 7 3 3 1
+debug 0 0 1 0 1 10000 50
+battle 10800 1 10000 50 7 3 3 1
+battle 12600 1 10000 50 7 3 3 1
+battle 13086 11 10000 0 7 3 3 1
+battle 13256 7 10000 1 7 3 3 3
+scene 658038 7 1 9 3 3 13511
+texts 27
+scene 657b7c 10 1 9 3 3 15
+texts 0
+line c617fd9f
+line c617fd9f
+line c617fd9f
+line c617fd9f
+line 811c9dc5
+line fbbcee8d
+line fbbcee8d
+line c585663b
+line c585663b
+line c585663b
+line 811c9dc5
+line fe312851
+line fe312851
+line efa7ebb0
+line efa7ebb0
+line efa7ebb0
+line f702181a
+line f702181a
+line f702181a
+line 8b3a1aa3
+line 8b3a1aa3
+line 8b3a1aa3
+line 6d152b5d
+line 6d152b5d
+line 6d152b5d
+line 471db468
+ending 1 0 10 4 26
+line 471db468
+ending 1 0 10 4 27
+line 471db468
+ending 1 0 10 4 28
+scene 6582bc 10 1 9 3 3 522
+texts 28
+scene 657f64 10 1 9 3 3 1
+texts 0
+scene 657fac 10 1 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 2 1
+scene 65824c 10 2 0 3 3 1
+texts 0
+scene 657bb4 0 2 0 3 3 15
+texts 0
+scene 658334 1 2 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line da7660d0
+line 0f46f563
+line a59724dc
+line e5788c7f
+line df2cab26
+line 17e5b50d
+line e26e4304
+line 9ae2dada
+line e03b2618
+line 50b8e103
+line 7b8ca74e
+line fbf03b84
+line 5ccda759
+line 31168e56
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 806 10 10000 4000 1 2 3 1
+battle 1096 9 9445 4000 1 2 3 1
+battle 1236 1 10000 4000 1 2 3 1
+battle 1322 10 0 4000 1 1 3 1
+battle 1612 9 0 4000 1 1 3 1
+battle 1752 1 10000 4000 1 1 3 1
+battle 1800 1 9000 4000 1 1 3 1
+battle 1966 10 10000 4000 1 1 3 1
+battle 2256 9 10000 4000 1 1 3 1
+battle 2396 1 10000 4000 1 1 3 1
+battle 2612 10 0 4000 1 0 3 1
+battle 2902 9 0 4000 1 0 3 1
+battle 3042 1 10000 4000 1 0 3 1
+battle 3343 10 10000 4000 1 0 3 1
+battle 3600 10 10000 4000 1 0 3 1
+battle 3633 9 10000 4000 1 0 3 1
+battle 3773 1 10000 4000 1 0 3 1
+battle 3939 11 0 4000 1 0 3 1
+battle 4109 12 0 4000 1 0 3 1
+battle 4208 268 0 4000 1 0 3 1
+battle 4209 13 0 4000 1 2 2 1
+battle 4509 9 10000 10000 1 2 2 1
+battle 4649 1 10000 4000 1 2 2 1
+battle 5124 9 10000 5000 1 2 2 1
+battle 5261 1 10000 5000 1 2 2 1
+battle 5341 9 10000 0 1 2 2 1
+battle 5400 9 10000 5000 1 2 2 1
+battle 5588 1 10000 5000 1 2 2 1
+battle 5660 11 10000 0 1 2 2 1
+battle 5830 7 10000 1 1 2 2 3
+line cc3f84bb
+line f2ff01d6
+line f17f8a5f
+line 9d189635
+line 516501f0
+line cd591552
+scene 658038 1 2 0 2 2 5902
+texts 20
+scene 657bb4 1 2 0 2 2 15
+texts 0
+scene 658334 2 2 3 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line 5e2f54c3
+line 0b1d4967
+line b919ae1c
+line 33aad610
+line 52adb141
+line 727b18e7
+line 4568528a
+line e3fea0bf
+line 6a2d13f0
+line efa08800
+line 5fc1b9bf
+line 60764263
+battle 531 0 10000 4000 2 2 2 1
+battle 711 1 10000 4000 2 2 2 1
+battle 1055 9 10000 5000 2 2 2 1
+battle 1190 1 10000 5000 2 2 2 1
+battle 1800 1 10000 125 2 2 2 1
+battle 2520 9 10000 0 2 2 2 1
+battle 2765 1 10000 5000 2 2 2 1
+battle 2870 11 10000 0 2 2 2 1
+battle 3040 7 10000 0 2 2 2 3
+line 0917a8fe
+line bb6cc99b
+line aa5adfce
+line dd7f2cf9
+line 9bc329a1
+scene 658038 2 2 3 2 2 3102
+texts 17
+scene 657bb4 2 2 3 2 2 15
+texts 0
+scene 658334 3 2 1 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line ebd64b55
+line 6a5dbbd8
+line 63a9d91e
+line 24d16051
+line 9c76525c
+line afe2b5a6
+line cf245819
+line 2de2183a
+line 12cb10c7
+line 5dbc316e
+line a9f6cc34
+line 07978ff0
+line 3b510bf5
+line a150cff6
+line 4a110997
+battle 552 0 10000 4000 3 2 2 1
+battle 732 1 10000 4000 3 2 2 1
+battle 935 9 10000 5000 3 2 2 1
+battle 1062 1 10000 5000 3 2 2 1
+battle 1244 9 10000 0 3 2 2 1
+battle 1458 1 10000 6000 3 2 2 1
+battle 1677 9 9100 5000 3 2 2 1
+battle 1800 9 9100 5000 3 2 2 1
+battle 1815 1 9100 5000 3 2 2 1
+battle 2287 9 10000 0 3 2 2 1
+battle 2535 1 10000 5000 3 2 2 1
+battle 2665 11 10000 0 3 2 2 1
+battle 2835 7 10000 0 3 2 2 3
+line eb315cc7
+line c224931b
+line ba805e54
+line 9a77e6ea
+line 1f68cd9a
+line 5cb4a46a
+scene 658038 3 2 1 2 3 2906
+texts 21
+scene 657bb4 3 2 1 2 3 15
+texts 0
+scene 658334 4 2 5 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line dd022670
+line 0ba82e69
+line 3471fcc0
+line a98076f1
+line 6cc7a799
+line d7021e2c
+line 981b4e51
+line 6bfa7396
+line 285b85fb
+line ba38af0e
+line 9cef4f99
+line e20ea779
+line 7edff1e3
+line 411ce44f
+line 83ed8425
+line 76936989
+line 01851af2
+line 7048c58e
+battle 572 0 10000 4000 4 3 2 1
+battle 752 1 10000 4000 4 3 2 1
+battle 915 9 10000 5000 4 3 2 1
+battle 1042 1 10000 5000 4 3 2 1
+battle 1130 9 10000 0 4 3 2 1
+battle 1317 1 10000 6000 4 3 2 1
+battle 1435 9 10000 5000 4 3 2 1
+battle 1572 1 10000 5000 4 3 2 1
+battle 1800 1 10000 1 4 3 2 1
+battle 1930 9 10000 0 4 3 2 1
+battle 2169 1 10000 7500 4 3 2 1
+battle 2460 11 10000 0 4 3 2 1
+battle 2630 7 10000 0 4 3 2 3
+line 09f5e401
+line 8e926730
+line 46062019
+line 26eb2362
+line 5a163a0e
+scene 658038 4 2 5 2 3 2689
+texts 23
+scene 657bb4 4 2 5 2 3 15
+texts 0
+scene 658334 5 2 7 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line fad00d83
+line e0b7d4f4
+line 5623b9b5
+line c76601f3
+line 0c47b094
+line 36e12203
+line 3a0cb08e
+line 161205d1
+line b3ca5b10
+line 9b97b47a
+line cf841224
+line 5374bb66
+line 79d3a639
+line 9c0ad650
+line 89b5d68b
+line 3aa57bc6
+line 81deea4d
+battle 572 0 10000 4000 5 3 2 1
+battle 752 1 10000 4000 5 3 2 1
+battle 871 9 10000 5000 5 3 2 1
+battle 998 1 10000 5000 5 3 2 1
+battle 1071 9 10000 0 5 3 2 1
+battle 1321 1 10000 5000 5 3 2 1
+battle 1565 9 10000 0 5 3 2 1
+battle 1750 1 10000 6000 5 3 2 1
+battle 1800 1 10000 6000 5 3 2 1
+battle 2123 9 10000 5000 5 3 2 1
+battle 2250 1 10000 5000 5 3 2 1
+battle 2716 9 10000 0 5 3 2 1
+battle 2961 1 10000 2500 5 3 2 1
+battle 3600 1 9288 125 5 3 2 1
+battle 4205 11 10000 0 5 3 2 1
+battle 4375 7 10000 0 5 3 2 3
+scene 658038 5 2 7 2 3 4495
+texts 17
+scene 657b7c 8 2 7 2 3 15
+texts 0
+line 5e5dd8e8
+line 5e5dd8e8
+line 5e5dd8e8
+line 8a8874cd
+line 8a8874cd
+line 8a8874cd
+line e2843797
+line e2843797
+line 2746fd62
+ending 2 1 8 21 9
+line 2746fd62
+ending 2 1 8 21 10
+line 2746fd62
+ending 2 1 8 21 11
+scene 657f64 8 2 7 2 3 128
+texts 11
+scene 658308 8 0 0 2 3 57
+texts 0
+start 2 2
+scene 65824c 8 2 0 2 3 1
+texts 0
+scene 657bb4 0 2 0 2 3 15
+texts 0
+scene 658334 1 2 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line da7660d0
+line 0f46f563
+line a59724dc
+line e5788c7f
+line df2cab26
+line 17e5b50d
+line e26e4304
+line 9ae2dada
+line e03b2618
+line 50b8e103
+line 7b8ca74e
+line fbf03b84
+line 5ccda759
+line 31168e56
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 800 9 10000 5000 1 2 3 1
+battle 937 1 10000 5000 1 2 3 1
+battle 1575 9 10000 0 1 2 3 1
+battle 1800 9 10000 5000 1 2 3 1
+battle 1822 1 10000 5000 1 2 3 1
+battle 1995 11 10000 0 1 2 3 1
+battle 2165 7 10000 0 1 2 3 3
+line cc3f84bb
+line f2ff01d6
+line f17f8a5f
+line 9d189635
+line 516501f0
+line cd591552
+scene 658038 1 2 0 3 2 2234
+texts 20
+scene 657bb4 1 2 0 3 2 15
+texts 0
+scene 658334 2 2 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 5e2f54c3
+line 0b1d4967
+line b919ae1c
+line 33aad610
+line 52adb141
+line 727b18e7
+line 4568528a
+line e3fea0bf
+line 6a2d13f0
+line efa08800
+line 5fc1b9bf
+line 60764263
+battle 531 0 10000 4000 2 2 3 1
+battle 711 1 10000 4000 2 2 3 1
+battle 833 9 10000 5000 2 2 3 1
+battle 971 1 10000 5000 2 2 3 1
+battle 1694 9 10000 0 2 2 3 1
+battle 1800 9 10000 5000 2 2 3 1
+battle 1930 1 10000 5000 2 2 3 1
+battle 2097 11 10000 0 2 2 3 1
+battle 2267 7 10000 1 2 2 3 3
+line 0917a8fe
+line bb6cc99b
+line aa5adfce
+line dd7f2cf9
+line 9bc329a1
+scene 658038 2 2 3 3 2 2332
+texts 17
+scene 657bb4 2 2 3 3 2 15
+texts 0
+scene 658334 3 2 1 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line ebd64b55
+line 6a5dbbd8
+line 63a9d91e
+line 24d16051
+line 9c76525c
+line afe2b5a6
+line cf245819
+line 2de2183a
+line 12cb10c7
+line 5dbc316e
+line a9f6cc34
+line 07978ff0
+line 3b510bf5
+line a150cff6
+line 4a110997
+battle 552 0 10000 4000 3 2 3 1
+battle 732 1 10000 4000 3 2 3 1
+battle 940 9 10000 5000 3 2 3 1
+battle 1083 1 10000 5000 3 2 3 1
+battle 1414 9 10000 0 3 2 3 1
+battle 1631 1 10000 6000 3 2 3 1
+battle 1703 9 10000 5000 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 1830 1 10000 5000 3 2 3 1
+battle 2316 9 10000 0 3 2 3 1
+battle 2547 1 10000 5000 3 2 3 1
+battle 2654 11 10000 0 3 2 3 1
+battle 2824 7 10000 1 3 2 3 3
+line eb315cc7
+line c224931b
+line ba805e54
+line 9a77e6ea
+line 1f68cd9a
+line 5cb4a46a
+scene 658038 3 2 1 3 3 2892
+texts 21
+scene 657bb4 3 2 1 3 3 15
+texts 0
+scene 658334 4 2 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line dd022670
+line 0ba82e69
+line 3471fcc0
+line a98076f1
+line 6cc7a799
+line d7021e2c
+line 981b4e51
+line 6bfa7396
+line 285b85fb
+line ba38af0e
+line 9cef4f99
+line e20ea779
+line 7edff1e3
+line 411ce44f
+line 83ed8425
+line 76936989
+line 01851af2
+line 7048c58e
+battle 572 0 10000 4000 4 3 3 1
+battle 752 1 10000 4000 4 3 3 1
+battle 965 9 10000 5000 4 3 3 1
+battle 1094 1 10000 5000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 2015 9 10000 0 4 3 3 1
+battle 2193 1 10000 6000 4 3 3 1
+battle 2385 9 10000 5000 4 3 3 1
+battle 2514 1 10000 5000 4 3 3 1
+battle 2630 9 10000 0 4 3 3 1
+battle 2869 1 10000 7500 4 3 3 1
+battle 3112 11 10000 0 4 3 3 1
+battle 3282 7 10000 1 4 3 3 3
+line 09f5e401
+line 8e926730
+line 46062019
+line 26eb2362
+line 5a163a0e
+scene 658038 4 2 5 3 3 3347
+texts 23
+scene 657bb4 4 2 5 3 3 15
+texts 0
+scene 658334 5 2 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line fad00d83
+line e0b7d4f4
+line 5623b9b5
+line c76601f3
+line 0c47b094
+line 36e12203
+line 3a0cb08e
+line 161205d1
+line b3ca5b10
+line 9b97b47a
+line cf841224
+line 5374bb66
+line 79d3a639
+line 9c0ad650
+line 89b5d68b
+line 3aa57bc6
+line 81deea4d
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 914 9 10000 5000 5 3 3 1
+battle 1041 1 10000 5000 5 3 3 1
+battle 1138 9 10000 0 5 3 3 1
+battle 1385 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 1824 9 10000 0 5 3 3 1
+battle 2018 1 10000 6000 5 3 3 1
+battle 2427 9 10000 5000 5 3 3 1
+battle 2570 1 10000 5000 5 3 3 1
+battle 2690 9 10000 0 5 3 3 1
+battle 2935 1 10000 2500 5 3 3 1
+battle 3202 11 10000 0 5 3 3 1
+battle 3372 7 10000 1 5 3 3 3
+line 7965d707
+line 4abbd275
+line d0c2d1ee
+line c1d650db
+line 55f8f082
+line ade6656a
+scene 658038 5 2 7 3 3 3438
+texts 23
+scene 657bb4 5 2 7 3 3 15
+texts 0
+scene 658334 6 2 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 0a70466a
+line 62236450
+line 53e72065
+line affb0111
+line 914d92d2
+line 73e10d3e
+line 3fa45507
+line 8050502c
+line 5c65e94c
+line 990a7f5d
+line 977836a8
+line 4f7ff3da
+line 9d8fdf78
+line 3aa57bc6
+line dd61e723
+line 7e423a1c
+line 6f16c8cb
+line 0463a2be
+line a7a8fa4e
+line c4dad331
+line 20d05d83
+line 9e81275e
+line 757255bc
+line e48b4c1a
+line 1d11a5ff
+battle 719 0 10000 4000 6 3 3 1
+battle 899 1 10000 4000 6 3 3 1
+battle 1040 10 10000 4000 6 3 3 1
+battle 1330 9 10000 4000 6 3 3 1
+battle 1470 1 10000 4000 6 3 3 1
+battle 1720 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 2010 9 0 4000 6 2 3 1
+battle 2150 1 10000 4000 6 2 3 1
+battle 2241 10 10000 4000 6 2 3 1
+battle 2531 9 10000 4000 6 2 3 1
+battle 2671 1 10000 4000 6 2 3 1
+battle 2805 10 0 4000 6 1 3 1
+battle 3095 9 0 4000 6 1 3 1
+battle 3235 1 10000 4000 6 1 3 1
+battle 3469 10 10000 4000 6 1 3 1
+battle 3600 10 10000 4000 6 1 3 1
+battle 3759 9 10000 4000 6 1 3 1
+battle 3899 1 10000 4000 6 1 3 1
+battle 3983 10 0 4000 6 0 3 1
+battle 4273 9 0 4000 6 0 3 1
+battle 4413 1 10000 4000 6 0 3 1
+battle 4572 10 10000 4000 6 0 3 1
+battle 4862 9 9438 4000 6 0 3 1
+battle 5002 1 10000 4000 6 0 3 1
+battle 5174 11 0 4000 6 0 3 1
+battle 5344 12 0 4000 6 0 3 1
+battle 5400 12 0 4000 6 0 3 1
+battle 5443 268 0 4000 6 0 3 1
+battle 5448 13 0 4000 6 2 2 1
+battle 5751 9 10000 10000 6 2 2 1
+battle 5891 1 10000 4000 6 2 2 1
+battle 6872 9 9437 5000 6 2 2 1
+battle 7078 1 9437 5000 6 2 2 1
+battle 7165 9 10000 0 6 2 2 1
+battle 7200 9 10000 5000 6 2 2 1
+battle 7448 1 10000 5000 6 2 2 1
+battle 7569 9 10000 0 6 2 2 1
+battle 7741 1 10000 6000 6 2 2 1
+battle 8085 9 10000 5000 6 2 2 1
+battle 8263 1 10000 5000 6 2 2 1
+battle 9000 1 10000 125 6 2 2 1
+debug 0 0 1 0 1 10000 125
+battle 9048 9 10000 0 6 2 2 1
+battle 9327 1 10000 5000 6 2 2 1
+battle 9892 9 10000 0 6 2 2 1
+battle 10202 1 10000 5000 6 2 2 1
+battle 10377 11 10000 0 6 2 2 1
+battle 10547 7 10000 0 6 2 2 3
+scene 658038 6 2 8 2 2 10667
+texts 25
+scene 657b7c 9 2 8 2 2 8
+texts 0
+line c29ce0f5
+line c29ce0f5
+line 17ae9155
+line 17ae9155
+line 17ae9155
+line 589316c9
+line 589316c9
+line 589316c9
+line 589316c9
+line 1c7b9b2f
+ending 2 2 9 13 10
+line 1c7b9b2f
+ending 2 2 9 13 11
+line 1c7b9b2f
+ending 2 2 9 13 12
+scene 657f64 9 2 8 2 2 135
+texts 12
+scene 658308 9 0 0 2 2 57
+texts 0
+start 2 0
+scene 65824c 9 2 0 2 2 1
+texts 0
+scene 657bb4 0 2 0 2 2 15
+texts 0
+scene 658334 1 2 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line da7660d0
+line 0f46f563
+line a59724dc
+line e5788c7f
+line df2cab26
+line 17e5b50d
+line e26e4304
+line 9ae2dada
+line e03b2618
+line 50b8e103
+line 7b8ca74e
+line fbf03b84
+line 5ccda759
+line 31168e56
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 1097 9 10000 5000 1 2 3 1
+battle 1254 1 10000 5000 1 2 3 1
+battle 1330 9 10000 0 1 2 3 1
+battle 1577 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 1827 11 10000 0 1 2 3 1
+battle 1997 7 10000 1 1 2 3 3
+line cc3f84bb
+line f2ff01d6
+line f17f8a5f
+line 9d189635
+line 516501f0
+line cd591552
+scene 658038 1 2 0 3 2 2066
+texts 20
+scene 657bb4 1 2 0 3 2 15
+texts 0
+scene 658334 2 2 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 5e2f54c3
+line 0b1d4967
+line b919ae1c
+line 33aad610
+line 52adb141
+line 727b18e7
+line 4568528a
+line e3fea0bf
+line 6a2d13f0
+line efa08800
+line 5fc1b9bf
+line 60764263
+battle 531 0 10000 4000 2 2 3 1
+battle 711 1 10000 4000 2 2 3 1
+battle 1237 9 10000 5000 2 2 3 1
+battle 1364 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 2197 9 10000 0 2 2 3 1
+battle 2433 1 10000 5000 2 2 3 1
+battle 2511 11 10000 0 2 2 3 1
+battle 2681 7 10000 1 2 2 3 3
+line 0917a8fe
+line bb6cc99b
+line aa5adfce
+line dd7f2cf9
+line 9bc329a1
+scene 658038 2 2 3 3 2 2745
+texts 17
+scene 657bb4 2 2 3 3 2 15
+texts 0
+scene 658334 3 2 1 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line ebd64b55
+line 6a5dbbd8
+line 63a9d91e
+line 24d16051
+line 9c76525c
+line afe2b5a6
+line cf245819
+line 2de2183a
+line 12cb10c7
+line 5dbc316e
+line a9f6cc34
+line 07978ff0
+line 3b510bf5
+line a150cff6
+line 4a110997
+battle 552 0 10000 4000 3 2 3 1
+battle 732 1 10000 4000 3 2 3 1
+battle 1309 9 10000 5000 3 2 3 1
+battle 1436 1 10000 5000 3 2 3 1
+battle 1678 9 10000 0 3 2 3 1
+battle 1800 9 10000 6000 3 2 3 1
+battle 1849 1 10000 6000 3 2 3 1
+battle 2320 9 10000 5000 3 2 3 1
+battle 2450 1 10000 5000 3 2 3 1
+battle 3160 9 9800 0 3 2 3 1
+battle 3391 1 9800 5000 3 2 3 1
+battle 3600 1 10000 125 3 2 3 1
+battle 3718 11 10000 0 3 2 3 1
+battle 3888 7 10000 1 3 2 3 3
+line eb315cc7
+line c224931b
+line ba805e54
+line 9a77e6ea
+line 1f68cd9a
+line 5cb4a46a
+scene 658038 3 2 1 3 3 3956
+texts 21
+scene 657bb4 3 2 1 3 3 15
+texts 0
+scene 658334 4 2 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line dd022670
+line 0ba82e69
+line 3471fcc0
+line a98076f1
+line 6cc7a799
+line d7021e2c
+line 981b4e51
+line 6bfa7396
+line 285b85fb
+line ba38af0e
+line 9cef4f99
+line e20ea779
+line 7edff1e3
+line 411ce44f
+line 83ed8425
+line 76936989
+line 01851af2
+line 7048c58e
+battle 572 0 10000 4000 4 3 3 1
+battle 752 1 10000 4000 4 3 3 1
+battle 1278 9 10000 5000 4 3 3 1
+battle 1415 1 10000 5000 4 3 3 1
+battle 1735 9 10000 0 4 3 3 1
+battle 1800 9 10000 6000 4 3 3 1
+battle 1922 1 10000 6000 4 3 3 1
+battle 2012 9 10000 5000 4 3 3 1
+battle 2149 1 10000 5000 4 3 3 1
+battle 2545 9 10000 0 4 3 3 1
+battle 2784 1 10000 7500 4 3 3 1
+battle 2855 11 10000 0 4 3 3 1
+battle 3025 7 10000 0 4 3 3 3
+line 09f5e401
+line 8e926730
+line 46062019
+line 26eb2362
+line 5a163a0e
+scene 658038 4 2 5 3 3 3088
+texts 23
+scene 657bb4 4 2 5 3 3 15
+texts 0
+scene 658334 5 2 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line fad00d83
+line e0b7d4f4
+line 5623b9b5
+line c76601f3
+line 0c47b094
+line 36e12203
+line 3a0cb08e
+line 161205d1
+line b3ca5b10
+line 9b97b47a
+line cf841224
+line 5374bb66
+line 79d3a639
+line 9c0ad650
+line 89b5d68b
+line 3aa57bc6
+line 81deea4d
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 865 9 10000 5000 5 3 3 1
+battle 1011 1 10000 5000 5 3 3 1
+battle 1365 9 10000 0 5 3 3 1
+battle 1610 1 10000 5000 5 3 3 1
+battle 1684 9 10000 0 5 3 3 1
+battle 1800 9 10000 6000 5 3 3 1
+battle 1858 1 10000 6000 5 3 3 1
+battle 1976 9 10000 5000 5 3 3 1
+battle 2128 1 10000 5000 5 3 3 1
+battle 2211 9 10000 0 5 3 3 1
+battle 2447 1 10000 2500 5 3 3 1
+battle 3289 11 10000 0 5 3 3 1
+battle 3459 7 10000 1 5 3 3 3
+line 7965d707
+line 4abbd275
+line d0c2d1ee
+line c1d650db
+line 55f8f082
+line ade6656a
+scene 658038 5 2 7 3 3 3529
+texts 23
+scene 657bb4 5 2 7 3 3 15
+texts 0
+scene 658334 6 2 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 0a70466a
+line 62236450
+line 53e72065
+line affb0111
+line 914d92d2
+line 73e10d3e
+line 3fa45507
+line 8050502c
+line 5c65e94c
+line 990a7f5d
+line 977836a8
+line 4f7ff3da
+line 9d8fdf78
+line 3aa57bc6
+line dd61e723
+line 7e423a1c
+line 6f16c8cb
+line 0463a2be
+line a7a8fa4e
+line c4dad331
+line 20d05d83
+line 9e81275e
+line 757255bc
+line e48b4c1a
+line 1d11a5ff
+battle 719 0 10000 4000 6 3 3 1
+battle 899 1 10000 4000 6 3 3 1
+battle 1176 9 10000 5000 6 3 3 1
+battle 1353 1 10000 5000 6 3 3 1
+battle 1438 9 10000 0 6 3 3 1
+battle 1717 1 10000 5000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 1803 9 10000 0 6 3 3 1
+battle 1975 1 10000 6000 6 3 3 1
+battle 2057 9 10000 5000 6 3 3 1
+battle 2226 1 10000 5000 6 3 3 1
+battle 3168 9 10000 0 6 3 3 1
+battle 3470 1 10000 5000 6 3 3 1
+battle 3596 9 10000 0 6 3 3 1
+battle 3600 9 10000 0 6 3 3 1
+battle 3875 1 10000 5000 6 3 3 1
+battle 3963 11 10000 0 6 3 3 1
+battle 4133 7 10000 0 6 3 3 3
+line 1f1b1669
+line 3281a927
+line 560bee56
+line 05dc96d3
+line d516ce39
+line 511048dd
+line 204d1319
+line ca43f76f
+scene 658038 6 2 8 3 3 4215
+texts 33
+scene 657bb4 6 2 8 3 3 15
+texts 0
+scene 658334 7 2 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 0c2f3af7
+line e96108e9
+line f006c6ef
+line dbc5e8ce
+line 5bfa5fc4
+line dd045ec1
+line c4ce5299
+line 66ae2f10
+line 96141026
+line 20974d5f
+line 86a4afc1
+line 4487c654
+line 7e9a4f08
+line 6d12d446
+line e7053def
+line 540b21b9
+line b00bde31
+line b09b7a0f
+line db78b82b
+line 46bf4831
+line eb1b4dac
+line c56814f9
+line 81ef12f9
+battle 991 0 10000 4000 7 3 3 1
+battle 1171 1 10000 4000 7 3 3 1
+battle 1800 1 10000 125 7 3 3 1
+battle 1954 9 10000 5000 7 3 3 1
+battle 2108 1 10000 5000 7 3 3 1
+battle 2638 9 10000 0 7 3 3 1
+battle 2901 1 10000 2500 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 3728 9 10000 0 7 3 3 1
+battle 3921 1 10000 6000 7 3 3 1
+battle 4007 9 10000 5000 7 3 3 1
+battle 4162 1 10000 5000 7 3 3 1
+battle 4272 9 10000 0 7 3 3 1
+battle 4535 1 10000 5000 7 3 3 1
+battle 4639 9 10000 0 7 3 3 1
+battle 4881 1 10000 5000 7 3 3 1
+battle 5400 1 10000 125 7 3 3 1
+battle 5588 9 10000 0 7 3 3 1
+battle 5964 1 10000 10000 7 3 3 1
+battle 7200 1 10000 125 7 3 3 1
+battle 7850 11 10000 0 7 3 3 1
+battle 8020 7 10000 0 7 3 3 3
+scene 658038 7 2 9 3 3 8275
+texts 23
+scene 657b7c 10 2 9 3 3 15
+texts 0
+line c1f0cee8
+line c1f0cee8
+line c1f0cee8
+line 43ab3f7a
+line 43ab3f7a
+line 811c9dc5
+line 91c9add3
+line 91c9add3
+line 91c9add3
+line 26eefa3c
+line 26eefa3c
+line 811c9dc5
+line a55181e8
+line a55181e8
+line a55181e8
+line 780833d3
+line 780833d3
+line 780833d3
+line 067655ff
+line 067655ff
+line 067655ff
+line 26b65f02
+line 26b65f02
+line 26b65f02
+line a0230dbd
+ending 2 0 10 5 25
+line a0230dbd
+ending 2 0 10 5 26
+line a0230dbd
+ending 2 0 10 5 27
+line a0230dbd
+ending 2 0 10 5 28
+scene 6582bc 10 2 9 3 3 522
+texts 28
+scene 657f64 10 2 9 3 3 1
+texts 0
+scene 657fac 10 2 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 3 1
+scene 65824c 10 3 0 3 3 1
+texts 0
+scene 657bb4 0 3 0 3 3 15
+texts 0
+scene 658334 1 3 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 55bb0a4f
+line 42c9d7c2
+line 04ad7a76
+line 80c13e0e
+line fc8c66ee
+line 738967a4
+line aadeed32
+line 419fd5b1
+line e5b4c05b
+line 8c3be145
+line 884d9c07
+battle 524 0 10000 4000 1 2 3 1
+battle 704 1 10000 4000 1 2 3 1
+battle 780 10 10000 4000 1 2 3 1
+battle 1070 9 10000 4000 1 2 3 1
+battle 1210 1 10000 4000 1 2 3 1
+battle 1346 10 0 4000 1 1 3 1
+battle 1636 9 0 4000 1 1 3 1
+battle 1776 1 10000 4000 1 1 3 1
+battle 1800 1 10000 4000 1 1 3 1
+battle 1855 10 10000 4000 1 1 3 1
+battle 2145 9 10000 4000 1 1 3 1
+battle 2285 1 10000 4000 1 1 3 1
+battle 2357 10 0 4000 1 0 3 1
+battle 2647 9 0 4000 1 0 3 1
+battle 2787 1 10000 4000 1 0 3 1
+battle 2874 10 10000 4000 1 0 3 1
+battle 3164 9 10000 4000 1 0 3 1
+battle 3304 1 10000 4000 1 0 3 1
+battle 3404 11 0 4000 1 0 3 1
+battle 3574 12 0 4000 1 0 3 1
+battle 3600 12 0 4000 1 0 3 1
+battle 3673 268 0 4000 1 0 3 1
+battle 3677 13 0 4000 1 2 2 1
+battle 3979 9 10000 10000 1 2 2 1
+battle 4119 1 10000 4000 1 2 2 1
+battle 4196 9 10000 5000 1 2 2 1
+battle 4323 1 10000 5000 1 2 2 1
+battle 4920 9 10000 0 1 2 2 1
+battle 5143 1 10000 5000 1 2 2 1
+battle 5400 1 10000 125 1 2 2 1
+battle 5416 11 9800 0 1 2 2 1
+battle 5586 7 9800 0 1 2 2 3
+line 1546e263
+line e44ac156
+line 11383e40
+line 09657600
+line fa85c9b6
+line c623319f
+line eeece7af
+scene 658038 1 3 1 2 2 5664
+texts 18
+scene 657bb4 1 3 1 2 2 15
+texts 0
+scene 658334 2 3 0 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line 5af0864a
+line 863e7f86
+line e53a7737
+line 9e4aaa15
+line 489ee61a
+line 653125d1
+line 025c65e2
+line 91c885e5
+line d0bef7fd
+line be3a00db
+line 4842e683
+line 538e7746
+line 89c6e473
+line e134d344
+battle 545 0 10000 4000 2 2 2 1
+battle 725 1 10000 4000 2 2 2 1
+battle 1086 9 10000 5000 2 2 2 1
+battle 1213 1 10000 5000 2 2 2 1
+battle 1295 9 10000 0 2 2 2 1
+battle 1529 1 10000 5000 2 2 2 1
+battle 1688 11 10000 0 2 2 2 1
+battle 1800 11 10000 1 2 2 2 1
+battle 1858 7 10000 1 2 2 2 3
+line 68e5b3c8
+line 5e64c36a
+line 68fa6709
+line b0561fb4
+line fa60e0d2
+line 33fc7fa8
+line c3e7c7cd
+scene 658038 2 3 0 2 2 1933
+texts 21
+scene 657bb4 2 3 0 2 2 15
+texts 0
+scene 658334 3 3 2 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line cd024e47
+line 5f081c6d
+line 2bc1bc6b
+line 2620945a
+line c4947e46
+line ccff60e9
+line 956342ec
+line e5c9652c
+line db722093
+line 63c2a97f
+line 3ffadf15
+line 526d9d7c
+line e6e30f73
+line fa198023
+battle 488 0 10000 4000 3 2 2 1
+battle 668 1 10000 4000 3 2 2 1
+battle 1097 9 10000 5000 3 2 2 1
+battle 1250 1 10000 5000 3 2 2 1
+battle 1332 9 10000 0 3 2 2 1
+battle 1491 1 10000 6000 3 2 2 1
+battle 1800 1 10000 125 3 2 2 1
+battle 1939 9 10000 5000 3 2 2 1
+battle 2096 1 10000 5000 3 2 2 1
+battle 2210 9 10000 0 3 2 2 1
+battle 2444 1 10000 5000 3 2 2 1
+battle 2968 11 10000 0 3 2 2 1
+battle 3138 7 10000 1 3 2 2 3
+line 3c1bfeec
+line 92fcf20b
+line ed13b30d
+line a4263f1c
+line de858d65
+scene 658038 3 3 2 2 3 3200
+texts 19
+scene 657bb4 3 3 2 2 3 15
+texts 0
+scene 658334 4 3 4 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 5fdccf76
+line 402ecec5
+line c1e78ca0
+line 78d4d708
+line 17c4c9da
+line 97c127ad
+line ef0088d1
+line 3cc09713
+line d42e83ac
+line 3e489ada
+line 7698aae2
+line 56dbaf56
+line 88b875b1
+battle 481 0 10000 4000 4 3 2 1
+battle 661 1 10000 4000 4 3 2 1
+battle 796 9 10000 5000 4 3 2 1
+battle 923 1 10000 5000 4 3 2 1
+battle 1011 9 10000 0 4 3 2 1
+battle 1171 1 10000 6000 4 3 2 1
+battle 1268 9 10000 5000 4 3 2 1
+battle 1395 1 10000 5000 4 3 2 1
+battle 1597 9 10000 0 4 3 2 1
+battle 1800 9 10000 7500 4 3 2 1
+battle 1812 1 10000 7500 4 3 2 1
+battle 3600 1 10000 125 4 3 2 1
+battle 3939 11 10000 0 4 3 2 1
+battle 4109 7 10000 0 4 3 2 3
+line 0de095eb
+line 8f00b6ae
+line 2fa40a86
+line 07bb2915
+line 85be7ddc
+scene 658038 4 3 4 2 3 4173
+texts 18
+scene 657bb4 4 3 4 2 3 15
+texts 0
+scene 658334 5 3 5 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line 630834fb
+line aa5c92d7
+line e8f7d392
+line c43326ea
+line cb7616c8
+line 2110bbc9
+line 02c5f364
+line e31866fc
+line 6b535869
+line 7bbece84
+line 7d04b47d
+line 9110c3f5
+line 6b7129c7
+line 8dba3ff3
+line dc70205c
+line 5b39004e
+line 35de0f88
+line de167fb9
+line 8f659ad2
+battle 523 0 10000 4000 5 3 2 1
+battle 703 1 10000 4000 5 3 2 1
+battle 781 9 10000 5000 5 3 2 1
+battle 908 1 10000 5000 5 3 2 1
+battle 1800 1 10000 125 5 3 2 1
+battle 2128 9 10000 0 5 3 2 1
+battle 2346 1 10000 5000 5 3 2 1
+battle 2947 9 10000 0 5 3 2 1
+battle 3147 1 10000 6000 5 3 2 1
+battle 3242 9 10000 5000 5 3 2 1
+battle 3369 1 10000 5000 5 3 2 1
+battle 3451 9 10000 0 5 3 2 1
+battle 3600 9 10000 5000 5 3 2 1
+battle 3669 1 10000 5000 5 3 2 1
+battle 3744 11 10000 0 5 3 2 1
+battle 3914 7 10000 0 5 3 2 3
+scene 658038 5 3 5 2 3 4034
+texts 19
+scene 657b7c 8 3 5 2 3 8
+texts 0
+line ba10e2bf
+line ba10e2bf
+line ba10e2bf
+line f9d7d975
+line f9d7d975
+line f9d7d975
+line f30abc54
+line f30abc54
+line aa991202
+ending 3 1 8 23 9
+line aa991202
+ending 3 1 8 23 10
+line aa991202
+ending 3 1 8 23 11
+scene 657f64 8 3 5 2 3 128
+texts 11
+scene 658308 8 0 0 2 3 57
+texts 0
+start 3 2
+scene 65824c 8 3 0 2 3 1
+texts 0
+scene 657bb4 0 3 0 2 3 15
+texts 0
+scene 658334 1 3 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 55bb0a4f
+line 42c9d7c2
+line 04ad7a76
+line 80c13e0e
+line fc8c66ee
+line 738967a4
+line aadeed32
+line 419fd5b1
+line e5b4c05b
+line 8c3be145
+line 884d9c07
+battle 524 0 10000 4000 1 2 3 1
+battle 704 1 10000 4000 1 2 3 1
+battle 1800 1 10000 12 1 2 3 1
+battle 3395 9 10000 5000 1 2 3 1
+battle 3522 1 10000 5000 1 2 3 1
+battle 3600 1 10000 125 1 2 3 1
+battle 3751 9 10000 0 1 2 3 1
+battle 3978 1 10000 5000 1 2 3 1
+battle 4130 11 10000 0 1 2 3 1
+battle 4300 7 10000 0 1 2 3 3
+line 1546e263
+line e44ac156
+line 11383e40
+line 09657600
+line fa85c9b6
+line c623319f
+line eeece7af
+scene 658038 1 3 1 3 2 4376
+texts 18
+scene 657bb4 1 3 1 3 2 15
+texts 0
+scene 658334 2 3 0 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 5af0864a
+line 863e7f86
+line e53a7737
+line 9e4aaa15
+line 489ee61a
+line 653125d1
+line 025c65e2
+line 91c885e5
+line d0bef7fd
+line be3a00db
+line 4842e683
+line 538e7746
+line 89c6e473
+line e134d344
+battle 545 0 10000 4000 2 2 3 1
+battle 725 1 10000 4000 2 2 3 1
+battle 1173 9 10000 5000 2 2 3 1
+battle 1311 1 10000 5000 2 2 3 1
+battle 1445 9 10000 0 2 2 3 1
+battle 1712 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 2164 11 10000 0 2 2 3 1
+battle 2334 7 10000 1 2 2 3 3
+line 68e5b3c8
+line 5e64c36a
+line 68fa6709
+line b0561fb4
+line fa60e0d2
+line 33fc7fa8
+line c3e7c7cd
+scene 658038 2 3 0 3 2 2409
+texts 21
+scene 657bb4 2 3 0 3 2 15
+texts 0
+scene 658334 3 3 2 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line cd024e47
+line 5f081c6d
+line 2bc1bc6b
+line 2620945a
+line c4947e46
+line ccff60e9
+line 956342ec
+line e5c9652c
+line db722093
+line 63c2a97f
+line 3ffadf15
+line 526d9d7c
+line e6e30f73
+line fa198023
+battle 488 0 10000 4000 3 2 3 1
+battle 668 1 10000 4000 3 2 3 1
+battle 1559 9 10000 5000 3 2 3 1
+battle 1686 1 10000 5000 3 2 3 1
+battle 1800 1 10000 125 3 2 3 1
+battle 1842 9 10000 0 3 2 3 1
+battle 2001 1 10000 6000 3 2 3 1
+battle 2175 9 10000 5000 3 2 3 1
+battle 2312 1 10000 5000 3 2 3 1
+battle 2898 9 10000 0 3 2 3 1
+battle 3149 1 10000 5000 3 2 3 1
+battle 3308 11 10000 0 3 2 3 1
+battle 3478 7 10000 1 3 2 3 3
+line 3c1bfeec
+line 92fcf20b
+line ed13b30d
+line a4263f1c
+line de858d65
+scene 658038 3 3 2 3 3 3543
+texts 19
+scene 657bb4 3 3 2 3 3 15
+texts 0
+scene 658334 4 3 4 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 5fdccf76
+line 402ecec5
+line c1e78ca0
+line 78d4d708
+line 17c4c9da
+line 97c127ad
+line ef0088d1
+line 3cc09713
+line d42e83ac
+line 3e489ada
+line 7698aae2
+line 56dbaf56
+line 88b875b1
+battle 481 0 10000 4000 4 3 3 1
+battle 661 1 10000 4000 4 3 3 1
+battle 1001 9 10000 5000 4 3 3 1
+battle 1128 1 10000 5000 4 3 3 1
+battle 1224 9 10000 0 4 3 3 1
+battle 1384 1 10000 6000 4 3 3 1
+battle 1480 9 10000 5000 4 3 3 1
+battle 1607 1 10000 5000 4 3 3 1
+battle 1705 9 10000 0 4 3 3 1
+battle 1800 9 10000 7500 4 3 3 1
+battle 1918 1 10000 7500 4 3 3 1
+battle 2431 11 10000 0 4 3 3 1
+battle 2601 7 10000 0 4 3 3 3
+line 0de095eb
+line 8f00b6ae
+line 2fa40a86
+line 07bb2915
+line 85be7ddc
+scene 658038 4 3 4 3 3 2661
+texts 18
+scene 657bb4 4 3 4 3 3 15
+texts 0
+scene 658334 5 3 5 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 630834fb
+line aa5c92d7
+line e8f7d392
+line c43326ea
+line cb7616c8
+line 2110bbc9
+line 02c5f364
+line e31866fc
+line 6b535869
+line 7bbece84
+line 7d04b47d
+line 9110c3f5
+line 6b7129c7
+line 8dba3ff3
+line dc70205c
+line 5b39004e
+line 35de0f88
+line de167fb9
+line 8f659ad2
+battle 523 0 10000 4000 5 3 3 1
+battle 703 1 10000 4000 5 3 3 1
+battle 1059 9 10000 5000 5 3 3 1
+battle 1188 1 10000 5000 5 3 3 1
+battle 1373 9 10000 0 5 3 3 1
+battle 1604 1 10000 5000 5 3 3 1
+battle 1693 9 10000 0 5 3 3 1
+battle 1800 9 10000 6000 5 3 3 1
+battle 1859 1 10000 6000 5 3 3 1
+battle 1943 9 10000 5000 5 3 3 1
+battle 2070 1 10000 5000 5 3 3 1
+battle 2155 9 10000 0 5 3 3 1
+battle 2373 1 10000 5000 5 3 3 1
+battle 3600 1 10000 52 5 3 3 1
+battle 4199 11 10000 0 5 3 3 1
+battle 4369 7 10000 1 5 3 3 3
+line 917291c0
+line 88ac31a4
+line 16cb7ac1
+line 1776d910
+line ec1624b6
+line 7fee5ca9
+scene 658038 5 3 5 3 3 4439
+texts 25
+scene 657bb4 5 3 5 3 3 15
+texts 0
+scene 658334 6 3 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 8c3af0d1
+line 84a28770
+line 391e369c
+line d9dcc60e
+line 827f3aee
+line c34adf0a
+line 38712293
+line 7e29e087
+line a2bf0e70
+line ef34b8df
+line 94cf6257
+line ed18aa29
+line b0770fdb
+line e4d65dc4
+line 60243305
+line 589b8caf
+line 986ff7f7
+line 6625166d
+line 57661c1b
+line d671950e
+battle 685 0 10000 4000 6 3 3 1
+battle 865 1 10000 4000 6 3 3 1
+battle 1050 10 10000 4000 6 3 3 1
+battle 1340 9 9438 4000 6 3 3 1
+battle 1480 1 10000 4000 6 3 3 1
+battle 1551 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 1841 9 0 4000 6 2 3 1
+battle 1981 1 10000 4000 6 2 3 1
+battle 2101 10 10000 4000 6 2 3 1
+battle 2391 9 10000 4000 6 2 3 1
+battle 2531 1 10000 4000 6 2 3 1
+battle 2606 10 0 4000 6 1 3 1
+battle 2896 9 0 4000 6 1 3 1
+battle 3036 1 10000 4000 6 1 3 1
+battle 3433 10 10000 4000 6 1 3 1
+battle 3600 10 9263 4000 6 1 3 1
+battle 3723 9 9263 4000 6 1 3 1
+battle 3863 1 10000 4000 6 1 3 1
+battle 3934 10 0 4000 6 0 3 1
+battle 4224 9 0 4000 6 0 3 1
+battle 4364 1 10000 4000 6 0 3 1
+battle 4577 10 10000 4000 6 0 3 1
+battle 4867 9 9438 4000 6 0 3 1
+battle 5007 1 10000 4000 6 0 3 1
+battle 5153 11 0 4000 6 0 3 1
+battle 5323 12 0 4000 6 0 3 1
+battle 5400 12 0 4000 6 0 3 1
+battle 5422 268 0 4000 6 0 3 1
+battle 5427 13 0 4000 6 2 2 1
+battle 5730 9 10000 10000 6 2 2 1
+battle 5870 1 10000 4000 6 2 2 1
+battle 6281 9 10000 5000 6 2 2 1
+battle 6446 1 10000 5000 6 2 2 1
+battle 7200 1 10000 50 6 2 2 1
+battle 7318 9 10000 0 6 2 2 1
+battle 7595 1 10000 5000 6 2 2 1
+battle 7792 9 10000 0 6 2 2 1
+battle 7973 1 10000 6000 6 2 2 1
+battle 8127 9 10000 5000 6 2 2 1
+battle 8282 1 10000 5000 6 2 2 1
+battle 9000 1 10000 125 6 2 2 1
+debug 0 0 1 0 1 10000 125
+battle 10800 1 10000 125 6 2 2 1
+battle 12600 1 10000 12 6 2 2 1
+battle 14400 1 10000 12 6 2 2 1
+battle 15326 9 10000 0 6 2 2 1
+battle 15628 1 10000 5000 6 2 2 1
+battle 15773 9 10000 0 6 2 2 1
+battle 16038 1 10000 5000 6 2 2 1
+battle 16200 1 10000 125 6 2 2 1
+battle 16219 11 10000 0 6 2 2 1
+battle 16389 7 10000 1 6 2 2 3
+scene 658038 6 3 8 2 2 16509
+texts 20
+scene 657b7c 9 3 8 2 2 8
+texts 0
+line 8a436f8e
+line 8a436f8e
+line 6f4f90e3
+line 6f4f90e3
+line 6f4f90e3
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line 1f9bf457
+ending 3 2 9 15 10
+line 1f9bf457
+ending 3 2 9 15 11
+line 1f9bf457
+ending 3 2 9 15 12
+scene 657f64 9 3 8 2 2 135
+texts 12
+scene 658308 9 0 0 2 2 57
+texts 0
+start 3 0
+scene 65824c 9 3 0 2 2 1
+texts 0
+scene 657bb4 0 3 0 2 2 15
+texts 0
+scene 658334 1 3 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 55bb0a4f
+line 42c9d7c2
+line 04ad7a76
+line 80c13e0e
+line fc8c66ee
+line 738967a4
+line aadeed32
+line 419fd5b1
+line e5b4c05b
+line 8c3be145
+line 884d9c07
+battle 524 0 10000 4000 1 2 3 1
+battle 704 1 10000 4000 1 2 3 1
+battle 1508 9 10000 5000 1 2 3 1
+battle 1635 1 10000 5000 1 2 3 1
+battle 1718 9 10000 0 1 2 3 1
+battle 1800 9 10000 5000 1 2 3 1
+battle 1937 1 10000 5000 1 2 3 1
+battle 2156 11 10000 0 1 2 3 1
+battle 2326 7 10000 1 1 2 3 3
+line 1546e263
+line e44ac156
+line 11383e40
+line 09657600
+line fa85c9b6
+line c623319f
+line eeece7af
+scene 658038 1 3 1 3 2 2402
+texts 18
+scene 657bb4 1 3 1 3 2 15
+texts 0
+scene 658334 2 3 0 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 5af0864a
+line 863e7f86
+line e53a7737
+line 9e4aaa15
+line 489ee61a
+line 653125d1
+line 025c65e2
+line 91c885e5
+line d0bef7fd
+line be3a00db
+line 4842e683
+line 538e7746
+line 89c6e473
+line e134d344
+battle 545 0 10000 4000 2 2 3 1
+battle 725 1 10000 4000 2 2 3 1
+battle 1197 9 10000 5000 2 2 3 1
+battle 1343 1 10000 5000 2 2 3 1
+battle 1416 9 10000 0 2 2 3 1
+battle 1650 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 1858 11 10000 0 2 2 3 1
+battle 2028 7 10000 1 2 2 3 3
+line 68e5b3c8
+line 5e64c36a
+line 68fa6709
+line b0561fb4
+line fa60e0d2
+line 33fc7fa8
+line c3e7c7cd
+scene 658038 2 3 0 3 2 2101
+texts 21
+scene 657bb4 2 3 0 3 2 15
+texts 0
+scene 658334 3 3 2 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line cd024e47
+line 5f081c6d
+line 2bc1bc6b
+line 2620945a
+line c4947e46
+line ccff60e9
+line 956342ec
+line e5c9652c
+line db722093
+line 63c2a97f
+line 3ffadf15
+line 526d9d7c
+line e6e30f73
+line fa198023
+battle 488 0 10000 4000 3 2 3 1
+battle 668 1 10000 4000 3 2 3 1
+battle 1659 9 10000 5000 3 2 3 1
+battle 1786 1 10000 5000 3 2 3 1
+battle 1800 1 10000 5000 3 2 3 1
+battle 1886 9 10000 0 3 2 3 1
+battle 2045 1 10000 6000 3 2 3 1
+battle 2207 9 10000 5000 3 2 3 1
+battle 2334 1 10000 5000 3 2 3 1
+battle 2652 9 10000 0 3 2 3 1
+battle 2908 1 10000 5000 3 2 3 1
+battle 2984 11 10000 0 3 2 3 1
+battle 3154 7 10000 0 3 2 3 3
+line 3c1bfeec
+line 92fcf20b
+line ed13b30d
+line a4263f1c
+line de858d65
+scene 658038 3 3 2 3 3 3214
+texts 19
+scene 657bb4 3 3 2 3 3 15
+texts 0
+scene 658334 4 3 4 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 5fdccf76
+line 402ecec5
+line c1e78ca0
+line 78d4d708
+line 17c4c9da
+line 97c127ad
+line ef0088d1
+line 3cc09713
+line d42e83ac
+line 3e489ada
+line 7698aae2
+line 56dbaf56
+line 88b875b1
+battle 481 0 10000 4000 4 3 3 1
+battle 661 1 10000 4000 4 3 3 1
+battle 779 9 10000 5000 4 3 3 1
+battle 906 1 10000 5000 4 3 3 1
+battle 993 9 10000 0 4 3 3 1
+battle 1153 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 3600 1 10000 1 4 3 3 1
+battle 3699 9 10000 5000 4 3 3 1
+battle 3826 1 10000 5000 4 3 3 1
+battle 5400 1 10000 69 4 3 3 1
+battle 5461 9 10000 0 4 3 3 1
+battle 5719 1 10000 7500 4 3 3 1
+battle 6993 11 10000 0 4 3 3 1
+battle 7163 7 10000 0 4 3 3 3
+line 0de095eb
+line 8f00b6ae
+battle 7200 7 10000 0 4 3 3 3
+line 2fa40a86
+line 07bb2915
+line 85be7ddc
+scene 658038 4 3 4 3 3 7225
+texts 18
+scene 657bb4 4 3 4 3 3 15
+texts 0
+scene 658334 5 3 5 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 630834fb
+line aa5c92d7
+line e8f7d392
+line c43326ea
+line cb7616c8
+line 2110bbc9
+line 02c5f364
+line e31866fc
+line 6b535869
+line 7bbece84
+line 7d04b47d
+line 9110c3f5
+line 6b7129c7
+line 8dba3ff3
+line dc70205c
+line 5b39004e
+line 35de0f88
+line de167fb9
+line 8f659ad2
+battle 523 0 10000 4000 5 3 3 1
+battle 703 1 10000 4000 5 3 3 1
+battle 811 9 10000 5000 5 3 3 1
+battle 938 1 10000 5000 5 3 3 1
+battle 1485 9 10000 0 5 3 3 1
+battle 1735 1 10000 5000 5 3 3 1
+battle 1800 1 10000 5000 5 3 3 1
+battle 1859 9 10000 0 5 3 3 1
+battle 2046 1 10000 6000 5 3 3 1
+battle 2717 9 10000 5000 5 3 3 1
+battle 2854 1 10000 5000 5 3 3 1
+battle 2981 9 10000 0 5 3 3 1
+battle 3199 1 10000 5000 5 3 3 1
+battle 3600 1 10000 88 5 3 3 1
+battle 4511 11 10000 0 5 3 3 1
+battle 4681 7 10000 0 5 3 3 3
+line 917291c0
+line 88ac31a4
+line 16cb7ac1
+line 1776d910
+line ec1624b6
+line 7fee5ca9
+scene 658038 5 3 5 3 3 4747
+texts 25
+scene 657bb4 5 3 5 3 3 15
+texts 0
+scene 658334 6 3 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 8c3af0d1
+line 84a28770
+line 391e369c
+line d9dcc60e
+line 827f3aee
+line c34adf0a
+line 38712293
+line 7e29e087
+line a2bf0e70
+line ef34b8df
+line 94cf6257
+line ed18aa29
+line b0770fdb
+line e4d65dc4
+line 60243305
+line 589b8caf
+line 986ff7f7
+line 6625166d
+line 57661c1b
+line d671950e
+battle 685 0 10000 4000 6 3 3 1
+battle 865 1 10000 4000 6 3 3 1
+battle 977 9 10000 5000 6 3 3 1
+battle 1142 1 10000 5000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 1953 9 10000 0 6 3 3 1
+battle 2237 1 10000 5000 6 3 3 1
+battle 2346 9 10000 0 6 3 3 1
+battle 2504 1 10000 6000 6 3 3 1
+battle 2588 9 10000 5000 6 3 3 1
+battle 2743 1 10000 5000 6 3 3 1
+battle 3600 1 10000 125 6 3 3 1
+battle 4150 9 10000 0 6 3 3 1
+battle 4438 1 10000 5000 6 3 3 1
+battle 5400 1 10000 125 6 3 3 1
+battle 6552 9 10000 0 6 3 3 1
+battle 6840 1 10000 5000 6 3 3 1
+battle 7200 1 10000 125 6 3 3 1
+battle 7996 11 10000 0 6 3 3 1
+battle 8166 7 10000 0 6 3 3 3
+line b401e9f7
+line b5fe0bd9
+line f56f56cc
+line b6d0862e
+line 0f3c17fe
+line b7edcc07
+line 615ef8d0
+scene 658038 6 3 8 3 3 8240
+texts 27
+scene 657bb4 6 3 8 3 3 15
+texts 0
+scene 658334 7 3 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 88478456
+line 9267bde2
+line 70fd98c4
+line ca0e68ac
+line f5761cc0
+line 1c333783
+line 90848eea
+line f6281179
+line 02495a19
+line 8648c624
+line 05fe3006
+line df059768
+line 6c6fced3
+line 78040a04
+line b92330bf
+line 71fdc546
+line 732db0e3
+line edf76acd
+line 88cb9337
+line 4544b1b5
+line 217ca7d1
+line e10c276c
+line d377f0ed
+line 033d89ff
+line 59afebc2
+line fdd266ef
+line d513b0a1
+battle 1019 0 10000 4000 7 3 3 1
+battle 1199 1 10000 4000 7 3 3 1
+battle 1724 9 10000 5000 7 3 3 1
+battle 1800 9 10000 5000 7 3 3 1
+battle 1866 1 10000 5000 7 3 3 1
+battle 2649 9 10000 0 7 3 3 1
+battle 2917 1 10000 2500 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 5400 1 10000 125 7 3 3 1
+battle 7200 1 10000 125 7 3 3 1
+battle 8813 9 7000 0 7 3 3 1
+battle 8971 1 7000 6000 7 3 3 1
+battle 9000 1 7000 6000 7 3 3 1
+debug 0 0 1 0 1 7600 6000
+battle 9431 9 10000 5000 7 3 3 1
+battle 9558 1 10000 5000 7 3 3 1
+battle 9712 9 10000 0 7 3 3 1
+battle 9946 1 10000 5000 7 3 3 1
+battle 10053 9 10000 0 7 3 3 1
+battle 10287 1 10000 5000 7 3 3 1
+battle 10436 9 10000 0 7 3 3 1
+battle 10786 1 10000 10000 7 3 3 1
+battle 10800 1 10000 10000 7 3 3 1
+battle 11446 11 10000 0 7 3 3 1
+battle 11616 7 10000 1 7 3 3 3
+scene 658038 7 3 9 3 3 11871
+texts 27
+scene 657b7c 10 3 9 3 3 8
+texts 0
+line 52b22fe8
+line 52b22fe8
+line c43e1d5a
+line c43e1d5a
+line c43e1d5a
+line c43e1d5a
+line 811c9dc5
+line 46e37aea
+line 46e37aea
+line 46e37aea
+line d64930f7
+line d64930f7
+line d64930f7
+line 5c8fca0d
+line 5c8fca0d
+line 5c8fca0d
+line 41ab38ef
+line 41ab38ef
+line 41ab38ef
+line 811c9dc5
+line 6dbcc124
+line 6dbcc124
+line 6dbcc124
+line 24b5b18f
+line 24b5b18f
+line 24b5b18f
+line b01a0b5e
+line b01a0b5e
+line b01a0b5e
+line 3fa5fd76
+line 3fa5fd76
+line 3fa5fd76
+line 3fa5fd76
+line fe8b6060
+line fe8b6060
+line fe8b6060
+line fe8b6060
+line 74462705
+line 5465e5be
+ending 3 0 10 7 39
+line 5465e5be
+ending 3 0 10 7 40
+line 5465e5be
+ending 3 0 10 7 41
+line 5465e5be
+ending 3 0 10 7 42
+waiting 657b7c 600
+scene 6582bc 10 3 9 3 3 620
+texts 42
+scene 657f64 10 3 9 3 3 1
+texts 0
+scene 657fac 10 3 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 4 1
+scene 65824c 10 4 0 3 3 1
+texts 0
+scene 657bb4 0 4 0 3 3 15
+texts 0
+scene 658334 1 4 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 0ac31c19
+line d2110ebb
+line 98fef12b
+line 844be043
+line 592e9d46
+line 94256ac6
+line 793da431
+line afbae52c
+line fee5481b
+line 809c3743
+line fd649e9b
+line 7d2b5de8
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 830 10 10000 4000 1 2 3 1
+battle 1120 9 10000 4000 1 2 3 1
+battle 1260 1 10000 4000 1 2 3 1
+battle 1352 10 0 4000 1 1 3 1
+battle 1642 9 0 4000 1 1 3 1
+battle 1782 1 10000 4000 1 1 3 1
+battle 1800 1 10000 4000 1 1 3 1
+battle 2165 10 10000 4000 1 1 3 1
+battle 2455 9 9246 4000 1 1 3 1
+battle 2595 1 10000 4000 1 1 3 1
+battle 2671 10 0 4000 1 0 3 1
+battle 2961 9 0 4000 1 0 3 1
+battle 3101 1 10000 4000 1 0 3 1
+battle 3275 10 10000 4000 1 0 3 1
+battle 3565 9 10000 4000 1 0 3 1
+battle 3600 9 10000 4000 1 0 3 1
+battle 3705 1 10000 4000 1 0 3 1
+battle 3958 11 0 4000 1 0 3 1
+battle 4128 12 0 4000 1 0 3 1
+battle 4227 268 0 4000 1 0 3 1
+battle 4230 13 0 4000 1 2 2 1
+battle 4531 9 10000 10000 1 2 2 1
+battle 4671 1 10000 4000 1 2 2 1
+battle 4756 9 10000 5000 1 2 2 1
+battle 4883 1 10000 5000 1 2 2 1
+battle 5256 9 10000 0 1 2 2 1
+battle 5400 9 10000 5000 1 2 2 1
+battle 5509 1 10000 5000 1 2 2 1
+battle 5612 11 10000 0 1 2 2 1
+battle 5782 7 10000 1 1 2 2 3
+line 5e2293ae
+line ee795e72
+line 6e05f8d7
+line 87fb3d88
+line 44ebd2dd
+scene 658038 1 4 1 2 2 5846
+texts 17
+scene 657bb4 1 4 1 2 2 15
+texts 0
+scene 658334 2 4 2 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line 20e51af3
+line b9da6406
+line 340b9f1e
+line ef23207b
+line 18377913
+line 65842b82
+line bc60b77c
+line d6e538db
+line ab03014f
+line 271020f6
+line 59494be0
+line ff08a176
+battle 537 0 10000 4000 2 2 2 1
+battle 717 1 10000 4000 2 2 2 1
+battle 815 9 10000 5000 2 2 2 1
+battle 972 1 10000 5000 2 2 2 1
+battle 1126 9 10000 0 2 2 2 1
+battle 1393 1 10000 5000 2 2 2 1
+battle 1539 11 10000 0 2 2 2 1
+battle 1709 7 10000 0 2 2 2 3
+line e140eb88
+line dc0650b3
+line e0e53101
+line 4c1d2349
+line 012769ed
+line f81ab851
+line 3d06c41d
+scene 658038 2 4 2 2 2 1786
+texts 19
+scene 657bb4 2 4 2 2 2 15
+texts 0
+scene 658334 3 4 3 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line da2f0fb8
+line b9a89cad
+line ecdac474
+line e04960a1
+line 2ed71286
+line 1575cd5b
+line 7682d223
+line 6c71a57f
+line c7d3f8a0
+line edfe92ad
+line 7d2e32ec
+line 2ab95559
+line e2928c13
+line 5f57b011
+line efb40399
+line 50d0db2c
+line 3bcbe37c
+line f7f8a391
+battle 572 0 10000 4000 3 2 2 1
+battle 752 1 10000 4000 3 2 2 1
+battle 1180 9 10000 5000 3 2 2 1
+battle 1340 1 10000 5000 3 2 2 1
+battle 1416 9 10000 0 3 2 2 1
+battle 1609 1 10000 6000 3 2 2 1
+battle 1769 9 10000 5000 3 2 2 1
+battle 1800 9 10000 5000 3 2 2 1
+battle 1915 1 10000 5000 3 2 2 1
+battle 1988 9 10000 0 3 2 2 1
+battle 2248 1 10000 5000 3 2 2 1
+battle 2362 11 10000 0 3 2 2 1
+battle 2532 7 10000 1 3 2 2 3
+line d745b3ab
+line 38f21fcc
+line f1804794
+line 58f61a3b
+line a273e966
+scene 658038 3 4 3 2 3 2591
+texts 23
+scene 657bb4 3 4 3 2 3 15
+texts 0
+scene 658334 4 4 5 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line e81df6a1
+line 89c4cf80
+line 7889be25
+line e5b57206
+line 6558050f
+line 938f7392
+line aa02372f
+line f5950406
+line 9bfe8037
+line 403f7d77
+line 5c153c9d
+line de76e73e
+line 5b530f83
+battle 481 0 10000 4000 4 3 2 1
+battle 661 1 10000 4000 4 3 2 1
+battle 1140 9 10000 5000 4 3 2 1
+battle 1267 1 10000 5000 4 3 2 1
+battle 1800 1 10000 125 4 3 2 1
+battle 2072 9 10000 0 4 3 2 1
+battle 2259 1 10000 6000 4 3 2 1
+battle 2334 9 10000 5000 4 3 2 1
+battle 2463 1 10000 5000 4 3 2 1
+battle 2704 9 10000 0 4 3 2 1
+battle 2956 1 10000 5000 4 3 2 1
+battle 3068 11 10000 0 4 3 2 1
+battle 3238 7 10000 1 4 3 2 3
+line 97ed7144
+line eb579a79
+line 40e2b09c
+line 178806a7
+line 021f6736
+line b64ce2fc
+scene 658038 4 4 5 2 3 3305
+texts 19
+scene 657bb4 4 4 5 2 3 15
+texts 0
+scene 658334 5 4 7 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line 528e5980
+line c9d0f774
+line f6d4a488
+line d5a8b3b5
+line b0024af5
+line def808bd
+line a6b50789
+line bdedf3ab
+line 65bebfe7
+line 7f82a641
+line 0149659e
+line 1761e04b
+line 628b359e
+line 1f53110b
+line 898f44a6
+line e1f7eaf9
+line ade3046a
+line 5b9cfdf4
+battle 579 0 10000 4000 5 3 2 1
+battle 759 1 10000 4000 5 3 2 1
+battle 1061 9 10000 5000 5 3 2 1
+battle 1207 1 10000 5000 5 3 2 1
+battle 1293 9 10000 0 5 3 2 1
+battle 1559 1 10000 5000 5 3 2 1
+battle 1746 9 10000 0 5 3 2 1
+battle 1800 9 10000 6000 5 3 2 1
+battle 1940 1 10000 6000 5 3 2 1
+battle 2181 9 10000 5000 5 3 2 1
+battle 2337 1 10000 5000 5 3 2 1
+battle 2451 9 10000 0 5 3 2 1
+battle 2707 1 10000 2500 5 3 2 1
+battle 3033 11 10000 0 5 3 2 1
+battle 3203 7 10000 1 5 3 2 3
+scene 658038 5 4 7 2 3 3323
+texts 18
+scene 657b7c 8 4 7 2 3 8
+texts 0
+line ba10e2bf
+line ba10e2bf
+line ba10e2bf
+line 60c651a9
+line 60c651a9
+line 60c651a9
+line 60c651a9
+line f30abc54
+line f30abc54
+line 84bc940e
+ending 4 1 8 24 10
+line 84bc940e
+ending 4 1 8 24 11
+line 84bc940e
+ending 4 1 8 24 12
+scene 657f64 8 4 7 2 3 135
+texts 12
+scene 658308 8 0 0 2 3 57
+texts 0
+start 4 2
+scene 65824c 8 4 0 2 3 1
+texts 0
+scene 657bb4 0 4 0 2 3 15
+texts 0
+scene 658334 1 4 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 0ac31c19
+line d2110ebb
+line 98fef12b
+line 844be043
+line 592e9d46
+line 94256ac6
+line 793da431
+line afbae52c
+line fee5481b
+line 809c3743
+line fd649e9b
+line 7d2b5de8
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 852 9 10000 5000 1 2 3 1
+battle 989 1 10000 5000 1 2 3 1
+battle 1230 9 10000 0 1 2 3 1
+battle 1483 1 10000 5000 1 2 3 1
+battle 1568 11 10000 0 1 2 3 1
+battle 1738 7 10000 0 1 2 3 3
+line 5e2293ae
+line ee795e72
+line 6e05f8d7
+line 87fb3d88
+line 44ebd2dd
+battle 1800 7 10000 0 1 2 3 3
+scene 658038 1 4 1 3 2 1800
+texts 17
+scene 657bb4 1 4 1 3 2 15
+texts 0
+scene 658334 2 4 2 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 20e51af3
+line b9da6406
+line 340b9f1e
+line ef23207b
+line 18377913
+line 65842b82
+line bc60b77c
+line d6e538db
+line ab03014f
+line 271020f6
+line 59494be0
+line ff08a176
+battle 537 0 10000 4000 2 2 3 1
+battle 717 1 10000 4000 2 2 3 1
+battle 806 9 10000 5000 2 2 3 1
+battle 952 1 10000 5000 2 2 3 1
+battle 1064 9 10000 0 2 2 3 1
+battle 1314 1 10000 5000 2 2 3 1
+battle 1470 11 10000 0 2 2 3 1
+battle 1640 7 10000 1 2 2 3 3
+line e140eb88
+line dc0650b3
+line e0e53101
+line 4c1d2349
+line 012769ed
+line f81ab851
+line 3d06c41d
+scene 658038 2 4 2 3 2 1716
+texts 19
+scene 657bb4 2 4 2 3 2 15
+texts 0
+scene 658334 3 4 3 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line da2f0fb8
+line b9a89cad
+line ecdac474
+line e04960a1
+line 2ed71286
+line 1575cd5b
+line 7682d223
+line 6c71a57f
+line c7d3f8a0
+line edfe92ad
+line 7d2e32ec
+line 2ab95559
+line e2928c13
+line 5f57b011
+line efb40399
+line 50d0db2c
+line 3bcbe37c
+line f7f8a391
+battle 572 0 10000 4000 3 2 3 1
+battle 752 1 10000 4000 3 2 3 1
+battle 1178 9 10000 5000 3 2 3 1
+battle 1324 1 10000 5000 3 2 3 1
+battle 1395 9 10000 0 3 2 3 1
+battle 1593 1 10000 6000 3 2 3 1
+battle 1694 9 10000 5000 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 1854 1 10000 5000 3 2 3 1
+battle 1965 9 10000 0 3 2 3 1
+battle 2235 1 10000 5000 3 2 3 1
+battle 2333 11 10000 0 3 2 3 1
+battle 2503 7 10000 1 3 2 3 3
+line d745b3ab
+line 38f21fcc
+line f1804794
+line 58f61a3b
+line a273e966
+scene 658038 3 4 3 3 3 2563
+texts 23
+scene 657bb4 3 4 3 3 3 15
+texts 0
+scene 658334 4 4 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line e81df6a1
+line 89c4cf80
+line 7889be25
+line e5b57206
+line 6558050f
+line 938f7392
+line aa02372f
+line f5950406
+line 9bfe8037
+line 403f7d77
+line 5c153c9d
+line de76e73e
+line 5b530f83
+battle 481 0 10000 4000 4 3 3 1
+battle 661 1 10000 4000 4 3 3 1
+battle 1039 9 10000 5000 4 3 3 1
+battle 1198 1 10000 5000 4 3 3 1
+battle 1384 9 10000 0 4 3 3 1
+battle 1567 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 2004 9 10000 5000 4 3 3 1
+battle 2133 1 10000 5000 4 3 3 1
+battle 2373 9 10000 0 4 3 3 1
+battle 2625 1 10000 5000 4 3 3 1
+battle 2710 11 10000 0 4 3 3 1
+battle 2880 7 10000 1 4 3 3 3
+line 97ed7144
+line eb579a79
+line 40e2b09c
+line 178806a7
+line 021f6736
+line b64ce2fc
+scene 658038 4 4 5 3 3 2948
+texts 19
+scene 657bb4 4 4 5 3 3 15
+texts 0
+scene 658334 5 4 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 528e5980
+line c9d0f774
+line f6d4a488
+line d5a8b3b5
+line b0024af5
+line def808bd
+line a6b50789
+line bdedf3ab
+line 65bebfe7
+line 7f82a641
+line 0149659e
+line 1761e04b
+line 628b359e
+line 1f53110b
+line 898f44a6
+line e1f7eaf9
+line ade3046a
+line 5b9cfdf4
+battle 579 0 10000 4000 5 3 3 1
+battle 759 1 10000 4000 5 3 3 1
+battle 1328 9 10000 5000 5 3 3 1
+battle 1474 1 10000 5000 5 3 3 1
+battle 1564 9 10000 0 5 3 3 1
+battle 1800 9 10000 5000 5 3 3 1
+battle 1830 1 10000 5000 5 3 3 1
+battle 2083 9 10000 0 5 3 3 1
+battle 2277 1 10000 6000 5 3 3 1
+battle 2469 9 10000 5000 5 3 3 1
+battle 2615 1 10000 5000 5 3 3 1
+battle 2709 9 10000 0 5 3 3 1
+battle 2965 1 10000 2500 5 3 3 1
+battle 3381 11 10000 0 5 3 3 1
+battle 3551 7 10000 1 5 3 3 3
+line b7d6f386
+line 947d343a
+line 044b480a
+battle 3600 7 10000 1 5 3 3 3
+line 16b00c71
+line 9ba9cb1f
+line 4841a73f
+scene 658038 5 4 7 3 3 3620
+texts 24
+scene 657bb4 5 4 7 3 3 15
+texts 0
+scene 658334 6 4 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 2d326386
+line 3ddb56e4
+line 31a7093b
+line b95c0e36
+line 20f657b8
+line 9e833082
+line bdd005b3
+line 0e52af52
+line 8247ad9d
+line a4d86416
+line afac7d84
+line bc256e1f
+line fedd7df0
+line e9681333
+line 7c10011e
+line e87038fb
+line c2527793
+line ef0ee8d4
+line 290b565a
+line b3223004
+line db4d2a8d
+line eb9955e7
+battle 755 0 10000 4000 6 3 3 1
+battle 935 1 10000 4000 6 3 3 1
+battle 1260 10 10000 4000 6 3 3 1
+battle 1550 9 9438 4000 6 3 3 1
+battle 1690 1 10000 4000 6 3 3 1
+battle 1800 1 125 4000 6 3 3 1
+battle 1863 10 0 4000 6 2 3 1
+battle 2153 9 0 4000 6 2 3 1
+battle 2293 1 10000 4000 6 2 3 1
+battle 2390 10 10000 4000 6 2 3 1
+battle 2680 9 10000 4000 6 2 3 1
+battle 2820 1 10000 4000 6 2 3 1
+battle 2947 10 0 4000 6 1 3 1
+battle 3237 9 0 4000 6 1 3 1
+battle 3377 1 10000 4000 6 1 3 1
+battle 3561 10 10000 4000 6 1 3 1
+battle 3600 10 10000 4000 6 1 3 1
+battle 3851 9 9438 4000 6 1 3 1
+battle 3991 1 10000 4000 6 1 3 1
+battle 4065 10 0 4000 6 0 3 1
+battle 4355 9 0 4000 6 0 3 1
+battle 4495 1 10000 4000 6 0 3 1
+battle 4607 10 10000 4000 6 0 3 1
+battle 4897 9 10000 4000 6 0 3 1
+battle 5037 1 10000 4000 6 0 3 1
+battle 5262 11 0 4000 6 0 3 1
+battle 5400 11 0 4000 6 0 3 1
+battle 5432 12 0 4000 6 0 3 1
+battle 5531 268 0 4000 6 0 3 1
+battle 5532 13 0 4000 6 2 2 1
+battle 5832 9 10000 10000 6 2 2 1
+battle 5972 1 10000 4000 6 2 2 1
+battle 6245 9 10000 5000 6 2 2 1
+battle 6434 1 10000 5000 6 2 2 1
+battle 6679 9 10000 0 6 2 2 1
+battle 6987 1 10000 5000 6 2 2 1
+battle 7098 9 10000 0 6 2 2 1
+battle 7200 9 10000 6000 6 2 2 1
+battle 7290 1 10000 6000 6 2 2 1
+battle 7397 9 10000 5000 6 2 2 1
+battle 7586 1 10000 5000 6 2 2 1
+battle 8373 9 10000 0 6 2 2 1
+battle 8683 1 10000 5000 6 2 2 1
+battle 9000 1 10000 125 6 2 2 1
+debug 0 0 1 0 1 10000 125
+battle 10800 1 10000 125 6 2 2 1
+battle 12600 1 10000 1 6 2 2 1
+battle 13058 9 10000 0 6 2 2 1
+battle 13345 1 10000 5000 6 2 2 1
+battle 13475 11 10000 0 6 2 2 1
+battle 13645 7 10000 0 6 2 2 3
+scene 658038 6 4 8 2 2 13765
+texts 22
+scene 657b7c 9 4 8 2 2 8
+texts 0
+line 8a436f8e
+line 8a436f8e
+line 60a4ba13
+line 60a4ba13
+line 60a4ba13
+line 60a4ba13
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line 2c9f8df2
+ending 4 2 9 16 11
+line 2c9f8df2
+ending 4 2 9 16 12
+line 2c9f8df2
+ending 4 2 9 16 13
+scene 657f64 9 4 8 2 2 142
+texts 13
+scene 658308 9 0 0 2 2 57
+texts 0
+start 4 0
+scene 65824c 9 4 0 2 2 1
+texts 0
+scene 657bb4 0 4 0 2 2 15
+texts 0
+scene 658334 1 4 1 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 0ac31c19
+line d2110ebb
+line 98fef12b
+line 844be043
+line 592e9d46
+line 94256ac6
+line 793da431
+line afbae52c
+line fee5481b
+line 809c3743
+line fd649e9b
+line 7d2b5de8
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 790 9 10000 5000 1 2 3 1
+battle 920 1 10000 5000 1 2 3 1
+battle 1035 9 10000 0 1 2 3 1
+battle 1271 1 10000 5000 1 2 3 1
+battle 1445 11 10000 0 1 2 3 1
+battle 1615 7 10000 1 1 2 3 3
+line 5e2293ae
+line ee795e72
+line 6e05f8d7
+line 87fb3d88
+line 44ebd2dd
+scene 658038 1 4 1 3 2 1674
+texts 17
+scene 657bb4 1 4 1 3 2 15
+texts 0
+scene 658334 2 4 2 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 20e51af3
+line b9da6406
+line 340b9f1e
+line ef23207b
+line 18377913
+line 65842b82
+line bc60b77c
+line d6e538db
+line ab03014f
+line 271020f6
+line 59494be0
+line ff08a176
+battle 537 0 10000 4000 2 2 3 1
+battle 717 1 10000 4000 2 2 3 1
+battle 861 9 9380 5000 2 2 3 1
+battle 1010 1 9380 5000 2 2 3 1
+battle 1121 9 10000 0 2 2 3 1
+battle 1371 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 2609 11 10000 0 2 2 3 1
+battle 2779 7 10000 0 2 2 3 3
+line e140eb88
+line dc0650b3
+line e0e53101
+line 4c1d2349
+line 012769ed
+line f81ab851
+line 3d06c41d
+scene 658038 2 4 2 3 2 2857
+texts 19
+scene 657bb4 2 4 2 3 2 15
+texts 0
+scene 658334 3 4 3 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line da2f0fb8
+line b9a89cad
+line ecdac474
+line e04960a1
+line 2ed71286
+line 1575cd5b
+line 7682d223
+line 6c71a57f
+line c7d3f8a0
+line edfe92ad
+line 7d2e32ec
+line 2ab95559
+line e2928c13
+line 5f57b011
+line efb40399
+line 50d0db2c
+line 3bcbe37c
+line f7f8a391
+battle 572 0 10000 4000 3 2 3 1
+battle 752 1 10000 4000 3 2 3 1
+battle 932 9 10000 5000 3 2 3 1
+battle 1078 1 10000 5000 3 2 3 1
+battle 1235 9 10000 0 3 2 3 1
+battle 1428 1 10000 6000 3 2 3 1
+battle 1699 9 10000 5000 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 1845 1 10000 5000 3 2 3 1
+battle 2034 9 10000 0 3 2 3 1
+battle 2290 1 10000 5000 3 2 3 1
+battle 2619 11 10000 0 3 2 3 1
+battle 2789 7 10000 1 3 2 3 3
+line d745b3ab
+line 38f21fcc
+line f1804794
+line 58f61a3b
+line a273e966
+scene 658038 3 4 3 3 3 2850
+texts 23
+scene 657bb4 3 4 3 3 3 15
+texts 0
+scene 658334 4 4 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line e81df6a1
+line 89c4cf80
+line 7889be25
+line e5b57206
+line 6558050f
+line 938f7392
+line aa02372f
+line f5950406
+line 9bfe8037
+line 403f7d77
+line 5c153c9d
+line de76e73e
+line 5b530f83
+battle 481 0 10000 4000 4 3 3 1
+battle 661 1 10000 4000 4 3 3 1
+battle 751 9 10000 5000 4 3 3 1
+battle 878 1 10000 5000 4 3 3 1
+battle 979 9 10000 0 4 3 3 1
+battle 1180 1 10000 6000 4 3 3 1
+battle 1284 9 10000 5000 4 3 3 1
+battle 1426 1 10000 5000 4 3 3 1
+battle 1500 9 10000 0 4 3 3 1
+battle 1752 1 10000 5000 4 3 3 1
+battle 1800 1 10000 5000 4 3 3 1
+battle 1824 11 10000 0 4 3 3 1
+battle 1994 7 10000 1 4 3 3 3
+line 97ed7144
+line eb579a79
+line 40e2b09c
+line 178806a7
+line 021f6736
+line b64ce2fc
+scene 658038 4 4 5 3 3 2066
+texts 19
+scene 657bb4 4 4 5 3 3 15
+texts 0
+scene 658334 5 4 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 528e5980
+line c9d0f774
+line f6d4a488
+line d5a8b3b5
+line b0024af5
+line def808bd
+line a6b50789
+line bdedf3ab
+line 65bebfe7
+line 7f82a641
+line 0149659e
+line 1761e04b
+line 628b359e
+line 1f53110b
+line 898f44a6
+line e1f7eaf9
+line ade3046a
+line 5b9cfdf4
+battle 579 0 10000 4000 5 3 3 1
+battle 759 1 10000 4000 5 3 3 1
+battle 925 9 10000 5000 5 3 3 1
+battle 1083 1 10000 5000 5 3 3 1
+battle 1164 9 10000 0 5 3 3 1
+battle 1430 1 10000 5000 5 3 3 1
+battle 1529 9 10000 0 5 3 3 1
+battle 1723 1 10000 6000 5 3 3 1
+battle 1796 9 10000 5000 5 3 3 1
+battle 1800 9 10000 5000 5 3 3 1
+battle 1942 1 10000 5000 5 3 3 1
+battle 2016 9 10000 0 5 3 3 1
+battle 2272 1 10000 2500 5 3 3 1
+battle 2593 11 10000 0 5 3 3 1
+battle 2763 7 10000 1 5 3 3 3
+line b7d6f386
+line 947d343a
+line 044b480a
+line 16b00c71
+line 9ba9cb1f
+line 4841a73f
+scene 658038 5 4 7 3 3 2829
+texts 24
+scene 657bb4 5 4 7 3 3 15
+texts 0
+scene 658334 6 4 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 2d326386
+line 3ddb56e4
+line 31a7093b
+line b95c0e36
+line 20f657b8
+line 9e833082
+line bdd005b3
+line 0e52af52
+line 8247ad9d
+line a4d86416
+line afac7d84
+line bc256e1f
+line fedd7df0
+line e9681333
+line 7c10011e
+line e87038fb
+line c2527793
+line ef0ee8d4
+line 290b565a
+line b3223004
+line db4d2a8d
+line eb9955e7
+battle 755 0 10000 4000 6 3 3 1
+battle 935 1 10000 4000 6 3 3 1
+battle 1475 9 10000 5000 6 3 3 1
+battle 1664 1 10000 5000 6 3 3 1
+battle 1768 9 10000 0 6 3 3 1
+battle 1800 9 10000 4600 6 3 3 1
+battle 2076 1 10000 5000 6 3 3 1
+battle 2176 9 10000 0 6 3 3 1
+battle 2368 1 10000 6000 6 3 3 1
+battle 2604 9 10000 5000 6 3 3 1
+battle 2793 1 10000 5000 6 3 3 1
+battle 3147 9 10000 0 6 3 3 1
+battle 3452 1 10000 5000 6 3 3 1
+battle 3600 1 10000 125 6 3 3 1
+battle 5400 1 10000 1 6 3 3 1
+battle 7200 1 10000 1 6 3 3 1
+battle 9000 1 10000 1 6 3 3 1
+debug 0 0 1 0 1 10000 1
+battle 9080 9 10000 0 6 3 3 1
+battle 9368 1 10000 5000 6 3 3 1
+battle 9592 11 10000 0 6 3 3 1
+battle 9762 7 10000 1 6 3 3 3
+line ab64f454
+line 72ed05ca
+line 2a991c1b
+line 2714f16c
+line c904cfed
+scene 658038 6 4 8 3 3 9822
+texts 27
+scene 657bb4 6 4 8 3 3 15
+texts 0
+scene 658334 7 4 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 657c9e17
+line c3a1c2cb
+line 848e5ff0
+line db9d8bbb
+line e1fe7667
+line 86c12843
+line ff07e735
+line 79a24ba3
+line 204d8e38
+line 3d3a7b27
+line cdafe5ab
+line 0531286d
+line aade31b9
+line 56551f9f
+line 21b61a2f
+line 8b5bd650
+line fd698049
+line c184ba0c
+line b16fbb25
+line d6d402ce
+line 7f96b99f
+line 841e2cdf
+line 7785a034
+line 6c83f56e
+battle 998 0 10000 4000 7 3 3 1
+battle 1178 1 10000 4000 7 3 3 1
+battle 1339 9 10000 5000 7 3 3 1
+battle 1486 1 10000 5000 7 3 3 1
+battle 1560 9 10000 0 7 3 3 1
+battle 1800 9 10000 2500 7 3 3 1
+battle 1811 1 10000 2500 7 3 3 1
+battle 3600 1 10000 87 7 3 3 1
+battle 4574 9 10000 0 7 3 3 1
+battle 4755 1 10000 6000 7 3 3 1
+battle 5066 9 10000 5000 7 3 3 1
+battle 5207 1 10000 5000 7 3 3 1
+battle 5322 9 10000 0 7 3 3 1
+battle 5400 9 10000 5000 7 3 3 1
+battle 5573 1 10000 5000 7 3 3 1
+battle 5686 9 10000 0 7 3 3 1
+battle 5937 1 10000 5000 7 3 3 1
+battle 6081 9 10000 0 7 3 3 1
+battle 6440 1 10000 10000 7 3 3 1
+battle 6957 11 10000 0 7 3 3 1
+battle 7127 7 10000 1 7 3 3 3
+battle 7200 7 10000 1 7 3 3 3
+scene 658038 7 4 9 3 3 7382
+texts 24
+scene 657b7c 10 4 9 3 3 8
+texts 0
+line a75760da
+line a75760da
+line a75760da
+line a75760da
+line 4a121d67
+line 4a121d67
+line 811c9dc5
+line 55374859
+line 55374859
+line 55374859
+line 8d0e5de1
+line 8d0e5de1
+line 8d0e5de1
+line 8d0e5de1
+line 678f82d4
+line 678f82d4
+line 811c9dc5
+line e6563432
+line e6563432
+line e6563432
+line e43c33ee
+line e43c33ee
+line e43c33ee
+line e43c33ee
+line 9dfdf236
+line 9dfdf236
+line 9dfdf236
+line 9dfdf236
+line c96d82ff
+line c96d82ff
+line c96d82ff
+line c96d82ff
+line baadd9d6
+line baadd9d6
+line baadd9d6
+line baadd9d6
+line d07e7d28
+line d07e7d28
+line d07e7d28
+line 23badc51
+line 23badc51
+line aae3c518
+ending 4 0 10 8 42
+line aae3c518
+ending 4 0 10 8 43
+line aae3c518
+ending 4 0 10 8 44
+waiting 657b7c 600
+scene 6582bc 10 4 9 3 3 634
+texts 44
+scene 657f64 10 4 9 3 3 1
+texts 0
+scene 657fac 10 4 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 5 1
+scene 65824c 10 5 0 3 3 1
+texts 0
+scene 657bb4 0 5 0 3 3 15
+texts 0
+scene 658334 1 5 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 592a2cb6
+line 3a77540b
+line 62676402
+line 4a879206
+line 6a4d8504
+line b243a83a
+line 974965e1
+line a4948742
+line cd4b68ad
+line e81774a6
+line e6ed832d
+line 0fb2f173
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 907 10 10000 4000 1 2 3 1
+battle 1197 9 9925 4000 1 2 3 1
+battle 1337 1 10000 4000 1 2 3 1
+battle 1464 10 0 4000 1 1 3 1
+battle 1754 9 0 4000 1 1 3 1
+battle 1800 9 6400 4000 1 1 3 1
+battle 1894 1 10000 4000 1 1 3 1
+battle 2136 10 10000 4000 1 1 3 1
+battle 2426 9 10000 4000 1 1 3 1
+battle 2566 1 10000 4000 1 1 3 1
+battle 2702 10 0 4000 1 0 3 1
+battle 2992 9 0 4000 1 0 3 1
+battle 3132 1 10000 4000 1 0 3 1
+battle 3353 10 10000 4000 1 0 3 1
+battle 3600 10 10000 4000 1 0 3 1
+battle 3643 9 10000 4000 1 0 3 1
+battle 3783 1 10000 4000 1 0 3 1
+battle 3914 11 0 4000 1 0 3 1
+battle 4084 12 0 4000 1 0 3 1
+battle 4183 268 0 4000 1 0 3 1
+battle 4188 13 0 4000 1 2 2 1
+battle 4491 9 10000 10000 1 2 2 1
+battle 4631 1 10000 4000 1 2 2 1
+battle 4773 9 10000 5000 1 2 2 1
+battle 4922 1 10000 5000 1 2 2 1
+battle 5027 9 10000 0 1 2 2 1
+battle 5286 1 10000 5000 1 2 2 1
+battle 5400 1 10000 125 1 2 2 1
+battle 5454 11 10000 0 1 2 2 1
+battle 5624 7 10000 0 1 2 2 3
+line 4c0272be
+line e0f69bda
+line 46702fef
+line 928a0694
+scene 658038 1 5 0 2 2 5678
+texts 16
+scene 657bb4 1 5 0 2 2 15
+texts 0
+scene 658334 2 5 1 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line ae61f0c6
+line 54eb628f
+line 6be94406
+line 8c830cbc
+line 9c3798dc
+line d92dfa3f
+line 452af81c
+line efa155ba
+line a4c85277
+line 44b0bbe8
+line 135100eb
+line b3eaef29
+line ade4279b
+battle 537 0 10000 4000 2 2 2 1
+battle 717 1 10000 4000 2 2 2 1
+battle 799 9 10000 5000 2 2 2 1
+battle 937 1 10000 5000 2 2 2 1
+battle 1182 9 10000 0 2 2 2 1
+battle 1430 1 10000 5000 2 2 2 1
+battle 1555 11 10000 0 2 2 2 1
+battle 1725 7 10000 0 2 2 2 3
+line 42956bba
+line de793ff6
+line 834add90
+line bd6f8eff
+line b2f5df6a
+scene 658038 2 5 1 2 2 1786
+texts 18
+scene 657bb4 2 5 1 2 2 15
+texts 0
+scene 658334 3 5 4 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line 37b07b68
+line e75e6e34
+line cd1fa007
+line 07566d62
+line 6a123bbc
+line 98a5be5c
+line 2c22cf38
+line a134a2c7
+line ae8aa1a9
+line 5a270014
+line 068a71cb
+line 41348d1e
+line 748952ec
+line e8949f3d
+line eba58ea0
+battle 551 0 10000 4000 3 2 2 1
+battle 731 1 10000 4000 3 2 2 1
+battle 1020 9 10000 5000 3 2 2 1
+battle 1152 1 10000 5000 3 2 2 1
+battle 1333 9 10000 0 3 2 2 1
+battle 1514 1 10000 6000 3 2 2 1
+battle 1612 9 10000 5000 3 2 2 1
+battle 1744 1 10000 5000 3 2 2 1
+battle 1800 1 10000 5000 3 2 2 1
+battle 2087 9 10000 0 3 2 2 1
+battle 2333 1 10000 5000 3 2 2 1
+battle 2772 11 10000 0 3 2 2 1
+battle 2942 7 10000 0 3 2 2 3
+line 8bf9c14a
+line c086c70e
+line 83461c5b
+line 56d3e412
+line befe1029
+scene 658038 3 5 4 2 3 3004
+texts 20
+scene 657bb4 3 5 4 2 3 15
+texts 0
+scene 658334 4 5 2 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 30a001c7
+line b2d9eb21
+line 95dc7a97
+line 62d61d87
+line 65e0bcbb
+line b1fb427f
+line 427cf12f
+line e3926f3c
+line c7d74fb8
+line 16482448
+line 79950993
+line 8e050006
+line 109bbdf9
+line 13cca6b8
+line bf2cf2d1
+line c65fac39
+battle 565 0 10000 4000 4 3 2 1
+battle 745 1 10000 4000 4 3 2 1
+battle 962 9 10000 5000 4 3 2 1
+battle 1105 1 10000 5000 4 3 2 1
+battle 1800 1 10000 125 4 3 2 1
+battle 2182 9 10000 0 4 3 2 1
+battle 2363 1 10000 6000 4 3 2 1
+battle 2494 9 10000 5000 4 3 2 1
+battle 2646 1 10000 5000 4 3 2 1
+battle 2805 9 10000 0 4 3 2 1
+battle 3067 1 10000 5000 4 3 2 1
+battle 3175 11 10000 0 4 3 2 1
+battle 3345 7 10000 0 4 3 2 3
+line ea79d5b5
+line 8b204bdd
+line aaaf2e8d
+line fc5cb839
+line 1e3edaa6
+scene 658038 4 5 2 2 3 3410
+texts 21
+scene 657bb4 4 5 2 2 3 15
+texts 0
+scene 658334 5 5 6 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line 29a7a0ce
+line bf5a44d9
+line 07169b27
+line f12ebcca
+line 27113284
+line fc5a82bb
+line 67f5b7fc
+line 80fe6a23
+line d22e252d
+line b9c57832
+line 54d18104
+line ea21ce03
+line f2b8df53
+line f20eeee0
+line f5f05169
+line d19f4f53
+battle 565 0 10000 4000 5 3 2 1
+battle 745 1 10000 4000 5 3 2 1
+battle 1345 9 10000 5000 5 3 2 1
+battle 1499 1 10000 5000 5 3 2 1
+battle 1800 1 10000 125 5 3 2 1
+battle 3505 9 10000 0 5 3 2 1
+battle 3600 9 10000 5000 5 3 2 1
+battle 3776 1 10000 5000 5 3 2 1
+battle 4090 9 10000 0 5 3 2 1
+battle 4287 1 10000 6000 5 3 2 1
+battle 5131 9 10000 5000 5 3 2 1
+battle 5282 1 10000 5000 5 3 2 1
+battle 5400 1 10000 125 5 3 2 1
+battle 6100 9 10000 0 5 3 2 1
+battle 6355 1 10000 5000 5 3 2 1
+battle 7105 11 10000 0 5 3 2 1
+battle 7200 11 10000 0 5 3 2 1
+battle 7275 7 10000 0 5 3 2 3
+scene 658038 5 5 6 2 3 7395
+texts 16
+scene 657b7c 8 5 6 2 3 8
+texts 0
+line ba10e2bf
+line ba10e2bf
+line ba10e2bf
+line 333af479
+line 333af479
+line f30abc54
+line f30abc54
+line 0b0ccedb
+ending 5 1 8 22 8
+line 0b0ccedb
+ending 5 1 8 22 9
+line 0b0ccedb
+ending 5 1 8 22 10
+scene 657f64 8 5 6 2 3 121
+texts 10
+scene 658308 8 0 0 2 3 57
+texts 0
+start 5 2
+scene 65824c 8 5 0 2 3 1
+texts 0
+scene 657bb4 0 5 0 2 3 15
+texts 0
+scene 658334 1 5 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 592a2cb6
+line 3a77540b
+line 62676402
+line 4a879206
+line 6a4d8504
+line b243a83a
+line 974965e1
+line a4948742
+line cd4b68ad
+line e81774a6
+line e6ed832d
+line 0fb2f173
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 991 9 10000 5000 1 2 3 1
+battle 1143 1 10000 5000 1 2 3 1
+battle 1218 9 10000 0 1 2 3 1
+battle 1471 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 3256 11 10000 0 1 2 3 1
+battle 3426 7 10000 0 1 2 3 3
+line 4c0272be
+line e0f69bda
+line 46702fef
+line 928a0694
+scene 658038 1 5 0 3 2 3480
+texts 16
+scene 657bb4 1 5 0 3 2 15
+texts 0
+scene 658334 2 5 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line ae61f0c6
+line 54eb628f
+line 6be94406
+line 8c830cbc
+line 9c3798dc
+line d92dfa3f
+line 452af81c
+line efa155ba
+line a4c85277
+line 44b0bbe8
+line 135100eb
+line b3eaef29
+line ade4279b
+battle 537 0 10000 4000 2 2 3 1
+battle 717 1 10000 4000 2 2 3 1
+battle 1130 9 10000 5000 2 2 3 1
+battle 1267 1 10000 5000 2 2 3 1
+battle 1480 9 10000 0 2 2 3 1
+battle 1728 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 1892 11 10000 0 2 2 3 1
+battle 2062 7 10000 0 2 2 3 3
+line 42956bba
+line de793ff6
+line 834add90
+line bd6f8eff
+line b2f5df6a
+scene 658038 2 5 1 3 2 2122
+texts 18
+scene 657bb4 2 5 1 3 2 15
+texts 0
+scene 658334 3 5 4 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 37b07b68
+line e75e6e34
+line cd1fa007
+line 07566d62
+line 6a123bbc
+line 98a5be5c
+line 2c22cf38
+line a134a2c7
+line ae8aa1a9
+line 5a270014
+line 068a71cb
+line 41348d1e
+line 748952ec
+line e8949f3d
+line eba58ea0
+battle 551 0 10000 4000 3 2 3 1
+battle 731 1 10000 4000 3 2 3 1
+battle 1561 9 10000 5000 3 2 3 1
+battle 1688 1 10000 5000 3 2 3 1
+battle 1795 9 10000 0 3 2 3 1
+battle 1800 9 10000 0 3 2 3 1
+battle 1984 1 10000 6000 3 2 3 1
+battle 2072 9 10000 5000 3 2 3 1
+battle 2204 1 10000 5000 3 2 3 1
+battle 3600 1 10000 125 3 2 3 1
+battle 3978 9 10000 0 3 2 3 1
+battle 4240 1 10000 5000 3 2 3 1
+battle 4741 11 10000 0 3 2 3 1
+battle 4911 7 10000 0 3 2 3 3
+line 8bf9c14a
+line c086c70e
+line 83461c5b
+line 56d3e412
+line befe1029
+scene 658038 3 5 4 3 3 4971
+texts 20
+scene 657bb4 3 5 4 3 3 15
+texts 0
+scene 658334 4 5 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 30a001c7
+line b2d9eb21
+line 95dc7a97
+line 62d61d87
+line 65e0bcbb
+line b1fb427f
+line 427cf12f
+line e3926f3c
+line c7d74fb8
+line 16482448
+line 79950993
+line 8e050006
+line 109bbdf9
+line 13cca6b8
+line bf2cf2d1
+line c65fac39
+battle 565 0 10000 4000 4 3 3 1
+battle 745 1 10000 4000 4 3 3 1
+battle 1398 9 10000 5000 4 3 3 1
+battle 1550 1 10000 5000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 1863 9 10000 0 4 3 3 1
+battle 2048 1 10000 6000 4 3 3 1
+battle 2199 9 10000 5000 4 3 3 1
+battle 2342 1 10000 5000 4 3 3 1
+battle 2510 9 10000 0 4 3 3 1
+battle 2772 1 10000 5000 4 3 3 1
+battle 3016 11 10000 0 4 3 3 1
+battle 3186 7 10000 0 4 3 3 3
+line ea79d5b5
+line 8b204bdd
+line aaaf2e8d
+line fc5cb839
+line 1e3edaa6
+scene 658038 4 5 2 3 3 3249
+texts 21
+scene 657bb4 4 5 2 3 3 15
+texts 0
+scene 658334 5 5 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 29a7a0ce
+line bf5a44d9
+line 07169b27
+line f12ebcca
+line 27113284
+line fc5a82bb
+line 67f5b7fc
+line 80fe6a23
+line d22e252d
+line b9c57832
+line 54d18104
+line ea21ce03
+line f2b8df53
+line f20eeee0
+line f5f05169
+line d19f4f53
+battle 565 0 10000 4000 5 3 3 1
+battle 745 1 10000 4000 5 3 3 1
+battle 1210 9 10000 5000 5 3 3 1
+battle 1364 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 1870 9 10000 0 5 3 3 1
+battle 2134 1 10000 5000 5 3 3 1
+battle 2275 9 10000 0 5 3 3 1
+battle 2472 1 10000 6000 5 3 3 1
+battle 3012 9 10000 5000 5 3 3 1
+battle 3171 1 10000 5000 5 3 3 1
+battle 3600 1 10000 125 5 3 3 1
+battle 4021 9 10000 0 5 3 3 1
+battle 4296 1 10000 5000 5 3 3 1
+battle 4646 11 10000 0 5 3 3 1
+battle 4816 7 10000 0 5 3 3 3
+line 2329e861
+line d2e06b55
+line ace52df9
+line 57a529d3
+line 44c77237
+line d05663c9
+scene 658038 5 5 6 3 3 4887
+texts 22
+scene 657bb4 5 5 6 3 3 15
+texts 0
+scene 658334 6 5 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line ae062248
+line 5f2dd6e9
+line 9cde2e2c
+line bade2c85
+line e7553e18
+line fc3a677e
+line 5e37e0c4
+line 498ab342
+line d457e8ec
+line 61bc04fe
+line 10e6300d
+line 11978be1
+line d6dc4d99
+line 576f80a8
+line e453be63
+line 2f5df11e
+line 979075ff
+line 7972d7e7
+line 9edcd0a9
+line 9ed158c3
+line 55659df7
+line 7a5c0bf6
+battle 698 0 10000 4000 6 3 3 1
+battle 878 1 10000 4000 6 3 3 1
+battle 1110 10 10000 4000 6 3 3 1
+battle 1400 9 10000 4000 6 3 3 1
+battle 1540 1 10000 4000 6 3 3 1
+battle 1652 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 1942 9 0 4000 6 2 3 1
+battle 2082 1 10000 4000 6 2 3 1
+battle 2178 10 10000 4000 6 2 3 1
+battle 2468 9 9438 4000 6 2 3 1
+battle 2608 1 10000 4000 6 2 3 1
+battle 2805 10 0 4000 6 1 3 1
+battle 3095 9 0 4000 6 1 3 1
+battle 3235 1 10000 4000 6 1 3 1
+battle 3486 10 10000 4000 6 1 3 1
+battle 3600 10 9439 4000 6 1 3 1
+battle 3776 9 9439 4000 6 1 3 1
+battle 3916 1 10000 4000 6 1 3 1
+battle 3989 10 0 4000 6 0 3 1
+battle 4279 9 0 4000 6 0 3 1
+battle 4419 1 10000 4000 6 0 3 1
+battle 4671 10 10000 4000 6 0 3 1
+battle 4961 9 10000 4000 6 0 3 1
+battle 5101 1 10000 4000 6 0 3 1
+battle 5400 1 125 4000 6 0 3 1
+battle 5430 11 0 4000 6 0 3 1
+battle 5600 12 0 4000 6 0 3 1
+battle 5699 268 0 4000 6 0 3 1
+battle 5700 13 0 4000 6 2 2 1
+battle 6000 9 10000 10000 6 2 2 1
+battle 6140 1 10000 4000 6 2 2 1
+battle 6934 9 10000 5000 6 2 2 1
+battle 7118 1 10000 5000 6 2 2 1
+battle 7200 1 10000 125 6 2 2 1
+battle 7378 9 10000 0 6 2 2 1
+battle 7674 1 10000 5000 6 2 2 1
+battle 7822 9 10000 0 6 2 2 1
+battle 8000 1 10000 6000 6 2 2 1
+battle 8332 9 10000 5000 6 2 2 1
+battle 8516 1 10000 5000 6 2 2 1
+battle 9000 1 10000 125 6 2 2 1
+debug 0 0 1 0 1 10000 125
+battle 9268 9 10000 0 6 2 2 1
+battle 9557 1 10000 5000 6 2 2 1
+battle 10800 1 10000 125 6 2 2 1
+battle 10822 9 10000 0 6 2 2 1
+battle 11110 1 10000 5000 6 2 2 1
+battle 11205 11 10000 0 6 2 2 1
+battle 11375 7 10000 0 6 2 2 3
+scene 658038 6 5 8 2 2 11495
+texts 22
+scene 657b7c 9 5 8 2 2 15
+texts 0
+line 8a436f8e
+line 8a436f8e
+line 9edbabb7
+line 9edbabb7
+line 9edbabb7
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line f6c7690e
+line 90fcf836
+ending 5 2 9 14 10
+line 90fcf836
+ending 5 2 9 14 11
+line 90fcf836
+ending 5 2 9 14 12
+scene 657f64 9 5 8 2 2 135
+texts 12
+scene 658308 9 0 0 2 2 57
+texts 0
+start 5 0
+scene 65824c 9 5 0 2 2 1
+texts 0
+scene 657bb4 0 5 0 2 2 15
+texts 0
+scene 658334 1 5 0 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 592a2cb6
+line 3a77540b
+line 62676402
+line 4a879206
+line 6a4d8504
+line b243a83a
+line 974965e1
+line a4948742
+line cd4b68ad
+line e81774a6
+line e6ed832d
+line 0fb2f173
+battle 530 0 10000 4000 1 2 3 1
+battle 710 1 10000 4000 1 2 3 1
+battle 817 9 10000 5000 1 2 3 1
+battle 969 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 1940 9 10000 0 1 2 3 1
+battle 2208 1 10000 5000 1 2 3 1
+battle 3600 1 10000 125 1 2 3 1
+battle 4693 11 10000 0 1 2 3 1
+battle 4863 7 10000 1 1 2 3 3
+line 4c0272be
+line e0f69bda
+line 46702fef
+line 928a0694
+scene 658038 1 5 0 3 2 4915
+texts 16
+scene 657bb4 1 5 0 3 2 15
+texts 0
+scene 658334 2 5 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line ae61f0c6
+line 54eb628f
+line 6be94406
+line 8c830cbc
+line 9c3798dc
+line d92dfa3f
+line 452af81c
+line efa155ba
+line a4c85277
+line 44b0bbe8
+line 135100eb
+line b3eaef29
+line ade4279b
+battle 537 0 10000 4000 2 2 3 1
+battle 717 1 10000 4000 2 2 3 1
+battle 1089 9 10000 5000 2 2 3 1
+battle 1218 1 10000 5000 2 2 3 1
+battle 1314 9 10000 0 2 2 3 1
+battle 1553 1 10000 5000 2 2 3 1
+battle 1800 1 10000 13 2 2 3 1
+battle 1980 11 10000 0 2 2 3 1
+battle 2150 7 10000 0 2 2 3 3
+line 42956bba
+line de793ff6
+line 834add90
+line bd6f8eff
+line b2f5df6a
+scene 658038 2 5 1 3 2 2213
+texts 18
+scene 657bb4 2 5 1 3 2 15
+texts 0
+scene 658334 3 5 4 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 37b07b68
+line e75e6e34
+line cd1fa007
+line 07566d62
+line 6a123bbc
+line 98a5be5c
+line 2c22cf38
+line a134a2c7
+line ae8aa1a9
+line 5a270014
+line 068a71cb
+line 41348d1e
+line 748952ec
+line e8949f3d
+line eba58ea0
+battle 551 0 10000 4000 3 2 3 1
+battle 731 1 10000 4000 3 2 3 1
+battle 1396 9 9625 5000 3 2 3 1
+battle 1523 1 9625 5000 3 2 3 1
+battle 1800 1 10000 125 3 2 3 1
+battle 2745 9 10000 0 3 2 3 1
+battle 2942 1 10000 6000 3 2 3 1
+battle 3600 1 10000 125 3 2 3 1
+battle 3974 9 10000 5000 3 2 3 1
+battle 4103 1 10000 5000 3 2 3 1
+battle 4872 9 10000 0 3 2 3 1
+battle 5111 1 10000 5000 3 2 3 1
+battle 5400 1 10000 125 3 2 3 1
+battle 6642 11 10000 0 3 2 3 1
+battle 6812 7 10000 0 3 2 3 3
+line 8bf9c14a
+line c086c70e
+line 83461c5b
+line 56d3e412
+line befe1029
+scene 658038 3 5 4 3 3 6875
+texts 20
+scene 657bb4 3 5 4 3 3 15
+texts 0
+scene 658334 4 5 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 30a001c7
+line b2d9eb21
+line 95dc7a97
+line 62d61d87
+line 65e0bcbb
+line b1fb427f
+line 427cf12f
+line e3926f3c
+line c7d74fb8
+line 16482448
+line 79950993
+line 8e050006
+line 109bbdf9
+line 13cca6b8
+line bf2cf2d1
+line c65fac39
+battle 565 0 10000 4000 4 3 3 1
+battle 745 1 10000 4000 4 3 3 1
+battle 880 9 10000 5000 4 3 3 1
+battle 1032 1 10000 5000 4 3 3 1
+battle 1188 9 10000 0 4 3 3 1
+battle 1379 1 10000 6000 4 3 3 1
+battle 1634 9 10000 5000 4 3 3 1
+battle 1786 1 10000 5000 4 3 3 1
+battle 1800 1 10000 5000 4 3 3 1
+battle 1902 9 10000 0 4 3 3 1
+battle 2164 1 10000 5000 4 3 3 1
+battle 2427 11 10000 0 4 3 3 1
+battle 2597 7 10000 0 4 3 3 3
+line ea79d5b5
+line 8b204bdd
+line aaaf2e8d
+line fc5cb839
+line 1e3edaa6
+scene 658038 4 5 2 3 3 2661
+texts 21
+scene 657bb4 4 5 2 3 3 15
+texts 0
+scene 658334 5 5 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line 29a7a0ce
+line bf5a44d9
+line 07169b27
+line f12ebcca
+line 27113284
+line fc5a82bb
+line 67f5b7fc
+line 80fe6a23
+line d22e252d
+line b9c57832
+line 54d18104
+line ea21ce03
+line f2b8df53
+line f20eeee0
+line f5f05169
+line d19f4f53
+battle 565 0 10000 4000 5 3 3 1
+battle 745 1 10000 4000 5 3 3 1
+battle 1073 9 10000 5000 5 3 3 1
+battle 1218 1 10000 5000 5 3 3 1
+battle 1412 9 10000 0 5 3 3 1
+battle 1676 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 1854 9 10000 0 5 3 3 1
+battle 2042 1 10000 6000 5 3 3 1
+battle 2362 9 10000 5000 5 3 3 1
+battle 2516 1 10000 5000 5 3 3 1
+battle 3600 1 10000 125 5 3 3 1
+battle 4607 9 10000 0 5 3 3 1
+battle 4872 1 10000 5000 5 3 3 1
+battle 5400 1 10000 125 5 3 3 1
+battle 7200 1 10000 125 5 3 3 1
+battle 7721 11 10000 0 5 3 3 1
+battle 7891 7 10000 1 5 3 3 3
+line 2329e861
+line d2e06b55
+line ace52df9
+line 57a529d3
+line 44c77237
+line d05663c9
+scene 658038 5 5 6 3 3 7960
+texts 22
+scene 657bb4 5 5 6 3 3 15
+texts 0
+scene 658334 6 5 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line ae062248
+line 5f2dd6e9
+line 9cde2e2c
+line bade2c85
+line e7553e18
+line fc3a677e
+line 5e37e0c4
+line 498ab342
+line d457e8ec
+line 61bc04fe
+line 10e6300d
+line 11978be1
+line d6dc4d99
+line 576f80a8
+line e453be63
+line 2f5df11e
+line 979075ff
+line 7972d7e7
+line 9edcd0a9
+line 9ed158c3
+line 55659df7
+line 7a5c0bf6
+battle 698 0 10000 4000 6 3 3 1
+battle 878 1 10000 4000 6 3 3 1
+battle 1085 9 10000 5000 6 3 3 1
+battle 1269 1 10000 5000 6 3 3 1
+battle 1423 9 10000 0 6 3 3 1
+battle 1719 1 10000 5000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 3600 1 10000 125 6 3 3 1
+battle 4448 9 10000 0 6 3 3 1
+battle 4632 1 10000 6000 6 3 3 1
+battle 4930 9 10000 5000 6 3 3 1
+battle 5111 1 10000 5000 6 3 3 1
+battle 5400 1 10000 125 6 3 3 1
+battle 5910 9 10000 0 6 3 3 1
+battle 6204 1 10000 5000 6 3 3 1
+battle 7127 9 10000 0 6 3 3 1
+battle 7200 9 10000 5000 6 3 3 1
+battle 7418 1 10000 5000 6 3 3 1
+battle 7769 11 10000 0 6 3 3 1
+battle 7939 7 10000 0 6 3 3 3
+line 661ce84b
+line 0289c1de
+line ee03f5f6
+line c6eef50d
+line 38449c40
+line d0f5d5a5
+line d47363ed
+scene 658038 6 5 8 3 3 8016
+texts 29
+scene 657bb4 6 5 8 3 3 15
+texts 0
+scene 658334 7 5 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 65ed6176
+line f6b8ff5e
+line f735ed39
+line 1a2d453e
+line 6ca67e13
+line 3d20050b
+line 3e19b3cc
+line c58e2e71
+line 5b18d62b
+line b3033461
+line d73479e8
+line d9f2231f
+line 1f9d45c1
+line 4075f66c
+line 3476138f
+line 8e79ae92
+line 67799435
+line 2eebee97
+line 8f908f74
+line cca70a36
+line 1e8ba47e
+line b31a761e
+line ade8717e
+line cfa30623
+line 586ca553
+line 1e03557d
+line eabbc997
+line 7a1179ec
+line c80953b6
+line 5211086e
+battle 1040 0 10000 4000 7 3 3 1
+battle 1220 1 10000 4000 7 3 3 1
+battle 1326 9 10000 5000 7 3 3 1
+battle 1479 1 10000 5000 7 3 3 1
+battle 1800 1 10000 125 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 4380 9 10000 0 7 3 3 1
+battle 4649 1 10000 2500 7 3 3 1
+battle 5400 1 10000 125 7 3 3 1
+battle 5961 9 7000 0 7 3 3 1
+battle 6139 1 7000 6000 7 3 3 1
+battle 6867 9 10000 5000 7 3 3 1
+battle 7017 1 10000 5000 7 3 3 1
+battle 7200 1 10000 125 7 3 3 1
+battle 8342 9 10000 0 7 3 3 1
+battle 8602 1 10000 5000 7 3 3 1
+battle 8676 9 10000 0 7 3 3 1
+battle 8930 1 10000 5000 7 3 3 1
+battle 9000 1 10000 5000 7 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 9090 9 10000 0 7 3 3 1
+battle 9469 1 10000 10000 7 3 3 1
+battle 10800 1 10000 125 7 3 3 1
+battle 12600 1 10000 66 7 3 3 1
+battle 14400 1 10000 66 7 3 3 1
+battle 15806 11 10000 0 7 3 3 1
+battle 15976 7 10000 0 7 3 3 3
+battle 16200 7 10000 0 7 3 3 3
+scene 658038 7 5 9 3 3 16231
+texts 30
+scene 657b7c 10 5 9 3 3 8
+texts 0
+line 666ef05c
+line 666ef05c
+line 666ef05c
+line c30f8b98
+line c30f8b98
+line c30f8b98
+line c30f8b98
+line 811c9dc5
+line a670b2fb
+line a670b2fb
+line bd81135b
+line bd81135b
+line 45afc994
+line 45afc994
+line a99614c5
+line 811c9dc5
+line 44d5f8e4
+line 44d5f8e4
+line 44d5f8e4
+line addd167f
+line addd167f
+line addd167f
+line de6da88f
+line de6da88f
+line de6da88f
+line de6da88f
+line 061c309b
+line 061c309b
+line 061c309b
+line 061c309b
+line 4d916e06
+line 4d916e06
+line 4d916e06
+line 91afd520
+ending 5 0 10 6 34
+line 91afd520
+ending 5 0 10 6 35
+line 91afd520
+ending 5 0 10 6 36
+line 91afd520
+ending 5 0 10 6 37
+scene 6582bc 10 5 9 3 3 585
+texts 37
+scene 657f64 10 5 9 3 3 1
+texts 0
+scene 657fac 10 5 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 6 1
+scene 65824c 10 6 0 3 3 1
+texts 0
+scene 657bb4 0 6 0 3 3 15
+texts 0
+scene 658334 1 6 2 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 6c1b6262
+line 16408206
+line 883822f6
+line 9489bfdd
+line 401c5e09
+line cfdffadd
+line 2b0b46c4
+line 30a83d2c
+line 35c7352e
+line 01f2628b
+line c08dbc94
+line 54d8c2ec
+line 89fe2cd5
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 1107 10 10000 4000 1 2 3 1
+battle 1397 9 9087 4000 1 2 3 1
+battle 1537 1 10000 4000 1 2 3 1
+battle 1612 10 0 4000 1 1 3 1
+battle 1800 10 0 4000 1 1 3 1
+battle 1902 9 0 4000 1 1 3 1
+battle 2042 1 10000 4000 1 1 3 1
+battle 2198 10 10000 4000 1 1 3 1
+battle 2488 9 10000 4000 1 1 3 1
+battle 2628 1 10000 4000 1 1 3 1
+battle 2833 10 0 4000 1 0 3 1
+battle 3123 9 0 4000 1 0 3 1
+battle 3263 1 10000 4000 1 0 3 1
+battle 3468 10 10000 4000 1 0 3 1
+battle 3600 10 10000 4000 1 0 3 1
+battle 3758 9 10000 4000 1 0 3 1
+battle 3898 1 10000 4000 1 0 3 1
+battle 3972 11 0 4000 1 0 3 1
+battle 4142 12 0 4000 1 0 3 1
+battle 4241 268 0 4000 1 0 3 1
+battle 4244 13 0 4000 1 2 2 1
+battle 4545 9 10000 10000 1 2 2 1
+battle 4685 1 10000 4000 1 2 2 1
+battle 5049 9 10000 5000 1 2 2 1
+battle 5189 1 10000 5000 1 2 2 1
+battle 5349 9 9900 0 1 2 2 1
+battle 5400 9 9900 5000 1 2 2 1
+battle 5600 1 9900 5000 1 2 2 1
+battle 5729 11 10000 0 1 2 2 1
+battle 5899 7 10000 1 1 2 2 3
+line 9f60cdb3
+line 477c350f
+line 9f8ee313
+line 936fa840
+line 5785e077
+scene 658038 1 6 2 2 2 5958
+texts 18
+scene 657bb4 1 6 2 2 2 15
+texts 0
+scene 658334 2 6 1 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line 140310bd
+line 19f80580
+line 3b2c5b19
+line 3beae179
+line 5227e9b8
+line bc34cd22
+line c48f956a
+line 895eebbe
+battle 502 0 10000 4000 2 2 2 1
+battle 682 1 10000 4000 2 2 2 1
+battle 1382 9 10000 5000 2 2 2 1
+battle 1512 1 10000 5000 2 2 2 1
+battle 1737 9 10000 0 2 2 2 1
+battle 1800 9 10000 5000 2 2 2 1
+battle 1976 1 10000 5000 2 2 2 1
+battle 2078 11 10000 0 2 2 2 1
+battle 2248 7 10000 0 2 2 2 3
+line 7bd45137
+line 0e3e3141
+line 31123d20
+line 89532eba
+scene 658038 2 6 1 2 2 2304
+texts 12
+scene 657bb4 2 6 1 2 2 15
+texts 0
+scene 658334 3 6 0 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line 49d18851
+line 644bc229
+line d735c014
+line 03d5538a
+line 1ae5a5d1
+line 17f5a344
+line 123a61a9
+line b87f5614
+line 64cb097b
+battle 454 0 10000 4000 3 2 2 1
+battle 634 1 10000 4000 3 2 2 1
+battle 1069 9 10000 5000 3 2 2 1
+battle 1209 1 10000 5000 3 2 2 1
+battle 1324 9 10000 0 3 2 2 1
+battle 1498 1 10000 6000 3 2 2 1
+battle 1800 1 10000 50 3 2 2 1
+battle 2110 9 10000 5000 3 2 2 1
+battle 2281 1 10000 5000 3 2 2 1
+battle 2994 9 10000 0 3 2 2 1
+battle 3261 1 10000 5000 3 2 2 1
+battle 3600 1 10000 50 3 2 2 1
+battle 4691 11 10000 0 3 2 2 1
+battle 4861 7 10000 0 3 2 2 3
+line c80cc830
+line 85f173ab
+line 300e3a39
+line 8833a8aa
+line c3107166
+scene 658038 3 6 0 2 3 4922
+texts 14
+scene 657bb4 3 6 0 2 3 15
+texts 0
+scene 658334 4 6 5 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 2b2c8c84
+line 58a2b062
+line c7455244
+line bc048514
+line 1e28c1c3
+line b2115ce2
+line 75ab2f4f
+line 703d772e
+line d96fa9a3
+line d91267f0
+line b2562197
+battle 524 0 10000 4000 4 3 2 1
+battle 704 1 10000 4000 4 3 2 1
+battle 934 9 10000 5000 4 3 2 1
+battle 1061 1 10000 5000 4 3 2 1
+battle 1538 9 10000 0 4 3 2 1
+battle 1725 1 10000 6000 4 3 2 1
+battle 1800 1 10000 125 4 3 2 1
+battle 1958 9 10000 5000 4 3 2 1
+battle 2087 1 10000 5000 4 3 2 1
+battle 2352 9 10000 0 4 3 2 1
+battle 2590 1 10000 5000 4 3 2 1
+battle 2874 11 10000 0 4 3 2 1
+battle 3044 7 10000 1 4 3 2 3
+line 45f385f7
+line 3496c378
+line e7427092
+line 016c1a87
+line 658952c3
+scene 658038 4 6 5 2 3 3109
+texts 16
+scene 657bb4 4 6 5 2 3 15
+texts 0
+scene 658334 5 6 7 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line fed4934c
+line 43b98df5
+line e07c88dd
+line 0cb564b5
+line 4e54f810
+line d03c1d03
+line 090628a0
+line 07ce023d
+line ec7b8a02
+line 376cb475
+line 3cb3a9ad
+line fe51d00c
+line b1fd9bf0
+line 324ef643
+line 98992e33
+line a3805a31
+line 14e7b2f7
+battle 572 0 10000 4000 5 3 2 1
+battle 752 1 10000 4000 5 3 2 1
+battle 949 9 10000 5000 5 3 2 1
+battle 1081 1 10000 5000 5 3 2 1
+battle 1401 9 10000 0 5 3 2 1
+battle 1665 1 10000 5000 5 3 2 1
+battle 1800 1 10000 88 5 3 2 1
+battle 2613 9 10000 0 5 3 2 1
+battle 2808 1 10000 6000 5 3 2 1
+battle 3600 1 10000 125 5 3 2 1
+battle 4148 9 10000 5000 5 3 2 1
+battle 4305 1 10000 5000 5 3 2 1
+battle 4457 9 10000 0 5 3 2 1
+battle 4702 1 10000 2500 5 3 2 1
+battle 5400 1 10000 125 5 3 2 1
+battle 5970 11 10000 0 5 3 2 1
+battle 6140 7 10000 1 5 3 2 3
+scene 658038 5 6 7 2 3 6260
+texts 17
+scene 657b7c 8 6 7 2 3 8
+texts 0
+line 5e5dd8e8
+line 5e5dd8e8
+line 5e5dd8e8
+line 98986abd
+line 98986abd
+line 98986abd
+line e2843797
+line e2843797
+line 47ee52a4
+ending 6 1 8 25 9
+line 47ee52a4
+ending 6 1 8 25 10
+line 47ee52a4
+ending 6 1 8 25 11
+scene 657f64 8 6 7 2 3 128
+texts 11
+scene 658308 8 0 0 2 3 57
+texts 0
+start 6 2
+scene 65824c 8 6 0 2 3 1
+texts 0
+scene 657bb4 0 6 0 2 3 15
+texts 0
+scene 658334 1 6 2 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 6c1b6262
+line 16408206
+line 883822f6
+line 9489bfdd
+line 401c5e09
+line cfdffadd
+line 2b0b46c4
+line 30a83d2c
+line 35c7352e
+line 01f2628b
+line c08dbc94
+line 54d8c2ec
+line 89fe2cd5
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 1351 9 10000 5000 1 2 3 1
+battle 1488 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 3221 9 10000 0 1 2 3 1
+battle 3477 1 10000 5000 1 2 3 1
+battle 3600 1 10000 125 1 2 3 1
+battle 3614 11 10000 0 1 2 3 1
+battle 3784 7 10000 0 1 2 3 3
+line 9f60cdb3
+line 477c350f
+line 9f8ee313
+line 936fa840
+line 5785e077
+scene 658038 1 6 2 3 2 3844
+texts 18
+scene 657bb4 1 6 2 3 2 15
+texts 0
+scene 658334 2 6 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 140310bd
+line 19f80580
+line 3b2c5b19
+line 3beae179
+line 5227e9b8
+line bc34cd22
+line c48f956a
+line 895eebbe
+battle 502 0 10000 4000 2 2 3 1
+battle 682 1 10000 4000 2 2 3 1
+battle 889 9 10000 5000 2 2 3 1
+battle 1016 1 10000 5000 2 2 3 1
+battle 1217 9 10000 0 2 2 3 1
+battle 1468 1 10000 5000 2 2 3 1
+battle 1674 11 10000 0 2 2 3 1
+battle 1800 11 10000 1 2 2 3 1
+battle 1844 7 10000 1 2 2 3 3
+line 7bd45137
+line 0e3e3141
+line 31123d20
+line 89532eba
+scene 658038 2 6 1 3 2 1898
+texts 12
+scene 657bb4 2 6 1 3 2 15
+texts 0
+scene 658334 3 6 0 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 49d18851
+line 644bc229
+line d735c014
+line 03d5538a
+line 1ae5a5d1
+line 17f5a344
+line 123a61a9
+line b87f5614
+line 64cb097b
+battle 454 0 10000 4000 3 2 3 1
+battle 634 1 10000 4000 3 2 3 1
+battle 1029 9 10000 5000 3 2 3 1
+battle 1169 1 10000 5000 3 2 3 1
+battle 1269 9 10000 0 3 2 3 1
+battle 1443 1 10000 6000 3 2 3 1
+battle 1619 9 10000 5000 3 2 3 1
+battle 1765 1 10000 5000 3 2 3 1
+battle 1800 1 10000 5000 3 2 3 1
+battle 2027 9 10000 0 3 2 3 1
+battle 2289 1 10000 5000 3 2 3 1
+battle 2590 11 10000 0 3 2 3 1
+battle 2760 7 10000 1 3 2 3 3
+line c80cc830
+line 85f173ab
+line 300e3a39
+line 8833a8aa
+line c3107166
+scene 658038 3 6 0 3 3 2822
+texts 14
+scene 657bb4 3 6 0 3 3 15
+texts 0
+scene 658334 4 6 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 2b2c8c84
+line 58a2b062
+line c7455244
+line bc048514
+line 1e28c1c3
+line b2115ce2
+line 75ab2f4f
+line 703d772e
+line d96fa9a3
+line d91267f0
+line b2562197
+battle 524 0 10000 4000 4 3 3 1
+battle 704 1 10000 4000 4 3 3 1
+battle 974 9 9437 5000 4 3 3 1
+battle 1101 1 9437 5000 4 3 3 1
+battle 1204 9 10000 0 4 3 3 1
+battle 1395 1 10000 6000 4 3 3 1
+battle 1614 9 10000 5000 4 3 3 1
+battle 1742 1 10000 5000 4 3 3 1
+battle 1800 1 10000 5000 4 3 3 1
+battle 1827 9 10000 0 4 3 3 1
+battle 2066 1 10000 5000 4 3 3 1
+battle 2227 11 10000 0 4 3 3 1
+battle 2397 7 10000 0 4 3 3 3
+line 45f385f7
+line 3496c378
+line e7427092
+line 016c1a87
+line 658952c3
+scene 658038 4 6 5 3 3 2458
+texts 16
+scene 657bb4 4 6 5 3 3 15
+texts 0
+scene 658334 5 6 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line fed4934c
+line 43b98df5
+line e07c88dd
+line 0cb564b5
+line 4e54f810
+line d03c1d03
+line 090628a0
+line 07ce023d
+line ec7b8a02
+line 376cb475
+line 3cb3a9ad
+line fe51d00c
+line b1fd9bf0
+line 324ef643
+line 98992e33
+line a3805a31
+line 14e7b2f7
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 865 9 10000 5000 5 3 3 1
+battle 994 1 10000 5000 5 3 3 1
+battle 1134 9 10000 0 5 3 3 1
+battle 1384 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 2846 9 10000 0 5 3 3 1
+battle 3029 1 10000 6000 5 3 3 1
+battle 3600 1 10000 125 5 3 3 1
+battle 4008 9 10000 5000 5 3 3 1
+battle 4152 1 10000 5000 5 3 3 1
+battle 5400 1 10000 125 5 3 3 1
+battle 5570 9 10000 0 5 3 3 1
+battle 5815 1 10000 2500 5 3 3 1
+battle 6255 11 10000 0 5 3 3 1
+battle 6425 7 10000 0 5 3 3 3
+line bd5ff923
+line 0418af73
+line 44ce7d24
+line 7e2c12be
+line 03840e00
+line b5a1d1fc
+scene 658038 5 6 7 3 3 6497
+texts 23
+scene 657bb4 5 6 7 3 3 15
+texts 0
+scene 658334 6 6 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line b7e1ede5
+line bb0d3bf4
+line 7220ced9
+line 823fbddc
+line 44a3edef
+line c07bdd32
+line 6e7b084f
+line b0c402c1
+line cf553a4c
+line a061680a
+line 964e25c3
+line 35e4bbae
+line 54fb16c1
+line ff779ab1
+line 88f9984e
+line d5a3b3ef
+line 4ddcc114
+battle 726 0 10000 4000 6 3 3 1
+battle 906 1 10000 4000 6 3 3 1
+battle 1174 10 10000 4000 6 3 3 1
+battle 1464 9 10000 4000 6 3 3 1
+battle 1604 1 10000 4000 6 3 3 1
+battle 1679 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 1969 9 0 4000 6 2 3 1
+battle 2109 1 10000 4000 6 2 3 1
+battle 2356 10 10000 4000 6 2 3 1
+battle 2646 9 10000 4000 6 2 3 1
+battle 2786 1 10000 4000 6 2 3 1
+battle 3193 10 0 4000 6 1 3 1
+battle 3483 9 0 4000 6 1 3 1
+battle 3600 9 10000 4000 6 1 3 1
+battle 3623 1 10000 4000 6 1 3 1
+battle 3832 10 10000 4000 6 1 3 1
+battle 4122 9 10000 4000 6 1 3 1
+battle 4262 1 10000 4000 6 1 3 1
+battle 4358 10 0 4000 6 0 3 1
+battle 4648 9 0 4000 6 0 3 1
+battle 4788 1 10000 4000 6 0 3 1
+battle 5081 10 10000 4000 6 0 3 1
+battle 5371 9 10000 4000 6 0 3 1
+battle 5400 9 10000 4000 6 0 3 1
+battle 5511 1 10000 4000 6 0 3 1
+battle 5840 11 0 4000 6 0 3 1
+battle 6010 12 0 4000 6 0 3 1
+battle 6109 268 0 4000 6 0 3 1
+battle 6113 13 0 4000 6 2 2 1
+battle 6415 9 10000 10000 6 2 2 1
+battle 6555 1 10000 4000 6 2 2 1
+battle 6699 9 10000 5000 6 2 2 1
+battle 6871 1 10000 5000 6 2 2 1
+battle 7200 1 10000 125 6 2 2 1
+battle 7946 9 10000 0 6 2 2 1
+battle 8227 1 10000 5000 6 2 2 1
+battle 8317 9 10000 0 6 2 2 1
+battle 8498 1 10000 6000 6 2 2 1
+battle 8579 9 10000 5000 6 2 2 1
+battle 8751 1 10000 5000 6 2 2 1
+battle 9000 1 10000 57 6 2 2 1
+debug 0 0 1 0 1 10000 57
+battle 9144 9 10000 0 6 2 2 1
+battle 9433 1 10000 5000 6 2 2 1
+battle 9842 9 10000 0 6 2 2 1
+battle 10137 1 10000 5000 6 2 2 1
+battle 10299 11 10000 0 6 2 2 1
+battle 10469 7 10000 0 6 2 2 3
+scene 658038 6 6 8 2 2 10589
+texts 17
+scene 657b7c 9 6 8 2 2 8
+texts 0
+line c29ce0f5
+line c29ce0f5
+line 4f622af2
+line 4f622af2
+line 4f622af2
+line 589316c9
+line 589316c9
+line 589316c9
+line 589316c9
+line 172b53e7
+ending 6 2 9 17 10
+line 172b53e7
+ending 6 2 9 17 11
+line 172b53e7
+ending 6 2 9 17 12
+line 172b53e7
+ending 6 2 9 17 13
+scene 657f64 9 6 8 2 2 142
+texts 13
+scene 658308 9 0 0 2 2 57
+texts 0
+start 6 0
+scene 65824c 9 6 0 2 2 1
+texts 0
+scene 657bb4 0 6 0 2 2 15
+texts 0
+scene 658334 1 6 2 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line 6c1b6262
+line 16408206
+line 883822f6
+line 9489bfdd
+line 401c5e09
+line cfdffadd
+line 2b0b46c4
+line 30a83d2c
+line 35c7352e
+line 01f2628b
+line c08dbc94
+line 54d8c2ec
+line 89fe2cd5
+battle 545 0 10000 4000 1 2 3 1
+battle 725 1 10000 4000 1 2 3 1
+battle 935 9 10000 5000 1 2 3 1
+battle 1081 1 10000 5000 1 2 3 1
+battle 1800 1 10000 21 1 2 3 1
+battle 2033 9 9980 0 1 2 3 1
+battle 2286 1 9980 5000 1 2 3 1
+battle 3122 11 10000 0 1 2 3 1
+battle 3292 7 10000 0 1 2 3 3
+line 9f60cdb3
+line 477c350f
+line 9f8ee313
+line 936fa840
+line 5785e077
+scene 658038 1 6 2 3 2 3354
+texts 18
+scene 657bb4 1 6 2 3 2 15
+texts 0
+scene 658334 2 6 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 140310bd
+line 19f80580
+line 3b2c5b19
+line 3beae179
+line 5227e9b8
+line bc34cd22
+line c48f956a
+line 895eebbe
+battle 502 0 10000 4000 2 2 3 1
+battle 682 1 10000 4000 2 2 3 1
+battle 772 9 10000 5000 2 2 3 1
+battle 902 1 10000 5000 2 2 3 1
+battle 1004 9 10000 0 2 2 3 1
+battle 1238 1 10000 5000 2 2 3 1
+battle 1657 11 10000 0 2 2 3 1
+battle 1800 11 10000 0 2 2 3 1
+battle 1827 7 10000 0 2 2 3 3
+line 7bd45137
+line 0e3e3141
+line 31123d20
+line 89532eba
+scene 658038 2 6 1 3 2 1884
+texts 12
+scene 657bb4 2 6 1 3 2 15
+texts 0
+scene 658334 3 6 0 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 49d18851
+line 644bc229
+line d735c014
+line 03d5538a
+line 1ae5a5d1
+line 17f5a344
+line 123a61a9
+line b87f5614
+line 64cb097b
+battle 454 0 10000 4000 3 2 3 1
+battle 634 1 10000 4000 3 2 3 1
+battle 1800 1 10000 125 3 2 3 1
+battle 1882 9 10000 5000 3 2 3 1
+battle 2025 1 10000 5000 3 2 3 1
+battle 2448 9 10000 0 3 2 3 1
+battle 2628 1 10000 6000 3 2 3 1
+battle 2725 9 9062 5000 3 2 3 1
+battle 2906 1 9062 5000 3 2 3 1
+battle 3600 1 10000 125 3 2 3 1
+battle 3983 9 10000 0 3 2 3 1
+battle 4241 1 10000 5000 3 2 3 1
+battle 4569 11 10000 0 3 2 3 1
+battle 4739 7 10000 0 3 2 3 3
+line c80cc830
+line 85f173ab
+line 300e3a39
+line 8833a8aa
+line c3107166
+scene 658038 3 6 0 3 3 4803
+texts 14
+scene 657bb4 3 6 0 3 3 15
+texts 0
+scene 658334 4 6 5 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 2b2c8c84
+line 58a2b062
+line c7455244
+line bc048514
+line 1e28c1c3
+line b2115ce2
+line 75ab2f4f
+line 703d772e
+line d96fa9a3
+line d91267f0
+line b2562197
+battle 524 0 10000 4000 4 3 3 1
+battle 704 1 10000 4000 4 3 3 1
+battle 1214 9 10000 5000 4 3 3 1
+battle 1343 1 10000 5000 4 3 3 1
+battle 1489 9 10000 0 4 3 3 1
+battle 1670 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 1819 9 10000 5000 4 3 3 1
+battle 1946 1 10000 5000 4 3 3 1
+battle 2077 9 10000 0 4 3 3 1
+battle 2316 1 10000 5000 4 3 3 1
+battle 2517 11 10000 0 4 3 3 1
+battle 2687 7 10000 0 4 3 3 3
+line 45f385f7
+line 3496c378
+line e7427092
+line 016c1a87
+line 658952c3
+scene 658038 4 6 5 3 3 2752
+texts 16
+scene 657bb4 4 6 5 3 3 15
+texts 0
+scene 658334 5 6 7 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line fed4934c
+line 43b98df5
+line e07c88dd
+line 0cb564b5
+line 4e54f810
+line d03c1d03
+line 090628a0
+line 07ce023d
+line ec7b8a02
+line 376cb475
+line 3cb3a9ad
+line fe51d00c
+line b1fd9bf0
+line 324ef643
+line 98992e33
+line a3805a31
+line 14e7b2f7
+battle 572 0 10000 4000 5 3 3 1
+battle 752 1 10000 4000 5 3 3 1
+battle 1225 9 10000 5000 5 3 3 1
+battle 1360 1 10000 5000 5 3 3 1
+battle 1800 1 10000 57 5 3 3 1
+battle 1852 9 10000 0 5 3 3 1
+battle 2098 1 10000 5000 5 3 3 1
+battle 2272 9 10000 0 5 3 3 1
+battle 2455 1 10000 6000 5 3 3 1
+battle 2722 9 9750 5000 5 3 3 1
+battle 2857 1 9750 5000 5 3 3 1
+battle 3374 9 10000 0 5 3 3 1
+battle 3600 9 10000 2500 5 3 3 1
+battle 3613 1 10000 2500 5 3 3 1
+battle 5302 11 10000 0 5 3 3 1
+battle 5400 11 10000 0 5 3 3 1
+battle 5472 7 10000 0 5 3 3 3
+line bd5ff923
+line 0418af73
+line 44ce7d24
+line 7e2c12be
+line 03840e00
+line b5a1d1fc
+scene 658038 5 6 7 3 3 5538
+texts 23
+scene 657bb4 5 6 7 3 3 15
+texts 0
+scene 658334 6 6 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line b7e1ede5
+line bb0d3bf4
+line 7220ced9
+line 823fbddc
+line 44a3edef
+line c07bdd32
+line 6e7b084f
+line b0c402c1
+line cf553a4c
+line a061680a
+line 964e25c3
+line 35e4bbae
+line 54fb16c1
+line ff779ab1
+line 88f9984e
+line d5a3b3ef
+line 4ddcc114
+battle 726 0 10000 4000 6 3 3 1
+battle 906 1 10000 4000 6 3 3 1
+battle 1237 9 10000 5000 6 3 3 1
+battle 1422 1 10000 5000 6 3 3 1
+battle 1557 9 10000 0 6 3 3 1
+battle 1800 9 10000 5000 6 3 3 1
+battle 1853 1 10000 5000 6 3 3 1
+battle 2989 9 10000 0 6 3 3 1
+battle 3181 1 10000 6000 6 3 3 1
+battle 3600 1 10000 125 6 3 3 1
+battle 4231 9 10000 5000 6 3 3 1
+battle 4415 1 10000 5000 6 3 3 1
+battle 5400 1 10000 125 6 3 3 1
+battle 5778 9 10000 0 6 3 3 1
+battle 6085 1 10000 5000 6 3 3 1
+battle 6930 9 10000 0 6 3 3 1
+battle 7200 9 10000 5000 6 3 3 1
+battle 7214 1 10000 5000 6 3 3 1
+battle 7342 11 10000 0 6 3 3 1
+battle 7512 7 10000 0 6 3 3 3
+line 040247e3
+line c5caf804
+line 0a5a8f90
+line 7495ffb9
+line 6fefd06f
+scene 658038 6 6 8 3 3 7575
+texts 22
+scene 657bb4 6 6 8 3 3 15
+texts 0
+scene 658334 7 6 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 8f4b2cf2
+line 0563cc5a
+line 28953604
+line c7defad7
+line 8f1fcdd7
+line 97319a3a
+line c1240d64
+line 754ffa7a
+line 4bbe53f5
+line 621cd503
+line 3c4e55dd
+line 9437aa35
+line c4aa3c6a
+line 39f5e4e0
+line 8c761e54
+line 8b8c61ac
+line edc51f72
+line c99030e6
+line d121f6bc
+battle 963 0 10000 4000 7 3 3 1
+battle 1143 1 10000 4000 7 3 3 1
+battle 1242 9 10000 5000 7 3 3 1
+battle 1389 1 10000 5000 7 3 3 1
+battle 1800 1 10000 125 7 3 3 1
+battle 1976 9 10000 0 7 3 3 1
+battle 2255 1 10000 2500 7 3 3 1
+battle 3184 9 10000 0 7 3 3 1
+battle 3362 1 10000 6000 7 3 3 1
+battle 3592 9 10000 5000 7 3 3 1
+battle 3600 9 10000 5000 7 3 3 1
+battle 3739 1 10000 5000 7 3 3 1
+battle 3872 9 10000 0 7 3 3 1
+battle 4129 1 10000 5000 7 3 3 1
+battle 4222 9 10000 0 7 3 3 1
+battle 4479 1 10000 5000 7 3 3 1
+battle 5171 9 10000 0 7 3 3 1
+battle 5400 9 10000 10000 7 3 3 1
+battle 5538 1 10000 10000 7 3 3 1
+battle 6112 11 10000 0 7 3 3 1
+battle 6282 7 10000 0 7 3 3 3
+scene 658038 7 6 9 3 3 6537
+texts 19
+scene 657b7c 10 6 9 3 3 8
+texts 0
+line 631144aa
+line 631144aa
+line 631144aa
+line 631144aa
+line 65ff4d9d
+line 65ff4d9d
+line 65ff4d9d
+line 65ff4d9d
+line 811c9dc5
+line d5956afe
+line d5956afe
+line ad410316
+line ad410316
+line 906b8029
+line 906b8029
+line 906b8029
+line f7f6567a
+line f7f6567a
+line f7f6567a
+line 1589958d
+line 811c9dc5
+line 27a737a1
+line 27a737a1
+line 27a737a1
+line 76bc4f1f
+line 76bc4f1f
+line 76bc4f1f
+line 4d4af665
+line 4d4af665
+line 5a9ed2ab
+line 5a9ed2ab
+line 5a9ed2ab
+line 5a9ed2ab
+line 8f1c6e5b
+line 8f1c6e5b
+line 8f1c6e5b
+line 3ec64581
+line 3ec64581
+line 3ec64581
+line 3ec64581
+line 59a8014b
+line 59a8014b
+line 661dcfef
+line 661dcfef
+line 661dcfef
+line 11029edf
+line 11029edf
+line d02a26d9
+line d02a26d9
+line 655675b2
+line 655675b2
+line 655675b2
+line 5a4e092b
+ending 6 0 10 9 53
+line 5a4e092b
+ending 6 0 10 9 54
+line 5a4e092b
+ending 6 0 10 9 55
+waiting 657b7c 600
+scene 6582bc 10 6 9 3 3 711
+texts 55
+scene 657f64 10 6 9 3 3 1
+texts 0
+scene 657fac 10 6 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 7 1
+scene 65824c 10 7 0 3 3 1
+texts 0
+scene 657bb4 0 7 0 3 3 15
+texts 0
+scene 658334 1 7 5 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line bb95a743
+line 10eeb264
+line 39458edf
+line adfbaa21
+line b752519c
+line f234b52c
+line 36e87c9c
+line 4140807b
+battle 447 0 10000 4000 1 2 3 1
+battle 627 1 10000 4000 1 2 3 1
+battle 793 10 10000 4000 1 2 3 1
+battle 1083 9 10000 4000 1 2 3 1
+battle 1223 1 10000 4000 1 2 3 1
+battle 1336 10 0 4000 1 1 3 1
+battle 1626 9 0 4000 1 1 3 1
+battle 1766 1 10000 4000 1 1 3 1
+battle 1800 1 9550 4000 1 1 3 1
+battle 2116 10 10000 4000 1 1 3 1
+battle 2406 9 10000 4000 1 1 3 1
+battle 2546 1 10000 4000 1 1 3 1
+battle 2666 10 0 4000 1 0 3 1
+battle 2956 9 0 4000 1 0 3 1
+battle 3096 1 10000 4000 1 0 3 1
+battle 3278 10 10000 4000 1 0 3 1
+battle 3568 9 10000 4000 1 0 3 1
+battle 3600 9 10000 4000 1 0 3 1
+battle 3708 1 10000 4000 1 0 3 1
+battle 3783 11 0 4000 1 0 3 1
+battle 3953 12 0 4000 1 0 3 1
+battle 4052 268 0 4000 1 0 3 1
+battle 4055 13 0 4000 1 2 2 1
+battle 4356 9 10000 10000 1 2 2 1
+battle 4496 1 10000 4000 1 2 2 1
+battle 4640 9 10000 5000 1 2 2 1
+battle 4774 1 10000 5000 1 2 2 1
+battle 4992 9 10000 0 1 2 2 1
+battle 5247 1 10000 5000 1 2 2 1
+battle 5322 11 10000 0 1 2 2 1
+battle 5400 11 10000 0 1 2 2 1
+battle 5492 7 10000 0 1 2 2 3
+line c4ed8f20
+line fc3f562c
+line 85ccab13
+line 12cb78c5
+line f7fc7921
+scene 658038 1 7 5 2 2 5552
+texts 13
+scene 657bb4 1 7 5 2 2 15
+texts 0
+scene 658334 2 7 1 2 2 1
+texts 0
+battle 1 7 10000 4000 2 2 2 3
+line 8754e82b
+line 3ffa27f6
+line e15d9d20
+line 7c92b484
+line 5ad47834
+line cdc5e963
+line 3f10ec7f
+line f4e9aeee
+line f02fbeb9
+battle 454 0 10000 4000 2 2 2 1
+battle 634 1 10000 4000 2 2 2 1
+battle 713 9 10000 5000 2 2 2 1
+battle 840 1 10000 5000 2 2 2 1
+battle 1132 9 10000 0 2 2 2 1
+battle 1377 1 10000 5000 2 2 2 1
+battle 1631 11 10000 0 2 2 2 1
+battle 1800 11 10000 0 2 2 2 1
+battle 1801 7 10000 0 2 2 2 3
+line 7d5131b8
+line 8c759cae
+line 59d3e6f5
+line 95dc7a97
+line b3d88b2d
+scene 658038 2 7 1 2 2 1863
+texts 14
+scene 657bb4 2 7 1 2 2 15
+texts 0
+scene 658334 3 7 0 2 2 1
+texts 0
+battle 1 7 10000 4000 3 2 2 3
+line 9574ffaf
+line 91a16776
+line 8de9c8b3
+line d084d60a
+line d6d402ce
+line 208a9eab
+line c08c119d
+line 1049802b
+line 1b6daaa9
+line 44e6a082
+line 8ac3090f
+battle 530 0 10000 4000 3 2 2 1
+battle 710 1 10000 4000 3 2 2 1
+battle 798 9 10000 5000 3 2 2 1
+battle 950 1 10000 5000 3 2 2 1
+battle 1331 9 10000 0 3 2 2 1
+battle 1514 1 10000 6000 3 2 2 1
+battle 1727 9 10000 5000 3 2 2 1
+battle 1800 9 10000 5000 3 2 2 1
+battle 1884 1 10000 5000 3 2 2 1
+battle 1956 9 10000 0 3 2 2 1
+battle 2215 1 10000 5000 3 2 2 1
+battle 2398 11 10000 0 3 2 2 1
+battle 2568 7 10000 0 3 2 2 3
+line bdef913d
+line 702f1c83
+line 913b4295
+line dcb72884
+line 642a8687
+scene 658038 3 7 0 2 3 2633
+texts 16
+scene 657bb4 3 7 0 2 3 15
+texts 0
+scene 658334 4 7 2 2 3 1
+texts 0
+battle 1 7 10000 4000 4 3 2 3
+line 43468453
+line f883d8ab
+line b2e0a67f
+line f7b615dc
+line 8de0b462
+line d24795ae
+line 22b91552
+line fa9b51b9
+line 5d547402
+line 02608586
+line ea0923a2
+line ac20aea3
+line c0deff2e
+line ef371941
+line a88c381a
+line 2b918ec2
+line 8ac0f17c
+line 0ece73a9
+battle 516 0 10000 4000 4 3 2 1
+battle 696 1 10000 4000 4 3 2 1
+battle 907 9 10000 5000 4 3 2 1
+battle 1065 1 10000 5000 4 3 2 1
+battle 1223 9 10000 0 4 3 2 1
+battle 1412 1 10000 6000 4 3 2 1
+battle 1800 1 10000 125 4 3 2 1
+battle 1892 9 10000 5000 4 3 2 1
+battle 2041 1 10000 5000 4 3 2 1
+battle 2181 9 10000 0 4 3 2 1
+battle 2440 1 10000 5000 4 3 2 1
+battle 2594 11 10000 0 4 3 2 1
+battle 2764 7 10000 1 4 3 2 3
+line 2a740688
+line 6bf1a758
+line a90dcbaf
+line 9b91aef1
+line 2edf671c
+scene 658038 4 7 2 2 3 2829
+texts 23
+scene 657bb4 4 7 2 2 3 15
+texts 0
+scene 658334 5 7 6 2 3 1
+texts 0
+battle 1 7 10000 4000 5 3 2 3
+line ad6bd7e5
+line b47be4d1
+line f1ac192d
+line 12f0de93
+line 8a907502
+line 70dad5f6
+line f477eb30
+line 722ca589
+line 477e1bac
+line 3568597d
+line b015dcca
+line 4c204f4c
+line 7edf8397
+line b2dd7fe7
+line b01b7a23
+line 753804a3
+battle 565 0 10000 4000 5 3 2 1
+battle 745 1 10000 4000 5 3 2 1
+battle 903 9 10000 5000 5 3 2 1
+battle 1044 1 10000 5000 5 3 2 1
+battle 1791 9 10000 0 5 3 2 1
+battle 1800 9 10000 0 5 3 2 1
+battle 2047 1 10000 5000 5 3 2 1
+battle 2178 9 10000 0 5 3 2 1
+battle 2362 1 10000 6000 5 3 2 1
+battle 2668 9 10000 5000 5 3 2 1
+battle 2822 1 10000 5000 5 3 2 1
+battle 2953 9 10000 0 5 3 2 1
+battle 3204 1 10000 5000 5 3 2 1
+battle 3313 11 10000 0 5 3 2 1
+battle 3483 7 10000 0 5 3 2 3
+battle 3600 7 10000 0 5 3 2 3
+scene 658038 5 7 6 2 3 3603
+texts 16
+scene 657b7c 8 7 6 2 3 8
+texts 0
+line 5e5dd8e8
+line 5e5dd8e8
+line 5e5dd8e8
+line c3a00431
+line c3a00431
+line e2843797
+line e2843797
+line 4720747d
+ending 7 1 8 26 8
+line 4720747d
+ending 7 1 8 26 9
+line 4720747d
+ending 7 1 8 26 10
+line 4720747d
+ending 7 1 8 26 11
+scene 657f64 8 7 6 2 3 128
+texts 11
+scene 658308 8 0 0 2 3 57
+texts 0
+start 7 2
+scene 65824c 8 7 0 2 3 1
+texts 0
+scene 657bb4 0 7 0 2 3 15
+texts 0
+scene 658334 1 7 5 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line bb95a743
+line 10eeb264
+line 39458edf
+line adfbaa21
+line b752519c
+line f234b52c
+line 36e87c9c
+line 4140807b
+battle 447 0 10000 4000 1 2 3 1
+battle 627 1 10000 4000 1 2 3 1
+battle 1088 9 10000 5000 1 2 3 1
+battle 1225 1 10000 5000 1 2 3 1
+battle 1333 9 10000 0 1 2 3 1
+battle 1580 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 2375 11 10000 0 1 2 3 1
+battle 2545 7 10000 0 1 2 3 3
+line c4ed8f20
+line fc3f562c
+line 85ccab13
+line 12cb78c5
+line f7fc7921
+scene 658038 1 7 5 3 2 2605
+texts 13
+scene 657bb4 1 7 5 3 2 15
+texts 0
+scene 658334 2 7 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 8754e82b
+line 3ffa27f6
+line e15d9d20
+line 7c92b484
+line 5ad47834
+line cdc5e963
+line 3f10ec7f
+line f4e9aeee
+line f02fbeb9
+battle 454 0 10000 4000 2 2 3 1
+battle 634 1 10000 4000 2 2 3 1
+battle 763 9 10000 5000 2 2 3 1
+battle 901 1 10000 5000 2 2 3 1
+battle 984 9 10000 0 2 2 3 1
+battle 1218 1 10000 5000 2 2 3 1
+battle 1338 11 9620 0 2 2 3 1
+battle 1508 7 9620 0 2 2 3 3
+line 7d5131b8
+line 8c759cae
+line 59d3e6f5
+line 95dc7a97
+line b3d88b2d
+scene 658038 2 7 1 3 2 1569
+texts 14
+scene 657bb4 2 7 1 3 2 15
+texts 0
+scene 658334 3 7 0 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 9574ffaf
+line 91a16776
+line 8de9c8b3
+line d084d60a
+line d6d402ce
+line 208a9eab
+line c08c119d
+line 1049802b
+line 1b6daaa9
+line 44e6a082
+line 8ac3090f
+battle 530 0 10000 4000 3 2 3 1
+battle 710 1 10000 4000 3 2 3 1
+battle 838 9 10000 5000 3 2 3 1
+battle 999 1 10000 5000 3 2 3 1
+battle 1128 9 10000 0 3 2 3 1
+battle 1302 1 10000 6000 3 2 3 1
+battle 1433 9 10000 5000 3 2 3 1
+battle 1633 1 10000 5000 3 2 3 1
+battle 1748 9 10000 0 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 2010 1 10000 5000 3 2 3 1
+battle 2172 11 10000 0 3 2 3 1
+battle 2342 7 10000 0 3 2 3 3
+line bdef913d
+line 702f1c83
+line 913b4295
+line dcb72884
+line 642a8687
+scene 658038 3 7 0 3 3 2402
+texts 16
+scene 657bb4 3 7 0 3 3 15
+texts 0
+scene 658334 4 7 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 43468453
+line f883d8ab
+line b2e0a67f
+line f7b615dc
+line 8de0b462
+line d24795ae
+line 22b91552
+line fa9b51b9
+line 5d547402
+line 02608586
+line ea0923a2
+line ac20aea3
+line c0deff2e
+line ef371941
+line a88c381a
+line 2b918ec2
+line 8ac0f17c
+line 0ece73a9
+battle 516 0 10000 4000 4 3 3 1
+battle 696 1 10000 4000 4 3 3 1
+battle 1254 9 10000 5000 4 3 3 1
+battle 1385 1 10000 5000 4 3 3 1
+battle 1683 9 10000 0 4 3 3 1
+battle 1800 9 10000 6000 4 3 3 1
+battle 1858 1 10000 6000 4 3 3 1
+battle 2045 9 10000 5000 4 3 3 1
+battle 2185 1 10000 5000 4 3 3 1
+battle 2323 9 10000 0 4 3 3 1
+battle 2573 1 10000 5000 4 3 3 1
+battle 2778 11 9437 0 4 3 3 1
+battle 2948 7 9437 0 4 3 3 3
+line 2a740688
+line 6bf1a758
+line a90dcbaf
+line 9b91aef1
+line 2edf671c
+scene 658038 4 7 2 3 3 3011
+texts 23
+scene 657bb4 4 7 2 3 3 15
+texts 0
+scene 658334 5 7 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line ad6bd7e5
+line b47be4d1
+line f1ac192d
+line 12f0de93
+line 8a907502
+line 70dad5f6
+line f477eb30
+line 722ca589
+line 477e1bac
+line 3568597d
+line b015dcca
+line 4c204f4c
+line 7edf8397
+line b2dd7fe7
+line b01b7a23
+line 753804a3
+battle 565 0 10000 4000 5 3 3 1
+battle 745 1 10000 4000 5 3 3 1
+battle 1566 9 10000 5000 5 3 3 1
+battle 1717 1 10000 5000 5 3 3 1
+battle 1800 1 10000 125 5 3 3 1
+battle 3327 9 10000 0 5 3 3 1
+battle 3585 1 10000 5000 5 3 3 1
+battle 3600 1 10000 5000 5 3 3 1
+battle 3783 9 10000 0 5 3 3 1
+battle 3967 1 10000 6000 5 3 3 1
+battle 4171 9 10000 5000 5 3 3 1
+battle 4335 1 10000 5000 5 3 3 1
+battle 4443 9 10000 0 5 3 3 1
+battle 4707 1 10000 5000 5 3 3 1
+battle 5400 1 10000 125 5 3 3 1
+battle 5664 11 10000 0 5 3 3 1
+battle 5834 7 10000 0 5 3 3 3
+line 0eb4683d
+line f0971688
+line 7c2dfca5
+line 907fdf59
+line 4065c255
+line 3530ed4c
+scene 658038 5 7 6 3 3 5902
+texts 22
+scene 657bb4 5 7 6 3 3 15
+texts 0
+scene 658334 6 7 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 762d0d2c
+line 8a7573a3
+line c0373bb9
+line c3e0fac0
+line 10376669
+line 0d8ec95a
+line 27cf8ce8
+line ff9628ad
+line c13751db
+line b21fb4dd
+line 67d153fa
+line fce2afa2
+line 49fdf738
+line 95dc7a97
+line 4de6e920
+line 0f114d2b
+battle 656 0 10000 4000 6 3 3 1
+battle 836 1 10000 4000 6 3 3 1
+battle 1147 10 10000 4000 6 3 3 1
+battle 1437 9 9439 4000 6 3 3 1
+battle 1577 1 10000 4000 6 3 3 1
+battle 1697 10 0 4000 6 2 3 1
+battle 1800 10 0 4000 6 2 3 1
+battle 1987 9 0 4000 6 2 3 1
+battle 2127 1 10000 4000 6 2 3 1
+battle 2339 10 10000 4000 6 2 3 1
+battle 2629 9 9438 4000 6 2 3 1
+battle 2769 1 10000 4000 6 2 3 1
+battle 2841 10 0 4000 6 1 3 1
+battle 3131 9 0 4000 6 1 3 1
+battle 3271 1 10000 4000 6 1 3 1
+battle 3369 10 10000 4000 6 1 3 1
+battle 3600 10 10000 4000 6 1 3 1
+battle 3659 9 10000 4000 6 1 3 1
+battle 3799 1 10000 4000 6 1 3 1
+battle 3920 10 0 4000 6 0 3 1
+battle 4210 9 0 4000 6 0 3 1
+battle 4350 1 10000 4000 6 0 3 1
+battle 4475 10 10000 4000 6 0 3 1
+battle 4765 9 10000 4000 6 0 3 1
+battle 4905 1 10000 4000 6 0 3 1
+battle 5219 11 0 4000 6 0 3 1
+battle 5389 12 0 4000 6 0 3 1
+battle 5400 12 0 4000 6 0 3 1
+battle 5488 268 0 4000 6 0 3 1
+battle 5490 13 0 4000 6 2 2 1
+battle 5790 9 10000 10000 6 2 2 1
+battle 5930 1 10000 4000 6 2 2 1
+battle 6483 9 10000 5000 6 2 2 1
+battle 6670 1 10000 5000 6 2 2 1
+battle 6789 9 10000 0 6 2 2 1
+battle 7090 1 10000 5000 6 2 2 1
+battle 7200 1 10000 125 6 2 2 1
+battle 7421 9 10000 0 6 2 2 1
+battle 7605 1 10000 6000 6 2 2 1
+battle 7782 9 10000 5000 6 2 2 1
+battle 7963 1 10000 5000 6 2 2 1
+battle 8343 9 10000 0 6 2 2 1
+battle 8640 1 10000 5000 6 2 2 1
+battle 9000 1 10000 125 6 2 2 1
+debug 0 0 1 0 1 10000 125
+battle 9845 9 10000 0 6 2 2 1
+battle 10136 1 10000 5000 6 2 2 1
+battle 10303 11 10000 0 6 2 2 1
+battle 10473 7 10000 0 6 2 2 3
+scene 658038 6 7 8 2 2 10593
+texts 16
+scene 657b7c 9 7 8 2 2 8
+texts 0
+line c29ce0f5
+line c29ce0f5
+line 856b0832
+line 856b0832
+line 856b0832
+line 589316c9
+line 589316c9
+line 589316c9
+line 589316c9
+line 7f304a12
+ending 7 2 9 18 10
+line 7f304a12
+ending 7 2 9 18 11
+line 7f304a12
+ending 7 2 9 18 12
+line 7f304a12
+ending 7 2 9 18 13
+scene 657f64 9 7 8 2 2 142
+texts 13
+scene 658308 9 0 0 2 2 57
+texts 0
+start 7 0
+scene 65824c 9 7 0 2 2 1
+texts 0
+scene 657bb4 0 7 0 2 2 15
+texts 0
+scene 658334 1 7 5 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line bb95a743
+line 10eeb264
+line 39458edf
+line adfbaa21
+line b752519c
+line f234b52c
+line 36e87c9c
+line 4140807b
+battle 447 0 10000 4000 1 2 3 1
+battle 627 1 10000 4000 1 2 3 1
+battle 788 9 9000 5000 1 2 3 1
+battle 934 1 9000 5000 1 2 3 1
+battle 1173 9 10000 0 1 2 3 1
+battle 1419 1 10000 5000 1 2 3 1
+battle 1493 11 10000 0 1 2 3 1
+battle 1663 7 10000 0 1 2 3 3
+line c4ed8f20
+line fc3f562c
+line 85ccab13
+line 12cb78c5
+line f7fc7921
+scene 658038 1 7 5 3 2 1723
+texts 13
+scene 657bb4 1 7 5 3 2 15
+texts 0
+scene 658334 2 7 1 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 8754e82b
+line 3ffa27f6
+line e15d9d20
+line 7c92b484
+line 5ad47834
+line cdc5e963
+line 3f10ec7f
+line f4e9aeee
+line f02fbeb9
+battle 454 0 10000 4000 2 2 3 1
+battle 634 1 10000 4000 2 2 3 1
+battle 763 9 10000 5000 2 2 3 1
+battle 901 1 10000 5000 2 2 3 1
+battle 984 9 10000 0 2 2 3 1
+battle 1218 1 10000 5000 2 2 3 1
+battle 1413 11 10000 0 2 2 3 1
+battle 1583 7 10000 0 2 2 3 3
+line 7d5131b8
+line 8c759cae
+line 59d3e6f5
+line 95dc7a97
+line b3d88b2d
+scene 658038 2 7 1 3 2 1646
+texts 14
+scene 657bb4 2 7 1 3 2 15
+texts 0
+scene 658334 3 7 0 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 9574ffaf
+line 91a16776
+line 8de9c8b3
+line d084d60a
+line d6d402ce
+line 208a9eab
+line c08c119d
+line 1049802b
+line 1b6daaa9
+line 44e6a082
+line 8ac3090f
+battle 530 0 10000 4000 3 2 3 1
+battle 710 1 10000 4000 3 2 3 1
+battle 1136 9 10000 5000 3 2 3 1
+battle 1285 1 10000 5000 3 2 3 1
+battle 1368 9 10000 0 3 2 3 1
+battle 1551 1 10000 6000 3 2 3 1
+battle 1800 1 10000 125 3 2 3 1
+battle 2003 9 10000 5000 3 2 3 1
+battle 2152 1 10000 5000 3 2 3 1
+battle 2307 9 10000 0 3 2 3 1
+battle 2580 1 10000 5000 3 2 3 1
+battle 2678 11 10000 0 3 2 3 1
+battle 2848 7 10000 0 3 2 3 3
+line bdef913d
+line 702f1c83
+line 913b4295
+line dcb72884
+line 642a8687
+scene 658038 3 7 0 3 3 2913
+texts 16
+scene 657bb4 3 7 0 3 3 15
+texts 0
+scene 658334 4 7 2 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line 43468453
+line f883d8ab
+line b2e0a67f
+line f7b615dc
+line 8de0b462
+line d24795ae
+line 22b91552
+line fa9b51b9
+line 5d547402
+line 02608586
+line ea0923a2
+line ac20aea3
+line c0deff2e
+line ef371941
+line a88c381a
+line 2b918ec2
+line 8ac0f17c
+line 0ece73a9
+battle 516 0 10000 4000 4 3 3 1
+battle 696 1 10000 4000 4 3 3 1
+battle 796 9 10000 5000 4 3 3 1
+battle 948 1 10000 5000 4 3 3 1
+battle 1106 9 10000 0 4 3 3 1
+battle 1290 1 10000 6000 4 3 3 1
+battle 1708 9 10000 5000 4 3 3 1
+battle 1800 9 10000 5000 4 3 3 1
+battle 1860 1 10000 5000 4 3 3 1
+battle 2117 9 10000 0 4 3 3 1
+battle 2376 1 10000 5000 4 3 3 1
+battle 2460 11 10000 0 4 3 3 1
+battle 2630 7 10000 0 4 3 3 3
+line 2a740688
+line 6bf1a758
+line a90dcbaf
+line 9b91aef1
+line 2edf671c
+scene 658038 4 7 2 3 3 2689
+texts 23
+scene 657bb4 4 7 2 3 3 15
+texts 0
+scene 658334 5 7 6 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line ad6bd7e5
+line b47be4d1
+line f1ac192d
+line 12f0de93
+line 8a907502
+line 70dad5f6
+line f477eb30
+line 722ca589
+line 477e1bac
+line 3568597d
+line b015dcca
+line 4c204f4c
+line 7edf8397
+line b2dd7fe7
+line b01b7a23
+line 753804a3
+battle 565 0 10000 4000 5 3 3 1
+battle 745 1 10000 4000 5 3 3 1
+battle 1068 9 10000 5000 5 3 3 1
+battle 1222 1 10000 5000 5 3 3 1
+battle 1693 9 10000 0 5 3 3 1
+battle 1800 9 10000 5000 5 3 3 1
+battle 1944 1 10000 5000 5 3 3 1
+battle 2335 9 10000 0 5 3 3 1
+battle 2529 1 10000 6000 5 3 3 1
+battle 2639 9 10000 5000 5 3 3 1
+battle 2790 1 10000 5000 5 3 3 1
+battle 2898 9 10000 0 5 3 3 1
+battle 3163 1 10000 5000 5 3 3 1
+battle 3600 1 10000 31 5 3 3 1
+battle 3623 11 10000 0 5 3 3 1
+battle 3793 7 10000 1 5 3 3 3
+line 0eb4683d
+line f0971688
+line 7c2dfca5
+line 907fdf59
+line 4065c255
+line 3530ed4c
+scene 658038 5 7 6 3 3 3865
+texts 22
+scene 657bb4 5 7 6 3 3 15
+texts 0
+scene 658334 6 7 8 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 762d0d2c
+line 8a7573a3
+line c0373bb9
+line c3e0fac0
+line 10376669
+line 0d8ec95a
+line 27cf8ce8
+line ff9628ad
+line c13751db
+line b21fb4dd
+line 67d153fa
+line fce2afa2
+line 49fdf738
+line 95dc7a97
+line 4de6e920
+line 0f114d2b
+battle 656 0 10000 4000 6 3 3 1
+battle 836 1 10000 4000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 2258 9 10000 5000 6 3 3 1
+battle 2439 1 10000 5000 6 3 3 1
+battle 2566 9 10000 0 6 3 3 1
+battle 2869 1 10000 5000 6 3 3 1
+battle 3001 9 10000 0 6 3 3 1
+battle 3185 1 10000 6000 6 3 3 1
+battle 3379 9 10000 5000 6 3 3 1
+battle 3560 1 10000 5000 6 3 3 1
+battle 3600 1 10000 5000 6 3 3 1
+battle 4342 9 10000 0 6 3 3 1
+battle 4652 1 10000 5000 6 3 3 1
+battle 4757 9 10000 0 6 3 3 1
+battle 5048 1 10000 5000 6 3 3 1
+battle 5201 11 10000 0 6 3 3 1
+battle 5371 7 10000 0 6 3 3 3
+battle 5400 7 10000 0 6 3 3 3
+line 60647dc6
+line a304a0a8
+line a0a38c3d
+line 9dd4554d
+line 43e00173
+line a9d490c2
+scene 658038 6 7 8 3 3 5440
+texts 22
+scene 657bb4 6 7 8 3 3 15
+texts 0
+scene 658334 7 7 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 7c33be5b
+line d2b7b9ba
+line 3d48a448
+line 53735af0
+line d5caa98b
+line b2606c5e
+line 5299a826
+line f57bdd3b
+line 174e3ed2
+line 3f05c115
+line aea527f2
+line c3af60b0
+line fce2afa2
+line b0384aaf
+line 47a312f2
+line 88428496
+line 87ffcd71
+line 3af1e897
+line 64b463da
+line fd73b3ec
+line 036959b6
+line 59395914
+line 5712bd79
+battle 991 0 10000 4000 7 3 3 1
+battle 1171 1 10000 4000 7 3 3 1
+battle 1516 9 10000 5000 7 3 3 1
+battle 1648 1 10000 5000 7 3 3 1
+battle 1800 1 10000 125 7 3 3 1
+battle 2161 9 10000 0 7 3 3 1
+battle 2410 1 10000 2500 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 3690 9 10000 0 7 3 3 1
+battle 3879 1 10000 6000 7 3 3 1
+battle 3983 9 10000 5000 7 3 3 1
+battle 4134 1 10000 5000 7 3 3 1
+battle 4282 9 10000 0 7 3 3 1
+battle 4542 1 10000 5000 7 3 3 1
+battle 5400 1 10000 50 7 3 3 1
+battle 5406 9 10000 0 7 3 3 1
+battle 5666 1 10000 5000 7 3 3 1
+battle 6513 9 10000 0 7 3 3 1
+battle 6885 1 10000 10000 7 3 3 1
+battle 7200 1 10000 125 7 3 3 1
+battle 8428 11 10000 0 7 3 3 1
+battle 8598 7 10000 1 7 3 3 3
+scene 658038 7 7 9 3 3 8853
+texts 23
+scene 657b7c 10 7 9 3 3 8
+texts 0
+line 709afbab
+line 709afbab
+line 709afbab
+line 8925f0c5
+line 8925f0c5
+line 8925f0c5
+line 811c9dc5
+line f5ce5d46
+line f5ce5d46
+line f5ce5d46
+line f5ce5d46
+line c84098fa
+line c84098fa
+line c84098fa
+line c84098fa
+line c4813411
+line c4813411
+line c4813411
+line 811c9dc5
+line 2ca248fc
+line 2ca248fc
+line 2ca248fc
+line 2ca248fc
+line 3ebba8c6
+line 3ebba8c6
+line 3ebba8c6
+line 3ebba8c6
+line afe6aa00
+line afe6aa00
+line fc470b26
+line fc470b26
+line fc470b26
+line f5093757
+line f5093757
+line f5093757
+line f4979748
+line f4979748
+line 6a9b6c36
+line 6a9b6c36
+line 6a9b6c36
+line 43e0dcba
+line 0efbb899
+line 0efbb899
+line 0efbb899
+line d62ecbd2
+line d62ecbd2
+line d62ecbd2
+line 5f71179d
+line 5f71179d
+line b25b5322
+ending 7 0 10 10 50
+line b25b5322
+ending 7 0 10 10 51
+line b25b5322
+ending 7 0 10 10 52
+line b25b5322
+ending 7 0 10 10 53
+waiting 657b7c 600
+scene 6582bc 10 7 9 3 3 697
+texts 53
+scene 657f64 10 7 9 3 3 1
+texts 0
+scene 657fac 10 7 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 8 0
+scene 65824c 10 8 0 3 3 1
+texts 0
+scene 657bb4 0 8 0 3 3 15
+texts 0
+scene 658334 1 8 6 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line af6a56d6
+line 3fdd363f
+line c4b9ffdb
+line f67b5578
+line e989abba
+line eef58e8c
+line c4104338
+line 12ebb14b
+line c5374859
+line c15bd5d8
+line 35c4a419
+line 219312b0
+line b0074a4f
+line bc116e62
+battle 544 0 10000 4000 1 2 3 1
+battle 724 1 10000 4000 1 2 3 1
+battle 986 9 10000 5000 1 2 3 1
+battle 1151 1 10000 5000 1 2 3 1
+battle 1800 1 10000 125 1 2 3 1
+battle 2393 9 10000 0 1 2 3 1
+battle 2642 1 10000 5000 1 2 3 1
+battle 2811 11 10000 0 1 2 3 1
+battle 2981 7 10000 0 1 2 3 3
+line 324ef643
+line f8abb179
+line 319698e7
+line d1abc85d
+line 395346c3
+scene 658038 1 8 6 3 2 3046
+texts 19
+scene 657bb4 1 8 6 3 2 15
+texts 0
+scene 658334 2 8 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line 57a4a386
+line 56eadc5c
+line b46abf06
+line 9794f522
+line ec941eb6
+line 008b22e5
+line cec9d13c
+line e6cbcc2c
+line 08a94e8a
+line 5bd9eeff
+line 261f4560
+line 0619f576
+line bc284191
+battle 537 0 10000 4000 2 2 3 1
+battle 717 1 10000 4000 2 2 3 1
+battle 1102 9 10000 5000 2 2 3 1
+battle 1229 1 10000 5000 2 2 3 1
+battle 1711 9 10000 0 2 2 3 1
+battle 1800 9 10000 5000 2 2 3 1
+battle 1956 1 10000 5000 2 2 3 1
+battle 2080 11 10000 0 2 2 3 1
+battle 2250 7 10000 1 2 2 3 3
+line c60a34ac
+line 1b0e573d
+line cf9888d6
+line d14492a6
+line 7026c5fe
+scene 658038 2 8 3 3 2 2311
+texts 18
+scene 657bb4 2 8 3 3 2 15
+texts 0
+scene 658334 3 8 5 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line b8a1499a
+line f205ab79
+line 8cfa9d1c
+line dbc0ddfd
+line 93034ee6
+line 68f23b5d
+line 6df5e8e9
+line e8bbe0fa
+line 3c796f24
+line 16dddfb0
+line d14d7b26
+line 484954ec
+battle 530 0 10000 4000 3 2 3 1
+battle 710 1 10000 4000 3 2 3 1
+battle 1161 9 10000 5000 3 2 3 1
+battle 1290 1 10000 5000 3 2 3 1
+battle 1767 9 10000 0 3 2 3 1
+battle 1800 9 10000 4600 3 2 3 1
+battle 1968 1 10000 6000 3 2 3 1
+battle 2050 9 10000 5000 3 2 3 1
+battle 2177 1 10000 5000 3 2 3 1
+battle 2506 9 10000 0 3 2 3 1
+battle 2745 1 10000 5000 3 2 3 1
+battle 2844 11 10000 0 3 2 3 1
+battle 3014 7 10000 0 3 2 3 3
+line 7f5c7caf
+line 3dd370b8
+line 9c827003
+line 02cc664d
+line 2a3a9c1c
+scene 658038 3 8 5 3 3 3074
+texts 17
+scene 657bb4 3 8 5 3 3 15
+texts 0
+scene 658334 4 8 1 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line a1b5cca3
+line 8db7bd07
+line d55c0603
+line 44910040
+line 9f483bd4
+line 51c27253
+line 5708df8c
+line 5230d5f3
+line 7f02987f
+line ce54af95
+line 5bd9eeff
+line 39421b81
+line c24a1ba2
+battle 537 0 10000 4000 4 3 3 1
+battle 717 1 10000 4000 4 3 3 1
+battle 907 9 10000 5000 4 3 3 1
+battle 1074 1 10000 5000 4 3 3 1
+battle 1161 9 10000 0 4 3 3 1
+battle 1320 1 10000 6000 4 3 3 1
+battle 1800 1 10000 125 4 3 3 1
+battle 1803 9 10000 5000 4 3 3 1
+battle 1933 1 10000 5000 4 3 3 1
+battle 2041 9 10000 0 4 3 3 1
+battle 2284 1 10000 5000 4 3 3 1
+battle 2393 11 10000 0 4 3 3 1
+battle 2563 7 10000 1 4 3 3 3
+line 8ce31a09
+line 4a30c03f
+line 34c2aa0c
+line 2a1bb8e4
+line f67ea8e4
+scene 658038 4 8 1 3 3 2626
+texts 18
+scene 657bb4 4 8 1 3 3 15
+texts 0
+scene 658334 5 8 0 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line b03235fb
+line f19ac330
+line 4ea11d29
+line 3e0abe2c
+line b6a746c4
+line fa0a0d18
+line e6a3eeed
+line 21e4f644
+line 49236a30
+line 3b6dd3c9
+line f03541c6
+line 395ce5f2
+line fe972fc2
+line 42eafeea
+line 2bed170e
+battle 551 0 10000 4000 5 3 3 1
+battle 731 1 10000 4000 5 3 3 1
+battle 991 9 10000 5000 5 3 3 1
+battle 1137 1 10000 5000 5 3 3 1
+battle 1210 9 10000 0 5 3 3 1
+battle 1444 1 10000 5000 5 3 3 1
+battle 1711 9 10000 0 5 3 3 1
+battle 1800 9 10000 6000 5 3 3 1
+battle 1891 1 10000 6000 5 3 3 1
+battle 2142 9 10000 5000 5 3 3 1
+battle 2269 1 10000 5000 5 3 3 1
+battle 2355 9 10000 0 5 3 3 1
+battle 2589 1 10000 5000 5 3 3 1
+battle 2718 11 10000 0 5 3 3 1
+battle 2888 7 10000 0 5 3 3 3
+line 8e7fb697
+line 03f11240
+line 851a3085
+line ae5603e2
+line 7fbd7b79
+scene 658038 5 8 0 3 3 2948
+texts 20
+scene 657bb4 5 8 0 3 3 15
+texts 0
+scene 658334 6 8 7 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line ab222188
+line 5a1d35a2
+line c75c245e
+line 5a64bdbd
+line 36cce146
+line 5e1f7c74
+line 0101a1f9
+line c61d2e33
+line a3343f9b
+line 640bb51a
+line 61941640
+line e496c3e5
+line 3dd1c868
+line 2c5a524c
+line 61df0168
+line 16142b5a
+line b303b5f7
+battle 565 0 10000 4000 6 3 3 1
+battle 745 1 10000 4000 6 3 3 1
+battle 882 9 10000 5000 6 3 3 1
+battle 1021 1 10000 5000 6 3 3 1
+battle 1123 9 10000 0 6 3 3 1
+battle 1366 1 10000 5000 6 3 3 1
+battle 1487 9 10000 0 6 3 3 1
+battle 1648 1 10000 6000 6 3 3 1
+battle 1746 9 10000 5000 6 3 3 1
+battle 1800 9 10000 5000 6 3 3 1
+battle 1873 1 10000 5000 6 3 3 1
+battle 2003 9 10000 0 6 3 3 1
+battle 2226 1 10000 2500 6 3 3 1
+battle 2493 9 10000 0 6 3 3 1
+battle 2797 1 10000 3500 6 3 3 1
+battle 3186 11 10000 0 6 3 3 1
+battle 3356 7 10000 1 6 3 3 3
+line 00a3426b
+line fde87eb0
+line 503b370f
+line 7e00daf8
+line e1751641
+scene 658038 6 8 7 3 3 3417
+texts 22
+scene 657bb4 6 8 7 3 3 15
+texts 0
+scene 658334 7 8 9 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line 08813e83
+line 37080c86
+line f0306e2a
+line 1da7758b
+line b4be6c63
+line a7e11e5d
+line 9330054c
+line cd54d660
+line 5efa22a3
+line 70a29107
+line 6172e96d
+line 57b5cf17
+line bec24ef3
+line 2d9956f8
+line 9af96745
+line 186029ff
+line 66317e1f
+line c86193b5
+line eae259f3
+line 5adfe324
+line 3b7e9a99
+line b4d341f8
+line d1abc85d
+line 5ea977a0
+line 2481d687
+line a7597a7d
+line 4c3e7c2c
+line f9e85438
+battle 1026 0 10000 4000 7 3 3 1
+battle 1206 1 10000 4000 7 3 3 1
+battle 1291 9 10000 5000 7 3 3 1
+battle 1440 1 10000 5000 7 3 3 1
+battle 1569 9 10000 0 7 3 3 1
+battle 1800 9 10000 2500 7 3 3 1
+battle 1824 1 10000 2500 7 3 3 1
+battle 3600 1 10000 125 7 3 3 1
+battle 5041 9 10000 0 7 3 3 1
+battle 5199 1 10000 6000 7 3 3 1
+battle 5281 9 10000 5000 7 3 3 1
+battle 5400 9 10000 5000 7 3 3 1
+battle 5439 1 10000 5000 7 3 3 1
+battle 5541 9 10000 0 7 3 3 1
+battle 5775 1 10000 5000 7 3 3 1
+battle 5885 9 10000 0 7 3 3 1
+battle 6119 1 10000 5000 7 3 3 1
+battle 6297 9 10000 0 7 3 3 1
+battle 6659 1 10000 10000 7 3 3 1
+battle 7200 1 10000 14 7 3 3 1
+battle 7535 11 10000 0 7 3 3 1
+battle 7705 7 10000 0 7 3 3 3
+scene 658038 7 8 9 3 3 7960
+texts 28
+scene 657b7c 10 8 9 3 3 15
+texts 0
+line c75c2402
+line c75c2402
+line c75c2402
+line c75c2402
+line 449b2876
+line 449b2876
+line 4826ff07
+line 811c9dc5
+line dda18632
+line dda18632
+line dda18632
+line dda18632
+line 4ac1d8ef
+line 4ac1d8ef
+line 4ac1d8ef
+line 4ac1d8ef
+line 5a784126
+line 5a784126
+line 5a784126
+line 5a784126
+line 7dca049d
+line 7dca049d
+line 7dca049d
+line 7dca049d
+line 811c9dc5
+line 1ae20a0f
+line 1ae20a0f
+line 1ae20a0f
+line 1ae20a0f
+line 91e0a994
+line 91e0a994
+line 91e0a994
+line 425fc7a3
+line 425fc7a3
+line af05eac9
+line af05eac9
+line af05eac9
+line af05eac9
+line d3982f2d
+line d3982f2d
+line d3982f2d
+line d3982f2d
+line d312d3e2
+line d312d3e2
+line d312d3e2
+line a617991f
+line a617991f
+line a617991f
+line a6874521
+line a6874521
+line a6874521
+line 940a3917
+line c671909e
+ending 8 0 10 2 53
+line c671909e
+ending 8 0 10 2 54
+line c671909e
+ending 8 0 10 2 55
+line c671909e
+ending 8 0 10 2 56
+waiting 657b7c 600
+scene 6582bc 10 8 9 3 3 718
+texts 56
+scene 657f64 10 8 9 3 3 1
+texts 0
+scene 657fac 10 8 9 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0
+start 9 0
+scene 65824c 10 9 0 3 3 1
+texts 0
+scene 657bb4 0 9 0 3 3 15
+texts 0
+scene 658334 1 9 2 3 2 1
+texts 0
+battle 1 7 10000 4000 1 2 3 3
+line f26edd26
+line 3e11eb13
+line 038b3382
+line c61ab031
+line c28e6ae8
+line a9bcf3d2
+line 253b1068
+line 63b7b8ad
+line 5a73998b
+line 8c9ada31
+line 12dfc080
+line 4cabaebc
+line f0897c72
+battle 481 0 10000 4000 1 2 3 1
+battle 661 1 10000 4000 1 2 3 1
+battle 1266 9 9225 5000 1 2 3 1
+battle 1397 1 9225 5000 1 2 3 1
+battle 1507 9 10000 0 1 2 3 1
+battle 1754 1 10000 5000 1 2 3 1
+battle 1800 1 10000 5000 1 2 3 1
+battle 2062 11 10000 0 1 2 3 1
+battle 2232 7 10000 0 1 2 3 3
+line c8850eac
+line d3f6f083
+line 967eccd8
+line 26b7c91d
+line ac512875
+scene 658038 1 9 2 3 2 2297
+texts 18
+scene 657bb4 1 9 2 3 2 15
+texts 0
+scene 658334 2 9 3 3 2 1
+texts 0
+battle 1 7 10000 4000 2 2 3 3
+line c2a9e2ab
+line e3eda0be
+line 08e4084b
+line 1a424ff9
+line e2ee9f29
+line 14931647
+line a3258b07
+line fb12e654
+line d010a130
+line b10a102f
+line 314cf3c4
+line 4a067bbf
+line bde4cc37
+line ff1184e1
+battle 488 0 10000 4000 2 2 3 1
+battle 668 1 10000 4000 2 2 3 1
+battle 794 9 10000 5000 2 2 3 1
+battle 932 1 10000 5000 2 2 3 1
+battle 1800 1 10000 125 2 2 3 1
+battle 2258 9 10000 0 2 2 3 1
+battle 2526 1 10000 5000 2 2 3 1
+battle 2932 11 10000 0 2 2 3 1
+battle 3102 7 10000 1 2 2 3 3
+line bbbff952
+line 36aa7536
+line 6867e610
+line 04d3eb4d
+line 55bdea49
+scene 658038 2 9 3 3 2 3165
+texts 19
+scene 657bb4 2 9 3 3 2 15
+texts 0
+scene 658334 3 9 5 3 2 1
+texts 0
+battle 1 7 10000 4000 3 2 3 3
+line 54e17f0a
+line 7951cdad
+line ebec5d16
+line c9a5d939
+line fd713609
+line 92c1138f
+line 10f70212
+line 72e9598d
+line 8cc06fa3
+line 2dc31f4b
+line d993aea4
+line e472973d
+line ea977e30
+line 8a6eac6c
+line 51734b6f
+battle 495 0 10000 4000 3 2 3 1
+battle 675 1 10000 4000 3 2 3 1
+battle 794 9 10000 5000 3 2 3 1
+battle 928 1 10000 5000 3 2 3 1
+battle 1057 9 10000 0 3 2 3 1
+battle 1236 1 10000 6000 3 2 3 1
+battle 1472 9 10000 5000 3 2 3 1
+battle 1599 1 10000 5000 3 2 3 1
+battle 1697 9 10000 0 3 2 3 1
+battle 1800 9 10000 5000 3 2 3 1
+battle 1952 1 10000 5000 3 2 3 1
+battle 3600 1 10000 125 3 2 3 1
+battle 4021 11 10000 0 3 2 3 1
+battle 4191 7 10000 0 3 2 3 3
+line baaf11d9
+line 7a7d86bc
+line 2ebeb003
+line ee8cbecb
+line bfa44773
+scene 658038 3 9 5 3 3 4250
+texts 20
+scene 657bb4 3 9 5 3 3 15
+texts 0
+scene 658334 4 9 4 3 3 1
+texts 0
+battle 1 7 10000 4000 4 3 3 3
+line dc0eaeac
+line 125145a2
+line fa8fcdfc
+line 35eef4dd
+line a2338c7b
+line b033586a
+line fc973139
+line fc943b17
+line ef3f92c1
+line 1bd13211
+line 6d46cf0d
+line c9c61fe5
+line 9b56fa29
+line d0046a62
+line 873ed513
+line 6cd71567
+battle 502 0 10000 4000 4 3 3 1
+battle 682 1 10000 4000 4 3 3 1
+battle 810 9 10000 5000 4 3 3 1
+battle 957 1 10000 5000 4 3 3 1
+battle 1660 9 10000 0 4 3 3 1
+battle 1800 9 10000 6000 4 3 3 1
+battle 1854 1 10000 6000 4 3 3 1
+battle 1997 9 10000 5000 4 3 3 1
+battle 2129 1 10000 5000 4 3 3 1
+battle 2206 9 10000 0 4 3 3 1
+battle 2445 1 10000 5000 4 3 3 1
+battle 3531 11 10000 0 4 3 3 1
+battle 3600 11 10000 0 4 3 3 1
+battle 3701 7 10000 0 4 3 3 3
+line b14a06fb
+line d2931fea
+line 3313fd61
+line 599a68be
+line 06369c4d
+scene 658038 4 9 4 3 3 3760
+texts 21
+scene 657bb4 4 9 4 3 3 15
+texts 0
+scene 658334 5 9 1 3 3 1
+texts 0
+battle 1 7 10000 4000 5 3 3 3
+line a75293ce
+line 8fe9cdf7
+line 016372d0
+line 5973d4c5
+line 3a4a1c2f
+line ece2a57f
+line 34f61305
+line e3680a82
+line 34b7be2e
+line 246a6013
+line 7522a427
+line 2c443b09
+line 851a7794
+line 3bbf9425
+battle 544 0 10000 4000 5 3 3 1
+battle 724 1 10000 4000 5 3 3 1
+battle 922 9 10000 5000 5 3 3 1
+battle 1049 1 10000 5000 5 3 3 1
+battle 1244 9 10000 0 5 3 3 1
+battle 1512 1 10000 5000 5 3 3 1
+battle 1592 9 10000 0 5 3 3 1
+battle 1764 1 10000 6000 5 3 3 1
+battle 1800 1 10000 6000 5 3 3 1
+battle 2370 9 10000 5000 5 3 3 1
+battle 2505 1 10000 5000 5 3 3 1
+battle 2716 9 10000 0 5 3 3 1
+battle 2961 1 10000 5000 5 3 3 1
+battle 3600 1 10000 125 5 3 3 1
+battle 5400 1 10000 125 5 3 3 1
+battle 7200 1 10000 125 5 3 3 1
+battle 9000 1 10000 125 5 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 10800 1 10000 125 5 3 3 1
+battle 12600 1 9838 125 5 3 3 1
+battle 14400 1 10000 125 5 3 3 1
+battle 16200 1 10000 125 5 3 3 1
+battle 18000 1 10000 125 5 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 19800 1 10000 125 5 3 3 1
+battle 21600 1 10000 125 5 3 3 1
+battle 21608 11 10000 0 5 3 3 1
+battle 21778 7 10000 0 5 3 3 3
+line a3213fd0
+line 67ef396a
+line 210a4698
+line 9c92a5b0
+line bbbca50a
+scene 658038 5 9 1 3 3 21841
+texts 19
+scene 657bb4 5 9 1 3 3 15
+texts 0
+scene 658334 6 9 6 3 3 1
+texts 0
+battle 1 7 10000 4000 6 3 3 3
+line 8fe6b270
+line dec9ab6d
+line 9ca13274
+line b672194c
+line f76868ea
+line 99fb054b
+line a8dfc94e
+line 1a87720a
+line d677c4dc
+line 49e3c704
+line 3d0e8202
+line f5779a3d
+line a8c98443
+line c63b213d
+line b71bada6
+line 56ff46dc
+battle 558 0 10000 4000 6 3 3 1
+battle 738 1 10000 4000 6 3 3 1
+battle 934 9 10000 5000 6 3 3 1
+battle 1104 1 10000 5000 6 3 3 1
+battle 1800 1 10000 125 6 3 3 1
+battle 2574 9 10000 0 6 3 3 1
+battle 2817 1 10000 5000 6 3 3 1
+battle 2930 9 10000 0 6 3 3 1
+battle 3132 1 10000 6000 6 3 3 1
+battle 3396 9 10000 5000 6 3 3 1
+battle 3564 1 10000 5000 6 3 3 1
+battle 3600 1 10000 5000 6 3 3 1
+battle 4517 9 10000 0 6 3 3 1
+battle 4795 1 10000 5000 6 3 3 1
+battle 5400 1 10000 125 6 3 3 1
+battle 7200 1 10000 125 6 3 3 1
+battle 8090 9 10000 0 6 3 3 1
+battle 8333 1 10000 5000 6 3 3 1
+battle 8704 11 10000 0 6 3 3 1
+battle 8874 7 10000 1 6 3 3 3
+line 1a7db167
+line b3902093
+line 2e8d1b12
+line e322da68
+line 9840940f
+scene 658038 6 9 6 3 3 8933
+texts 21
+scene 657bb4 6 9 6 3 3 15
+texts 0
+scene 658334 7 9 0 3 3 1
+texts 0
+battle 1 7 10000 4000 7 3 3 3
+line fb8b68ad
+line da4bec99
+line 4e1050b0
+line f362b43a
+line c5c66d44
+line 4eb4b9fa
+line b5ef01d1
+line 804734d1
+line 374608ca
+line 507afb74
+line e82acf47
+line b0b735f5
+line 09009596
+line dc3bbb50
+line ad68d3f0
+line cfb7f460
+line 68cc0d32
+line d22585a3
+line 2ea2ef52
+line 04786850
+line 7cb6c689
+line 27e99eaa
+line f02184d9
+line 5034aea1
+line b237bf7f
+battle 1005 0 10000 4000 7 3 3 1
+battle 1185 1 10000 4000 7 3 3 1
+battle 1451 9 10000 5000 7 3 3 1
+battle 1600 1 10000 5000 7 3 3 1
+battle 1717 9 10000 0 7 3 3 1
+battle 1800 9 10000 5000 7 3 3 1
+battle 1976 1 10000 5000 7 3 3 1
+battle 2077 9 10000 0 7 3 3 1
+battle 2260 1 10000 6000 7 3 3 1
+battle 2610 9 10000 5000 7 3 3 1
+battle 2767 1 10000 5000 7 3 3 1
+battle 3157 9 10000 0 7 3 3 1
+battle 3404 1 10000 5000 7 3 3 1
+battle 3542 9 10000 0 7 3 3 1
+battle 3600 9 10000 5000 7 3 3 1
+battle 3789 1 10000 5000 7 3 3 1
+battle 4197 9 10000 0 7 3 3 1
+battle 4437 1 10000 5000 7 3 3 1
+battle 5400 1 10000 125 7 3 3 1
+battle 7200 1 10000 125 7 3 3 1
+battle 9000 1 10000 125 7 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 10800 1 10000 125 7 3 3 1
+battle 12600 1 10000 125 7 3 3 1
+battle 14400 1 10000 125 7 3 3 1
+battle 16200 1 10000 125 7 3 3 1
+battle 18000 1 10000 125 7 3 3 1
+debug 0 0 1 0 1 10000 125
+battle 19800 1 10000 125 7 3 3 1
+battle 21574 11 10000 0 7 3 3 1
+battle 21600 11 10000 0 7 3 3 1
+battle 21744 7 10000 1 7 3 3 3
+scene 658038 7 9 0 3 3 21999
+texts 25
+scene 657b7c 10 9 0 3 3 8
+texts 0
+line 71739f43
+line 71739f43
+line 71739f43
+line 71739f43
+line a9cebb91
+line a9cebb91
+line a9cebb91
+line 7eba0e1e
+line 7eba0e1e
+line 811c9dc5
+line 0ebb2cd2
+line 0ebb2cd2
+line 0ebb2cd2
+line 0ebb2cd2
+line ea58fc58
+line ea58fc58
+line ea58fc58
+line ea58fc58
+line 7a50045e
+line 7a50045e
+line 42aa4091
+line 42aa4091
+line 42aa4091
+line 811c9dc5
+line 2dbd96ef
+line 2dbd96ef
+line 2dbd96ef
+line 2dbd96ef
+line fa873e94
+line fa873e94
+line 6a163d11
+line 6a163d11
+line 7f1ab838
+line 7f1ab838
+line 3e9caa37
+line 3e9caa37
+line 3e9caa37
+line 4ea46122
+line 4ea46122
+line 4ea46122
+line 4ea46122
+line 87eeba79
+line 87eeba79
+line 87eeba79
+line 87eeba79
+line 21172bf9
+line 21172bf9
+line 21172bf9
+line 023c4d12
+line 023c4d12
+line 7ada677d
+line 7ada677d
+line 66970d54
+ending 9 0 10 1 53
+line 66970d54
+ending 9 0 10 1 54
+line 66970d54
+ending 9 0 10 1 55
+line 66970d54
+ending 9 0 10 1 56
+waiting 657b7c 600
+scene 6582bc 10 9 0 3 3 718
+texts 56
+scene 657f64 10 9 0 3 3 1
+texts 0
+scene 657fac 10 9 0 3 3 64
+texts 0
+scene 658308 10 0 0 3 3 8
+texts 0

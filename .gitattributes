@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.dll binary
+*.exe binary
+*.ini binary
+*.delta binary
+*.rep binary
+*.patch -text -diff
