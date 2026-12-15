@@ -12,6 +12,15 @@ IaMP-ru adds offline [thcrap](https://github.com/thpatch/thcrap) support to **Im
 
 The launcher leaves the original game executable and archives intact. Launch `th075.exe` for Japanese. Both launchers use the same saves and replays within one installation. Copy your game to a separate folder first if you want independent progress.
 
+## Language and settings
+
+Open **Launcher.exe** in the game folder. Choose Russian or Japanese and click **Play**. **English** appears if `th075e.exe`, `th075e.dll` and `th075e.dat` are already installed. Obtain that patch separately. The launcher follows the Windows display language. Use `Launcher.exe --en` or `Launcher.exe --ru` to override the window language.
+
+- Russian uses `ru075.ini`. Japanese and English share `config.ini`. The current profile appears at the top. Saves and replays are shared.
+- Adjust difficulty, display, music and effects. Click a key button and press a new key. Assigning a key already used by that player swaps the two bindings.
+- **Open config.exe** runs the original utility on a temporary copy of the active profile. Confirm changes there, then click **Save** or **Play** in the launcher. **Reset** loads patch defaults. Close the game before editing settings.
+- When upgrading, replace both programs and `IaMP-docs`. Allow another 400 MB for the new cache if you already have version 1.0 installed.
+
 ## Controls
 
 | Action | Player 1 | Player 2 |
@@ -27,7 +36,7 @@ In the main menu, **Z** or **C** confirms. **X** selects Exit and a second press
 - Use Windows with .NET Framework 4.8, the x86 Visual C++ runtime (MSVCP140 and VCRUNTIME140) and Consolas. A version mismatch means the original files differ from the supported build.
 - In PowerShell, run `(Start-Process .\th075r.exe -ArgumentList '--check' -Wait -PassThru).ExitCode`. Zero means the game hashes and patch cache passed verification. This can build the cache without starting a game.
 - To rebuild the cache, close the game and rename `IaMP-ru-runtime`. To reset Russian controls and volume, rename `ru075.ini`. The next normal launch creates missing settings. The Japanese version retains `config.ini`.
-- For launch errors, check `IaMP-ru-runtime\<build>\logs\thcrap_log.txt`. A missing translation for an unmodified resource is expected. To uninstall, remove only `th075r.exe`, `IaMP-docs`, `IaMP-ru-runtime` and optionally `ru075.ini`. Keep `score.dat` and `replay`.
+- For launch errors, check `IaMP-ru-runtime\<build>\logs\thcrap_log.txt`. A missing translation for an unmodified resource is expected. To uninstall, remove only `Launcher.exe`, `th075r.exe`, `IaMP-docs`, `IaMP-ru-runtime` and optionally `ru075.ini`. Keep `score.dat` and `replay`.
 
 ## Coverage and sources
 

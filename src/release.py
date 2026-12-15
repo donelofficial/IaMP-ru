@@ -1,6 +1,6 @@
 """Build a self-contained offline Windows launcher. Only allowlisted inputs enter it."""
 from pathlib import Path
-import hashlib, os, struct, subprocess, zlib, zipfile
+import hashlib, io, os, struct, subprocess, zlib, zipfile
 import prepare as p
 from assets import difference
 from check import verify_config
@@ -48,13 +48,55 @@ def payload():
             (a,n,difference(target,old[a:a+n])) for a,n,target in chunks]
 
 
+def shell_icon(name):
+    """Read RT_ICON #1 as data, without executing the source application."""
+    import ctypes as c
+    win=c.WinDLL("kernel32",use_last_error=True)
+    ptr=c.c_void_p
+    def api(name,ret,*args):
+        fn=getattr(win,name)
+        fn.argtypes=args
+        fn.restype=ret
+        def call(*values):
+            result=fn(*values)
+            if not result:
+                raise c.WinError(c.get_last_error())
+            return result
+        return call
+    handle=api("LoadLibraryExW",ptr,c.c_wchar_p,ptr,c.c_uint)(str(p.GAME/name),None,2)
+    try:
+        res=api("FindResourceW",ptr,ptr,ptr,ptr)(handle,1,3)
+        size=api("SizeofResource",c.c_uint,ptr,ptr)(handle,res)
+        data=api("LoadResource",ptr,ptr,ptr)(handle,res)
+        raw=c.string_at(api("LockResource",ptr,ptr)(data),size)
+    finally:
+        api("FreeLibrary",c.c_int,ptr)(handle)
+    if len(raw)!=2216 or struct.unpack_from("<IIIHH",raw)!=(40,32,64,1,8):
+        raise ValueError(f"Unexpected shell icon in {name}")
+    return struct.pack("<HHHBBBBHHII",0,1,1,32,32,0,0,1,8,len(raw),22)+raw
+
+
+def compile_launchers():
+    csc=Path(os.environ["WINDIR"])/"Microsoft.NET/Framework/v4.0.30319/csc.exe"
+    for exe,source,icon,resource in (
+            ("th075r.exe","Launcher.cs","th075.exe","payload.bin,patch"),
+            ("Launcher.exe","Settings.cs","config.exe",str(p.ROOT/"config/ru075.ini")+",defaults")):
+        ico=OUT/(exe+".ico")
+        ico.write_bytes(shell_icon(icon))
+        subprocess.run([csc,"/nologo","/optimize+","/target:winexe","/platform:x86",
+                        "/codepage:65001","/out:"+exe,"/win32icon:"+ico.name,"/resource:"+resource,
+                        p.ROOT/"src"/source],cwd=OUT,check=True)
+
+
 def build():
     verify_config()
     OUT.mkdir(exist_ok=True)
     data=OUT/"payload.bin"
-    with data.open("wb") as file:
+    with io.BytesIO() as file:
+        checksum=hashlib.sha256()
         codec=zlib.compressobj(9,wbits=-15)
         def put(b):
+            checksum.update(b)
             file.write(codec.compress(b))
         put(bytes.fromhex(p.SHA))
         for name in ARCHIVES:
@@ -68,18 +110,30 @@ def build():
                 put(struct.pack("<III",pos,n,len(delta))+delta)
         put(bytes(4))
         file.write(codec.flush())
-    csc=Path(os.environ["WINDIR"])/"Microsoft.NET/Framework/v4.0.30319/csc.exe"
-    subprocess.run([csc,"/nologo","/optimize+","/target:winexe","/platform:x86",
-                    "/codepage:65001","/out:th075r.exe","/resource:payload.bin,patch",
-                    p.ROOT/"src/Launcher.cs"],cwd=OUT,check=True)
-    with zipfile.ZipFile(OUT/"IaMP-ru.zip","w",zipfile.ZIP_DEFLATED) as z:
+        compressed=file.getvalue()
+    temp=data.with_suffix(".tmp")
+    temp.write_bytes(compressed)
+    if temp.read_bytes()!=compressed or hashlib.sha256(zlib.decompress(compressed,-15)).digest()!=checksum.digest():
+        raise ValueError("Patch data corrupted during build")
+    temp.replace(data)
+    compile_launchers()
+    if compressed not in (OUT/"th075r.exe").read_bytes():
+        raise ValueError("Embedded patch data differs from validated input")
+    archive=OUT/"IaMP-ru.zip"
+    temp=archive.with_suffix(".tmp")
+    with zipfile.ZipFile(temp,"w",zipfile.ZIP_DEFLATED) as z:
         z.write(OUT/"th075r.exe","th075r.exe")
+        z.write(OUT/"Launcher.exe","Launcher.exe")
         for doc in DOCS:
             z.write(p.ROOT/doc,"IaMP-docs/"+doc)
-    with zipfile.ZipFile(OUT/"IaMP-ru.zip") as z:
-        expected=["th075r.exe"]+["IaMP-docs/"+name for name in DOCS]
+    with zipfile.ZipFile(temp) as z:
+        expected=["th075r.exe","Launcher.exe"]+["IaMP-docs/"+name for name in DOCS]
         if z.namelist()!=expected or z.testzip() is not None:
             raise ValueError("Invalid player package")
+        for exe in expected[:2]:
+            if z.read(exe)!=(OUT/exe).read_bytes():
+                raise ValueError("Executable changed in archive: "+exe)
+    temp.replace(archive)
     digest=hashlib.sha256((OUT/"IaMP-ru.zip").read_bytes()).hexdigest()
     (OUT/"SHA256SUMS.txt").write_text(digest+"  IaMP-ru.zip\n",encoding="ascii",newline="\n")
     print(data.stat().st_size,"bytes of compressed patch data")

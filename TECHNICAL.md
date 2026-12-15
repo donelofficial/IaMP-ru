@@ -4,12 +4,13 @@
 
 ## Build from a clean checkout
 
-Use Windows, Python 3.14 and the fonts Calibri, Arial Narrow, Georgia, Times New Roman and Consolas. The release step uses the .NET Framework C# compiler at `%WINDIR%\Microsoft.NET\Framework\v4.0.30319\csc.exe`. Use these sibling directories in a writable location.
+Use Windows, Python 3.14 and the fonts Calibri, Arial Narrow, Georgia, Segoe UI, Times New Roman and Consolas. The release step uses the .NET Framework C# compiler at `%WINDIR%\Microsoft.NET\Framework\v4.0.30319\csc.exe`. Use these sibling directories in a writable location.
 
 ```text
 workspace/
   IaMP-ru/                                  Git checkout
   TH07.5 ~ Immaterial and Missing Power/    your game
+    config.exe
     th075.exe
     th075.dat
     th075b.dat
@@ -33,7 +34,15 @@ python -B src/release.py
 
 ## Release format
 
-`dist/IaMP-ru.zip` contains `th075r.exe`, both player guides and notices. [release.py](src/release.py) embeds 16 runtime and configuration files plus differences for 138 resources. Graphics store only changed frames. Other replacements use differences against the corresponding archive entry. The builder XORs new bytes with the original span, repeating the span if needed, and compresses the stream with DEFLATE. Audio, saves and QA binaries are outside the input list.
+`dist/IaMP-ru.zip` contains `th075r.exe`, `Launcher.exe`, both player guides and notices. [release.py](src/release.py) embeds 16 runtime and configuration files plus differences for 138 resources. Graphics store only changed frames. Other replacements use differences against the corresponding archive entry. The builder XORs new bytes with the original span, repeating the span if needed, and compresses the stream with DEFLATE. Audio, saves and QA binaries are outside the input list.
+
+[Settings.cs](src/Settings.cs) selects the game executable and edits the 90-byte config.exe profile. The builder reads the first shell icon from th075.exe and config.exe for the respective programs. Run the following from the repository with an empty dist/ui-test folder to check the UI and profile round trip. The test uses temporary files and saves preview.png.
+
+```powershell
+New-Item -ItemType Directory -Force dist/ui-test
+& "$env:WINDIR\Microsoft.NET\Framework\v4.0.30319\csc.exe" /nologo /target:exe /platform:x86 /codepage:65001 /out:dist\ui-test\test.exe /main:SettingsTest /resource:config\ru075.ini,defaults src\Settings.cs src\qa\SettingsTest.cs
+.\dist\ui-test\test.exe
+```
 
 [Launcher.cs](src/Launcher.cs) checks SHA-256 for the EXE and both data archives before reconstructing files in a temporary directory. Each output is verified before the directory becomes the cache. A launcher hash selects the cache version. `th075r.exe --check` performs a full verification without launching the game. Keep `IaMP-ru-runtime` local because it contains reconstructed game assets.
 
