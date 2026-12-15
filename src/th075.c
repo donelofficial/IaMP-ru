@@ -118,7 +118,7 @@ size_t __cdecl BP_th075_image(x86_reg_t *regs, json_t *info)
 
 // The game polls DirectInput once per frame. Keep a single frame of taps
 // delivered to this window between polls, including on slow menus.
-static const BYTE scan_codes[] = {203,205,200,208,44,45,46,47,1};
+static const BYTE scan_codes[] = {30,32,17,31,59,60,61,62,1,203,205,200,208,67,68,87,88,14,44,45,46,47};
 static DWORD pending_keys, pending_since;
 
 size_t __cdecl BP_th075_window_key(x86_reg_t *regs, json_t *info)

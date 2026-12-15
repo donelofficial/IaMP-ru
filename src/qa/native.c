@@ -69,7 +69,7 @@ static void controls(FILE *out)
 	memcpy(pad,(const void *)0x671638,sizeof(pad));
 	unsigned char *keyboard=(unsigned char *)0x671240, saved[256];
 	memcpy(saved,keyboard,sizeof(saved));
-	const int scan[]={203,205,200,208,44,45,46,47,1};
+	const int scan[]={30,32,17,31,59,60,61,62,1};
 	for(int i=0;i<9;i++) {
 		int slot = i<4 ? i/2 : i-2;
 		memset(keyboard,0,256);
@@ -143,32 +143,32 @@ size_t __cdecl BP_qa_title(DWORD *regs,void *info)
 	unsigned char *menu=*(unsigned char **)(uintptr_t)(regs[3]-4);
 	int cursor=menu[0x38];
 	if(++elapsed<45 || step>=8)return 1;
-	if(step==0) { tap("title",cursor,45); step++; }
-	else if(step==1 && cursor==9) { tap("title",cursor,200); step++; }
-	else if(step==2 && cursor==8) { tap("title",cursor,44); step++; }
+	if(step==0) { tap("title",cursor,60); step++; }
+	else if(step==1 && cursor==9) { tap("title",cursor,17); step++; }
+	else if(step==2 && cursor==8) { tap("title",cursor,59); step++; }
 	else if(step==4 || step==6 || step==7) {
 		int target=step==4 ? 7 : 0;
-		if(cursor!=target)tap("title",cursor,(target-cursor+10)%10<5 ? 208 : 200);
-		else {tap("title",cursor,step==7 ? 46 : 44);step++;}
+		if(cursor!=target)tap("title",cursor,(target-cursor+10)%10<5 ? 31 : 17);
+		else {tap("title",cursor,step==7 ? 61 : 59);step++;}
 	}
 	return 1;
 }
 
 size_t __cdecl BP_qa_options(void *regs,void *info)
 {
-	if(step==3 && ++elapsed==240){tap("options",0,45);step++;}
+	if(step==3 && ++elapsed==240){tap("options",0,60);step++;}
 	return 1;
 }
 
 size_t __cdecl BP_qa_scores(void *regs,void *info)
 {
-	if(step==5 && ++elapsed==360){tap("scores",0,45);step++;}
+	if(step==5 && ++elapsed==360){tap("scores",0,60);step++;}
 	return 1;
 }
 
 size_t __cdecl BP_qa_select(void *regs,void *info)
 {
-	if(step==7 && ++elapsed==90)tap("select",0,45);
-	else if(step>=8 && step<=10 && ++elapsed==90){tap("select",0,44);step++;}
+	if(step==7 && ++elapsed==90)tap("select",0,60);
+	else if(step>=8 && step<=10 && ++elapsed==90){tap("select",0,59);step++;}
 	return 1;
 }

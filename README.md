@@ -14,7 +14,7 @@ The launcher leaves the original game executable and archives intact. Launch `th
 
 ## Language and settings
 
-Open **Launcher.exe** in the game folder. Choose Russian or Japanese and click **Play**. **English** appears if `th075e.exe`, `th075e.dll` and `th075e.dat` are already installed. Obtain that patch separately. The launcher follows the Windows display language. Use `Launcher.exe --en` or `Launcher.exe --ru` to override the window language.
+Open **Launcher.exe** in the game folder. Choose Russian or Japanese and click **Play**. **English** appears if `th075e.exe`, `th075e.dll` and `th075e.dat` are already installed. Obtain that patch separately. Choose **Launcher language** to switch between English, Russian and Japanese. The launcher remembers this in `Launcher.lang` independently of the game language. The first launch follows Windows. Use `--en`, `--ru` or `--ja` for a one-time override.
 
 - Russian uses `ru075.ini`. Japanese and English share `config.ini`. The current profile appears at the top. Saves and replays are shared.
 - Adjust difficulty, display, music and effects. Click a key button and press a new key. Assigning a key already used by that player swaps the two bindings.
@@ -23,20 +23,22 @@ Open **Launcher.exe** in the game folder. Choose Russian or Japanese and click *
 
 ## Controls
 
+The defaults match the shared Japanese and English game profile. Upgrading preserves an existing `ru075.ini`. To switch an old profile to the new defaults, choose Russian for the game, then **Reset** and **Save**. Reset also affects display, audio and difficulty. To keep those values, reassign just the keys manually.
+
 | Action | Player 1 | Player 2 |
 | --- | --- | --- |
-| Move | Arrow keys | W A S D |
-| A / B / C / D | Z / X / C / V | F1 / F2 / F3 / F4 |
+| Move | W A S D | Arrow keys |
+| A / B / C / D | F1 / F2 / F3 / F4 | F9 / F10 / F11 / F12 |
 | Pause | Esc | Backspace |
 
-In the main menu, **Z** or **C** confirms. **X** selects Exit and a second press exits. In submenus, use **Z** to accept and **X** to go back. On character select, **C** picks a random fighter and **V** toggles the card display. Move lists use in-game button names. A slash means “or”.
+In the main menu, **F1** or **F3** confirms. **F2** selects Exit and a second press exits. In submenus, use **F1** to accept and **F2** to go back. On character select, **F3** picks a random fighter and **F4** toggles the card display. Move lists use in-game button names. A slash means “or”.
 
 ## Troubleshooting and removal
 
 - Use Windows with .NET Framework 4.8, the x86 Visual C++ runtime (MSVCP140 and VCRUNTIME140) and Consolas. A version mismatch means the original files differ from the supported build.
 - In PowerShell, run `(Start-Process .\th075r.exe -ArgumentList '--check' -Wait -PassThru).ExitCode`. Zero means the game hashes and patch cache passed verification. This can build the cache without starting a game.
 - To rebuild the cache, close the game and rename `IaMP-ru-runtime`. To reset Russian controls and volume, rename `ru075.ini`. The next normal launch creates missing settings. The Japanese version retains `config.ini`.
-- For launch errors, check `IaMP-ru-runtime\<build>\logs\thcrap_log.txt`. A missing translation for an unmodified resource is expected. To uninstall, remove only `Launcher.exe`, `th075r.exe`, `IaMP-docs`, `IaMP-ru-runtime` and optionally `ru075.ini`. Keep `score.dat` and `replay`.
+- For launch errors, check `IaMP-ru-runtime\<build>\logs\thcrap_log.txt`. A missing translation for an unmodified resource is expected. To uninstall, remove only `Launcher.exe`, `Launcher.lang`, `th075r.exe`, `IaMP-docs`, `IaMP-ru-runtime` and optionally `ru075.ini`. Keep `score.dat` and `replay`.
 
 ## Coverage and sources
 

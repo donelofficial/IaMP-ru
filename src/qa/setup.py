@@ -28,9 +28,10 @@ if __name__=="__main__":
     game = dest/p.GAME.name
     game.mkdir()
     (game/"replay").mkdir()
-    for name in ("th075.exe","th075.dat","th075b.dat","config.ini","score.dat","ru075.ini"):
+    for name in ("th075.exe","th075.dat","th075b.dat","config.ini","score.dat"):
         if (p.GAME/name).is_file():
             shutil.copyfile(p.GAME/name,game/name)
+    shutil.copyfile(p.ROOT/"config/ru075.ini",game/"ru075.ini")
     (game/"th075bgm.dat").write_bytes(b"\0\0")
     for folder in ("repos","bin","config"):
         shutil.copytree(p.ROOT/folder,dest/"IaMP-ru"/folder)

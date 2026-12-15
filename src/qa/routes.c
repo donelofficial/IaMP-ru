@@ -143,24 +143,24 @@ size_t __cdecl BP_route_keys(void *regs,void *info)
             if(playing>205 && !world[0xa0])k[1]=128;
             // Training checks the held count on the second tick of F3.
             if((playing>=32 && playing<=34) || (playing>=41 && playing<=43))k[61]=128;
-            if((playing>=110 && playing<=112) || (playing>=116 && playing<=119))k[208]=128;
-            if(playing==117)k[47]=128;
+            if((playing>=110 && playing<=112) || (playing>=116 && playing<=119))k[31]=128;
+            if(playing==117)k[62]=128;
         }
     }else if(mode==7 && scene==BATTLE && (banner>50 || world[0xa0])){
         if(!world[0xa0])k[1]=128;
     }else if(mode==3){
-        if(frames%100==0)k[205]=128;
+        if(frames%100==0)k[32]=128;
     }else if(mode==6){
-        if(frames==650)k[44]=128;
+        if(frames==650)k[59]=128;
     }else if(mode==2 && scene==0x658008){
         if(seen){
-            if(frames==50 || frames==90)k[45]=128;
-        }else if(frames==100 || (frames==130 && world[0x51]))k[44]=128;
+            if(frames==50 || frames==90)k[60]=128;
+        }else if(frames==100 || (frames==130 && world[0x51]))k[59]=128;
     }else if(mode==2 && scene==BATTLE){
         // Never supply any battle controls during playback.
         return 1;
     }else if((mode==1 || mode==5) && scene==BATTLE && world[0xa0]){
-        if(frames%10==0)k[world[0x118]==(CREDITS==3?2:1)?44:208]=128;
+        if(frames%10==0)k[world[0x118]==(CREDITS==3?2:1)?59:31]=128;
     }else if(scene==BATTLE && phase==1 && ((mode==1 && playing>=3000) ||
              (mode==5 && ((seen==2 && playing>=900) || CREDITS<3)))){
         k[1]=128;
@@ -168,22 +168,22 @@ size_t __cdecl BP_route_keys(void *regs,void *info)
         if(assist && LOSE)return 1;
         if(assist && gameframes>500) {
             unsigned q=(gameframes/31)*2654435761u;
-            if((q>>29)<6)k[(q&0x4000)?205:203]=128;
-            if((q>>30)==0)k[200]=128;
-            if((q>>30)==2)k[208]=128;
-            if(frames%8<3)k[44+((q>>8)%3)]=128;
-            if((q&128) && frames%36<10)k[47]=128;
+            if((q>>29)<6)k[(q&0x4000)?32:30]=128;
+            if((q>>30)==0)k[17]=128;
+            if((q>>30)==2)k[31]=128;
+            if(frames%8<3)k[59+((q>>8)%3)]=128;
+            if((q&128) && frames%36<10)k[62]=128;
         }else{
-            if(frames%38>2)k[frames%420<300?205:203]=128;
-            if(frames%5==1)k[44]=128;
-            if(frames%19==2)k[45]=128;
+            if(frames%38>2)k[frames%420<300?32:30]=128;
+            if(frames%5==1)k[59]=128;
+            if(frames%19==2)k[60]=128;
         }
     } else if(scene==0x658308) {
-        if(frames==45 || frames==75)k[45]=128;
+        if(frames==45 || frames==75)k[60]=128;
     } else if(scene==0x657fac && assist) {
-        if(frames%7==1)k[world[0xc]?(world[0x14]?44:205):45]=128;
+        if(frames%7==1)k[world[0xc]?(world[0x14]?59:32):60]=128;
     } else if(scene==0x657fac){
-        if(frames%7==1)k[(world[0xc] && world[0x14])?203:44]=128;
-    } else if(frames%7==1)k[44]=128;
+        if(frames%7==1)k[(world[0xc] && world[0x14])?30:59]=128;
+    } else if(frames%7==1)k[59]=128;
     return 1;
 }

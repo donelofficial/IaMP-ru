@@ -203,13 +203,13 @@ def compile_frame(key,index,frame,pack):
         for j,c in enumerate("ИГР",23):
             label((j*19,60,(j+1)*19,80),c,15,"timesbd.ttf",PALE)
     elif system=="select":
-        x = 721 if index==4 else 698
-        label((x,0,x+38,16),"Пауза",14,NARROW,(95,221,255))
+        # The two scrolling help strips describe player one's default bindings.
+        starts = (137,221,339,467,721) if index==4 else (164,269,409,559,698)
+        for x,c in zip(starts,("F1","F2","F3","F4","Esc"),strict=True):
+            right=x+(38 if c=="Esc" else 15)
+            label((x-6,0,right,16),c,15,BOLD,(255,225,129),background="band",fixed=True)
         x = 154 if index==4 else 179
-        label((x,0,x+60,16),"Принять",14,NARROW,WHITE,"left")
-        starts = (137,221,339,467) if index==4 else (164,269,409,559)
-        for x,c in zip(starts,"ZXCV",strict=True):
-            label((x,0,x+15,16),c,16,BOLD,(255,225,129))
+        label((x,0,x+60,16),"Принять",14,NARROW,WHITE,"left",background="band")
     elif system=="replay":
         for x,r,text in ((2,67,"№"),(80,182,"Имя"),(229,318,"Дата"),
                          (319,399,"Игрок"),(420,494,"Режим")):

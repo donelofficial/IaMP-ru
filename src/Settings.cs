@@ -19,11 +19,35 @@ internal sealed partial class Settings : Form {
     readonly TrackBar[] volume = new TrackBar[2];
     readonly Button[] keys = new Button[18];
     readonly Label profile = new Label();
-    readonly bool ru;
+    readonly ComboBox ui = new ComboBox();
+    static readonly string[] Codes = {"en","ru","ja"};
+    readonly System.Collections.Generic.List<Action> translations = new System.Collections.Generic.List<Action>();
+    int locale;
+    string T(string russian,string english,string japanese) {
+        return locale==1 ? russian : locale==2 ? japanese : english;
+    }
+    void Translate(Control control,string russian,string english,string japanese) {
+        translations.Add(delegate { control.Text=T(russian,english,japanese); });
+    }
+    static int PreferredLanguage(string[] args) {
+        string code=CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+        if(File.Exists(Local("Launcher.lang"))) code=File.ReadAllText(Local("Launcher.lang")).Trim();
+        if(args.Length==1 && Codes.Contains(args[0].TrimStart('-'))) code=args[0].TrimStart('-');
+        return Math.Max(0,Array.IndexOf(Codes,code));
+    }
+    void ApplyLanguage() {
+        EndCapture();
+        locale=ui.SelectedIndex;
+        foreach(var update in translations) update();
+        int level=difficulty.SelectedIndex;
+        difficulty.Items.Clear();
+        difficulty.Items.AddRange(T("Легко|Норма|Трудно|Безумие","Easy|Normal|Hard|Lunatic","易しい|普通|難しい|ルナティック").Split('|'));
+        difficulty.SelectedIndex=level;
+    }
     readonly Color ink = Color.FromArgb(33,39,66), accent = Color.FromArgb(114,45,95);
     byte[] config, original;
     int selected = -1, capture = -1;
-    string T(string russian,string english) { return ru ? russian : english; }
+
     static string Local(string name) { return Path.Combine(Root,name); }
     string ConfigPath { get { return Local(selected==0 ? "ru075.ini" : "config.ini"); } }
 
@@ -70,8 +94,7 @@ internal sealed partial class Settings : Form {
             e.Graphics.FillRectangle(brush,0,0,ClientSize.Width,ClientSize.Height*70/548);
     }
 
-    internal Settings(bool russian) {
-        ru=russian;
+    internal Settings(int language) {
         SuspendLayout();
         Font=new Font("Segoe UI",10);
         AutoScaleDimensions=new SizeF(96,96);
@@ -84,33 +107,43 @@ internal sealed partial class Settings : Form {
         MaximizeBox=false;
         BackColor=Color.FromArgb(246,246,251);
         ForeColor=ink;
-        var heading=Caption(T("Язык игры","Game language"),22,21,142,true);
+        var heading=Caption("",22,21,128,true);
+        Translate(heading,"Язык игры","Game language","ゲームの言語");
         heading.BackColor=ink;
         heading.ForeColor=Color.White;
+        var interfaceLabel=Caption("",338,21,151,true);
+        Translate(interfaceLabel,"Язык лаунчера","Launcher language","ランチャーの言語");
+        interfaceLabel.BackColor=ink;
+        interfaceLabel.ForeColor=Color.White;
+        ui.DropDownStyle=ComboBoxStyle.DropDownList;
+        ui.Items.AddRange(new[]{"English","Русский","日本語"});
+        Place(ui,490,21,143,28);
         languages.DropDownStyle=ComboBoxStyle.DropDownList;
         languages.Items.AddRange(new object[]{"Русский","日本語"});
         if(new[]{"th075e.exe","th075e.dll","th075e.dat"}.All(n=>File.Exists(Local(n))))
             languages.Items.Add("English");
-        Place(languages,166,21,176,28);
-        profile.ForeColor=Color.White;
-        profile.BackColor=ink;
+        Place(languages,151,21,143,28);
+        profile.ForeColor=ink;
+        profile.Font=new Font(Font.FontFamily,8);
         profile.TextAlign=ContentAlignment.MiddleRight;
-        Place(profile,355,21,278,27);
+        Place(profile,140,501,174,26);
 
-        Caption(T("Сложность","Difficulty"),22,88,119,true);
+        Translate(Caption("",22,88,119,true),"Сложность","Difficulty","難易度");
         difficulty.DropDownStyle=ComboBoxStyle.DropDownList;
-        difficulty.Items.AddRange(ru?new[]{"Легко","Норма","Трудно","Безумие"}:
-                                     new[]{"Easy","Normal","Hard","Lunatic"});
         Place(difficulty,143,88,151,28);
-        Caption(T("Изображение","Display"),22,131,256,true);
-        var names=ru?new[]{"Полный экран","16-битный цвет","Масштабировать текстуры",
-            "Упростить фон","Пропускать каждый второй кадр","Таймер уязвимости"}:
-            new[]{"Fullscreen","16-bit color","Resize textures","Simple backgrounds",
+        Translate(Caption("",22,131,256,true),"Изображение","Display","画面");
+        string[] names={"Полный экран","16-битный цвет","Масштабировать текстуры",
+            "Упростить фон","Пропускать каждый второй кадр","Таймер уязвимости"};
+        string[] en={"Fullscreen","16-bit color","Resize textures","Simple backgrounds",
                   "Half frame rate","Show juggle meter"};
-        for(int i=0;i<6;i++) options[i]=Place(new CheckBox {Text=names[i]},24,164+i*30,286,26);
-        Caption(T("Звук","Audio"),22,355,256,true);
+        string[] ja={"フルスクリーン","16ビットカラー","テクスチャのリサイズ","背景を簡易にする","描画周期を半分にする","受け身不能ゲージ表示"};
+        for(int i=0;i<6;i++) {
+            options[i]=Place(new CheckBox(),24,164+i*30,286,26);
+            Translate(options[i],names[i],en[i],ja[i]);
+        }
+        Translate(Caption("",22,355,256,true),"Звук","Audio","音声");
         for(int i=0;i<2;i++) {
-            Caption(i==0?T("Музыка","Music"):T("Эффекты","Effects"),22,392+39*i,80);
+            Translate(Caption("",22,392+39*i,80),i==0?"Музыка":"Эффекты",i==0?"Music":"Effects",i==0?"音楽":"効果音");
             var v=volume[i]=Place(new TrackBar {Maximum=100,TickStyle=TickStyle.None,
                 AutoSize=false,LargeChange=10},100,393+i*39,158,30);
             var value=Caption("",260,392+i*39,55);
@@ -118,36 +151,49 @@ internal sealed partial class Settings : Form {
             value.Text="0%";
         }
         Place(new Label {BackColor=Color.FromArgb(221,222,233)},316,94,1,365);
-        Caption(T("Клавиши","Keyboard"),338,88,90,true);
-        Caption(T("Игрок 1","Player 1"),452,88,86,true);
-        Caption(T("Игрок 2","Player 2"),555,88,86,true);
-        string[] actions=ru?new[]{"Влево","Вправо","Вверх","Вниз","A · Удар","B · Нога","C · Выстрел","D · Дух","Пауза"}:ScanNames;
+        Translate(Caption("",338,88,90,true),"Клавиши","Keyboard","キー");
+        Translate(Caption("",452,88,86,true),"Игрок 1","Player 1","1P");
+        Translate(Caption("",555,88,86,true),"Игрок 2","Player 2","2P");
+        string[] actions={"Влево","Вправо","Вверх","Вниз","A · Удар","B · Нога","C · Выстрел","D · Дух","Пауза"};
+        string[] jp={"左","右","上","下","A · 拳","B · 蹴","C · 射","D · 霊","一時停止"};
         for(int row=0;row<9;row++) {
-            Caption(actions[row],338,125+row*34,96);
+            Translate(Caption("",338,125+row*34,96),actions[row],ScanNames[row],jp[row]);
             for(int player=0;player<2;player++) {
                 int slot=row+player*9;
                 keys[slot]=ActionButton("",435+player*103,123+row*34,95,30,delegate {
                     EndCapture();
                     capture=slot;
-                    keys[slot].Text=T("Нажмите…","Press key…");
+                    keys[slot].Text=T("Нажмите…","Press key…","キー入力…");
                     keys[slot].BackColor=Color.FromArgb(255,230,184);
                 });
                 keys[slot].LostFocus+=delegate { if(capture==slot) EndCapture(); };
             }
         }
-        ActionButton(T("Настройки через config.exe…","Open config.exe…"),338,435,295,31,
-                     NativeConfig).Enabled=File.Exists(Local("config.exe"));
+        var native=ActionButton("",338,435,295,31,
+                     NativeConfig);
+        Translate(native,"Настройки через config.exe…","Open config.exe…","config.exe を開く…");
+        native.Enabled=File.Exists(Local("config.exe"));
         Place(new Label {BackColor=Color.FromArgb(221,222,233)},0,482,658,1);
-        ActionButton(T("Сбросить","Reset"),22,495,116,38,delegate {
+        var reset=ActionButton("",22,495,116,38,delegate {
             config=Defaults(); Render();
         });
-        ActionButton(T("Сохранить","Save"),322,495,130,38,delegate { SaveConfig(); Close(); });
-        var play=ActionButton(T("Играть","Play"),463,495,170,38,delegate {
+        var save=ActionButton("",322,495,130,38,delegate { SaveConfig(); Close(); });
+        var play=ActionButton("",463,495,170,38,delegate {
             var info=GameStart();
             SaveConfig();
             using(Process.Start(info)) {}
             Close();
         },true);
+        Translate(reset,"Сбросить","Reset","初期設定");
+        Translate(save,"Сохранить","Save","保存");
+        Translate(play,"Играть","Play","ゲーム開始");
+        ui.SelectedIndex=language;
+        ApplyLanguage();
+        ui.SelectedIndexChanged+=delegate {
+            ApplyLanguage();
+            try { WriteConfig(Local("Launcher.lang"),System.Text.Encoding.ASCII.GetBytes(Codes[locale])); }
+            catch(Exception e) { Error(e); }
+        };
         AcceptButton=play;
         languages.SelectedIndexChanged+=delegate {
             int next=languages.SelectedIndex;
@@ -200,14 +246,14 @@ internal sealed partial class Settings : Form {
         Collect();
         if(File.Exists(ConfigPath) && original.SequenceEqual(config)) return;
         if(!original.SequenceEqual(ReadConfig(ConfigPath)))
-            throw new IOException(T("Настройки изменились. Откройте лаунчер заново.","Settings changed. Reopen the launcher."));
+            throw new IOException(T("Настройки изменились. Откройте лаунчер заново.","Settings changed. Reopen the launcher.","設定が変更されました。再起動してください。"));
         WriteConfig(ConfigPath,config);
         original=(byte[])config.Clone();
     }
     bool ConfirmChanges() {
         Collect();
         if(config.SequenceEqual(original)) return true;
-        var answer=MessageBox.Show(this,T("Сохранить изменения в ","Save changes to ")+
+        var answer=MessageBox.Show(this,T("Сохранить изменения в ","Save changes to ","変更を保存しますか？ ")+
             Path.GetFileName(ConfigPath)+"?",Text,MessageBoxButtons.YesNoCancel,MessageBoxIcon.Question);
         if(answer==DialogResult.Yes) SaveConfig();
         return answer!=DialogResult.Cancel;
@@ -246,7 +292,7 @@ internal sealed partial class Settings : Form {
             int slot=capture;
             EndCapture();
             if(BitConverter.ToInt32(config,40*(slot/9))!=255) {
-                MessageBox.Show(this,T("Выберите клавиатуру в config.exe.","Choose the keyboard in config.exe."));
+                MessageBox.Show(this,T("Выберите клавиатуру в config.exe.","Choose the keyboard in config.exe.","config.exe でキーボードを選んでください。"));
                 return true;
             }
             // Swap assignments within a player, allowing a key to be rebound in one click.
@@ -285,9 +331,7 @@ internal sealed partial class Settings : Form {
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
         try {
-            bool ru=CultureInfo.CurrentUICulture.TwoLetterISOLanguageName=="ru";
-            if(args.Length==1) ru=args[0]=="--ru";
-            using(var form=new Settings(ru)) Application.Run(form);
+            using(var form=new Settings(PreferredLanguage(args))) Application.Run(form);
             return 0;
         } catch(Exception e) {
             MessageBox.Show(e.Message,"IaMP-ru",MessageBoxButtons.OK,MessageBoxIcon.Error);

@@ -34,15 +34,15 @@ def blocks(data):
 
 def verify(log):
     events = (log.parent/"menu-test.log").read_text("ascii").splitlines()
-    required = ["0 title 0 45","1 title 9 200","2 title 8 44","3 options 0 45",
-                "4 title 7 44","5 scores 0 45","6 title 0 44","7 select 0 45",
-                "7 title 0 46","8 select 0 44","9 select 0 44","10 select 0 44"]
+    required = ["0 title 0 60","1 title 9 17","2 title 8 59","3 options 0 60",
+                "4 title 7 59","5 scores 0 60","6 title 0 59","7 select 0 60",
+                "7 title 0 61","8 select 0 59","9 select 0 59","10 select 0 59"]
     require([e for e in events if e in required]==required,"Menu transition test")
     data = log.read_text("ascii")
     require("\0" not in data and data.endswith("done\n"),"Incomplete native test")
     rows = iter(data.splitlines())
-    for scan in (203,205,200,208,44,45,46,47,1):
-        sign = -1 if scan in (203,200) else 1
+    for scan in (30,32,17,31,59,60,61,62,1):
+        sign = -1 if scan in (30,17) else 1
         require(next(rows)==f"input {scan} {sign} {2*sign} 0",f"Key {scan}")
     files = dict(p.files())
     counts = Counter()
@@ -122,9 +122,9 @@ The script structure covered 70 stages, 121 fighter pairs and 11 groups of gener
 
 Maximum dialogue dimensions were {dw} × {dh} pixels. Endings reached {ew} × {eh} pixels. Both text areas are 560 pixels wide.
 
-A copy of player one’s controller received synthetic DirectInput states for pressing, holding and releasing the arrow keys, Z, X, C, V and Esc.
+A copy of player one’s controller received synthetic DirectInput states for pressing, holding and releasing WASD, F1–F4 and Esc.
 
-The frame-by-frame test passed key codes to the plugin. Z opened options, results and character select. X returned to the previous menu. C reopened character select. This test did not use a physical keyboard.
+The frame-by-frame test passed key codes to the plugin. F1 opened options, results and character select. F2 returned to the previous menu. F3 reopened character select. This test did not use a physical keyboard.
 """
 RU = """# Проверка сценариев TH075 v1.11
 
@@ -143,9 +143,9 @@ RU = """# Проверка сценариев TH075 v1.11
 
 Максимальная ширина текста диалогов составила {dw} пикселя, высота {dh}. У концовок соответственно {ew} и {eh}. Ширина поля составляет 560 пикселей.
 
-На копии контроллера первого игрока проверены нажатие, удержание и отпускание стрелок, Z, X, C, V и Esc. Использовались тестовые состояния DirectInput.
+На копии контроллера первого игрока проверены нажатие, удержание и отпускание WASD, F1–F4 и Esc. Использовались тестовые состояния DirectInput.
 
-Покадровый тест передал коды нажатий обработчику плагина. Игра открыла настройки, итоги и выбор персонажа по Z, вернулась по X и снова открыла выбор персонажа по C. Физическая клавиатура в тесте не участвовала.
+Покадровый тест передал коды нажатий обработчику плагина. Игра открыла настройки, итоги и выбор персонажа по F1, вернулась по F2 и снова открыла выбор персонажа по F3. Физическая клавиатура в тесте не участвовала.
 """
 
 

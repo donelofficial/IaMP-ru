@@ -25,6 +25,6 @@ The script structure covered 70 stages, 121 fighter pairs and 11 groups of gener
 
 Maximum dialogue dimensions were 553 × 65 pixels. Endings reached 544 × 83 pixels. Both text areas are 560 pixels wide.
 
-A copy of player one’s controller received synthetic DirectInput states for pressing, holding and releasing the arrow keys, Z, X, C, V and Esc.
+A copy of player one’s controller received synthetic DirectInput states for pressing, holding and releasing WASD, F1–F4 and Esc.
 
-The frame-by-frame test passed key codes to the plugin. Z opened options, results and character select. X returned to the previous menu. C reopened character select. This test did not use a physical keyboard.
+The frame-by-frame test passed key codes to the plugin. F1 opened options, results and character select. F2 returned to the previous menu. F3 reopened character select. This test did not use a physical keyboard.

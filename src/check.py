@@ -47,7 +47,9 @@ def verify_config():
         require(name.encode()+b"\0" in dll, name)
     config = (ROOT/"config/ru075.ini").read_bytes()
     require(len(config)==90 and struct.unpack_from("<10I",config)==
-            (255,203,205,200,208,44,45,46,47,1), "Player 1 defaults")
+            (255,30,32,17,31,59,60,61,62,1), "Player 1 defaults")
+    require(struct.unpack_from("<10I",config,40)==
+            (255,203,205,200,208,67,68,87,88,14), "Player 2 defaults")
     hacks = load(LANG.parent/"th075.v1.11.js")["binhacks"]
     for row,name in enumerate(("menu","stock","guard","recovery","action","position")):
         push = bytes.fromhex(hacks["th075_training_"+name]["code"])
