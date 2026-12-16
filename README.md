@@ -4,6 +4,10 @@
 
 IaMP-ru adds offline [thcrap](https://github.com/thpatch/thcrap) support to **Immaterial and Missing Power v1.11** for Windows. The Russian patch is a playable example of how to translate dialogue, endings, menu graphics and battle text. To build a translation in another language, start with the [localization guide](https://github.com/donelofficial/IaMP-ru/blob/main/TRANSLATING.md).
 
+## Copyright and DMCA
+
+IaMP-ru is an unofficial Touhou Project fan translation. It is independent of Twilight Frontier and Team Shanghai Alice. Neither developer sponsors or endorses this project. All rights to the original game remain with their respective owners. Supply your own copy of the game. Rights holders can use [GitHub’s DMCA notice procedure](https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice).
+
 ## Play in Russian
 
 1. Start with your own working installation of the Japanese **v1.11** game in a writable folder. Keep its original `th075.exe`, `th075.dat` and `th075b.dat`. Allow about 400 MB of extra space.
@@ -20,6 +24,10 @@ Open **Launcher.exe** in the game folder. Choose Russian or Japanese and click *
 - Adjust difficulty, display, music and effects. Click a key button and press a new key. Assigning a key already used by that player swaps the two bindings.
 - **Open config.exe** runs the original utility on a temporary copy of the active profile. Confirm changes there, then click **Save** or **Play** in the launcher. **Reset** loads patch defaults. Close the game before editing settings.
 - When upgrading, replace both programs and `IaMP-docs`. Allow another 400 MB for the new cache if you already have version 1.0 installed.
+
+### Optional debug menu
+
+If [IaMP-debug](https://github.com/donelofficial/IaMP-debug) is installed, close the game, toggle **Debug menu** and click **Save** or **Play**. The setting affects every language in this folder. Disabling renames the mod to `d3d8.dll.IaMP-debug.off`. Enabling restores `d3d8.dll`. Keep only one copy. F11 and F12 may conflict with player two. The mod is distributed separately.
 
 ## Controls
 

@@ -19,6 +19,30 @@ internal sealed partial class Settings : Form {
     readonly TrackBar[] volume = new TrackBar[2];
     readonly Button[] keys = new Button[18];
     readonly Label profile = new Label();
+    readonly CheckBox debugMenu = new CheckBox();
+    const string ActiveMod="d3d8.dll", InactiveMod="d3d8.dll.IaMP-debug.off";
+    bool modEnabled, modFound;
+
+    static bool IsDebugMod(string path) {
+        try {
+            if(!File.Exists(path) || new FileInfo(path).Length>16777216) return false;
+            // Inspect data only. Another Direct3D wrapper may use the same filename.
+            byte[] bytes=File.ReadAllBytes(path);
+            return bytes.Length>2 && bytes[0]=='M' && bytes[1]=='Z' &&
+                System.Text.Encoding.Unicode.GetString(bytes).Contains("IaMP-debug.ini");
+        } catch(IOException) { return false; }
+          catch(UnauthorizedAccessException) { return false; }
+    }
+    void ApplyMod() {
+        if(!modFound || debugMenu.Checked==modEnabled) return;
+        string src=Local(modEnabled?ActiveMod:InactiveMod);
+        string dst=Local(modEnabled?InactiveMod:ActiveMod);
+        if(!IsDebugMod(src) || File.Exists(dst))
+            throw new IOException(T("Файлы мода изменились. Откройте лаунчер заново.",
+                "Mod files changed. Reopen the launcher.","ファイルが変更されました。再起動してください。"));
+        File.Move(src,dst);
+        modEnabled=debugMenu.Checked;
+    }
     readonly ComboBox ui = new ComboBox();
     static readonly string[] Codes = {"en","ru","ja"};
     readonly System.Collections.Generic.List<Action> translations = new System.Collections.Generic.List<Action>();
@@ -91,7 +115,7 @@ internal sealed partial class Settings : Form {
     protected override void OnPaintBackground(PaintEventArgs e) {
         base.OnPaintBackground(e);
         using(var brush=new SolidBrush(ink))
-            e.Graphics.FillRectangle(brush,0,0,ClientSize.Width,ClientSize.Height*70/548);
+            e.Graphics.FillRectangle(brush,0,0,ClientSize.Width,ClientSize.Height*70/(modFound?584:548));
     }
 
     internal Settings(int language) {
@@ -99,7 +123,10 @@ internal sealed partial class Settings : Form {
         Font=new Font("Segoe UI",10);
         AutoScaleDimensions=new SizeF(96,96);
         AutoScaleMode=AutoScaleMode.Dpi;
-        ClientSize=new Size(658,548);
+        modEnabled=IsDebugMod(Local(ActiveMod));
+        modFound=modEnabled || IsDebugMod(Local(InactiveMod));
+        int extra=modFound?36:0;
+        ClientSize=new Size(658,548+extra);
         Text="Touhou 7.5  ·  Immaterial and Missing Power";
         Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         FormBorderStyle=FormBorderStyle.FixedSingle;
@@ -126,7 +153,7 @@ internal sealed partial class Settings : Form {
         profile.ForeColor=ink;
         profile.Font=new Font(Font.FontFamily,8);
         profile.TextAlign=ContentAlignment.MiddleRight;
-        Place(profile,140,501,174,26);
+        Place(profile,140,501+extra,174,26);
 
         Translate(Caption("",22,88,119,true),"Сложность","Difficulty","難易度");
         difficulty.DropDownStyle=ComboBoxStyle.DropDownList;
@@ -173,14 +200,24 @@ internal sealed partial class Settings : Form {
                      NativeConfig);
         Translate(native,"Настройки через config.exe…","Open config.exe…","config.exe を開く…");
         native.Enabled=File.Exists(Local("config.exe"));
-        Place(new Label {BackColor=Color.FromArgb(221,222,233)},0,482,658,1);
-        var reset=ActionButton("",22,495,116,38,delegate {
+        if(modFound) {
+            Place(debugMenu,24,474,610,32);
+            debugMenu.Checked=modEnabled;
+            debugMenu.Enabled=!(File.Exists(Local(ActiveMod)) && File.Exists(Local(InactiveMod)));
+            if(debugMenu.Enabled)
+                Translate(debugMenu,"Меню отладки (IaMP-debug, F12)","Debug menu (IaMP-debug, F12)","デバッグメニュー (IaMP-debug, F12)");
+            else
+                Translate(debugMenu,"Конфликт файлов d3d8.dll и IaMP-debug","Conflicting d3d8.dll and IaMP-debug files","d3d8.dll と IaMP-debug が競合しています");
+        }
+        Place(new Label {BackColor=Color.FromArgb(221,222,233)},0,482+extra,658,1);
+        var reset=ActionButton("",22,495+extra,116,38,delegate {
             config=Defaults(); Render();
         });
-        var save=ActionButton("",322,495,130,38,delegate { SaveConfig(); Close(); });
-        var play=ActionButton("",463,495,170,38,delegate {
+        var save=ActionButton("",322,495+extra,130,38,delegate { SaveConfig(); ApplyMod(); Close(); });
+        var play=ActionButton("",463,495+extra,170,38,delegate {
             var info=GameStart();
             SaveConfig();
+            ApplyMod();
             using(Process.Start(info)) {}
             Close();
         },true);
@@ -207,7 +244,7 @@ internal sealed partial class Settings : Form {
             } catch(Exception e) { languages.SelectedIndex=selected; Error(e); }
         };
         FormClosing+=delegate(object sender,FormClosingEventArgs e) {
-            try { if(selected>=0 && !ConfirmChanges()) e.Cancel=true; }
+            try { if(selected>=0 && !ConfirmChanges(true)) e.Cancel=true; }
             catch(Exception err) { Error(err); e.Cancel=true; }
         };
         SelectGame(0);
@@ -250,12 +287,18 @@ internal sealed partial class Settings : Form {
         WriteConfig(ConfigPath,config);
         original=(byte[])config.Clone();
     }
-    bool ConfirmChanges() {
+    bool ConfirmChanges(bool closing=false) {
         Collect();
-        if(config.SequenceEqual(original)) return true;
-        var answer=MessageBox.Show(this,T("Сохранить изменения в ","Save changes to ","変更を保存しますか？ ")+
-            Path.GetFileName(ConfigPath)+"?",Text,MessageBoxButtons.YesNoCancel,MessageBoxIcon.Question);
-        if(answer==DialogResult.Yes) SaveConfig();
+        bool pendingMod=closing && modFound && debugMenu.Checked!=modEnabled;
+        if(!pendingMod && config.SequenceEqual(original)) return true;
+        string question=pendingMod
+            ? T("Сохранить изменения, включая меню отладки?","Save changes including the debug menu?","デバッグメニューを含む変更を保存しますか？")
+            : T("Сохранить изменения в ","Save changes to ","変更を保存しますか？ ")+Path.GetFileName(ConfigPath)+"?";
+        var answer=MessageBox.Show(this,question,Text,MessageBoxButtons.YesNoCancel,MessageBoxIcon.Question);
+        if(answer==DialogResult.Yes) {
+            SaveConfig();
+            if(pendingMod) ApplyMod();
+        }
         return answer!=DialogResult.Cancel;
     }
 
